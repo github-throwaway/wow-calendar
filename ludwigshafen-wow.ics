@@ -25,117 +25,27 @@ RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-CREATED:20261127T183000
-UID:62921
-DTSTART;TZID=Europe/Berlin:20261127T193000
-DTEND;TZID=Europe/Berlin:20261127T203000
-DTSTAMP:20261201T222122
-LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
- in
-DESCRIPTION:Auf der Bühne versammelt sind bei diesem Mal vier Poet*innen, 
- die ihrer Kreativität und ihren Emotionen im Format des Poetry Slams Ausd
- ruck verleihen. Der Slam ist Teil unserer neuen Reihe, mit der wir Poetry 
- Slammer*innen aus ganz Deutschland eine Bühne bieten wollen. Die Teilnehm
- er*innen werden bald bekannt gegeben!\nHier findet ihr unsere Mitfahrbörs
- e für Veranstaltungen im dasHaus: Mitfahrgelegenheiten dasHaus - TaskCard
- s Tickets & Infos beim Veranstalter
-SUMMARY:Poetry Slam
+DTSTART;VALUE=DATE:20261203
+CREATED:20261110T230000
+UID:63354
+DTSTAMP:20261203T033238
+LOCATION:
+DESCRIPTION:Mehr Infos beim Veranstalter
+SUMMARY:Weihnachtsmarkt
 ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/poetry-slam-9/
+URL;VALUE=URI:https://ludwigshafen-wow.de/weihnachtsmarkt/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-CREATED:20261128T080000
-UID:62922
-DTSTART;TZID=Europe/Berlin:20261128T090000
-DTEND;TZID=Europe/Berlin:20261128T100000
-DTSTAMP:20261201T222123
-LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
- in
-DESCRIPTION:Zweimal im Jahr wird das Kulturzentrum dasHaus zum Marktplatz f
- ür Spielzeugfiguren und Sammlerstücke. An bis zu 100 Tischen präsentier
- en bis zu 40 Händler*innen und Sammler*innen aus dem In- und Ausland ihr 
- Angebot.\nOb Comicfigur, Filmheld, TV-Klassiker oder seltenes Sammlerstüc
- k – auf der Figurenbörse gibt es viel zu entdecken. Manche Figuren erin
- nern an die eigene Kindheit, andere sind längst gesuchte Raritäten. Seit
-  2007 wird das Angebot außerdem durch Comic- und Romanhefte ergänzt.\nDi
- e Figurenbörse ist damit ein Treffpunkt für leidenschaftliche Sammler*in
- nen ebenso wie für Fans und Neugierige. Hier kann gestöbert, entdeckt, g
- etauscht und natürlich auch das eine oder andere besondere Stück für di
- e eigene Sammlung gefunden werden.\nEarly Access-Tickets: Wer besonders fr
- üh kommen möchte, kann bereits ab 7:00 Uhr die Börse besuchen.\nWeitere
-  Informationen zur Figurenbörse, zum aktuellen Angebot und zu den teilneh
- menden Händler*innen gibt es auf www.comicfigurenbörse.de.\nHier findet 
- ihr unsere Mitfahrbörse für Veranstaltungen im dasHaus: Mitfahrgelegenh
- eiten dasHaus - TaskCards Mehr Infos beim Veranstalter
-SUMMARY:Figurenbörse
+DTSTART;VALUE=DATE:20261203
+CREATED:20261112T230000
+UID:63360
+DTSTAMP:20261203T033240
+LOCATION:
+DESCRIPTION:Mehr Infos beim Veranstalter
+SUMMARY:TWL Lichterzauber
 ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/figurenboerse-10/
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-CREATED:20261202T151118
-UID:62550
-DTSTART;TZID=Europe/Berlin:20261202T193000
-DTEND;TZID=Europe/Berlin:20261202T203000
-DTSTAMP:20261201T222125
-LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
-DESCRIPTION:In der Tanzperformance Magec / The Desert erkundet Radouan Mriz
- iga die Weisheit der Wüste und ihre Beziehung zu Zeit, Licht und Bewegung
- . Von der Sahara bis zu den Steppen Zentralasiens wird die Wüste zu einem
-  Ort der Besinnung, an dem sich Mythos, Literatur und kulturelles Wissen m
- iteinander verflechten. Visuell ist die Performance von einem grundlegende
- n Element der Wüste inspiriert: dem Licht. Zentrales Symbol ist die Sonne
- nuhr, die für unser Verhältnis zur Zeit steht und dafür, wie Schatten u
- nd Licht den Raum verwandeln können. Diese Idee zieht sich wie ein roter 
- Faden durch die gesamte Inszenierung und prägt sowohl Choreographie als a
- uch Bühnenbildgestaltung bis hin zum Spiel mit der Zeitlichkeit. Der Tite
- l Magec / The Desert spielt mit „Magec“ auf die Magie der Wüste an, v
- erweist aber auch auf Magec, die Amazigh-Sonnengottheit auf den Kanarische
- n Inseln. Sonne und Schatten sind in diesen Regionen elementare Bestandtei
- le des Lebens und stehen im Mittelpunkt der Inszenierung. Die Kostüme sin
- d von einheimischen Tieren und Pflanzen inspiriert, aber auch von Mustern 
- aus Felsmalereien und den traditionellen Tänzen nomadischer Völker. Der 
- Tanz lebt von den Rhythmen, dem Handwerk und den Lebensformen der Wüstenv
- ölker. Er offenbart eine Harmonie, die sich jeglicher Form von Herrschaft
-  entzieht. Getragen von einer Vielstimmigkeit aus Texten, Klängen und Ges
- ten lädt uns die Performance dazu ein, den Reichtum wahrzunehmen, der in 
- der stillen Weite der Wüste existiert, und uns wieder mit der Intelligenz
-  der Natur zu verbinden.  Tickets  Tanzperformance von Radouan MrizigaMaro
- kko / BelgienChoreographie und Bühne Radouan MrizigaMusik Deena Abdelwahe
- dVideo Senda JebaliKostüm Salah BarkaText Mahmoudan HawadMit Robin Haghi,
-  Bilal El Had, Hichem Chebli, Feteh Khiari, Sofiane El Boukhari, Nathan F
- élixProduktion A7LA5In Koproduktion mit Sharjah Art Foundation, Kunstenfe
- stivaldesarts Brüssel, Festival d’Automne Paris, De Singel Antwerpen, F
- estival d’Avignon, Pact Zollverein Essen, Culturescapes Basel, Tanz im A
- ugust/HAU Hebbel am Ufer BerlinGROSSE BÜHNEMI, 02.12.26, 19:30 UHR, TTPre
- ise 41 € / 35 € / 29 € / 23 €Dauer ca. 1 Stunde 10 Minuten, keine 
- PauseGefördert vonhttps://www.youtube.com/watch?v=qYQFKGN5ZMM
-SUMMARY:Magec / The Desert
-ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/magec-the-desert/
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-CREATED:20261202T151555
-UID:62561
-DTSTART;TZID=Europe/Berlin:20261202T204500
-DTEND;TZID=Europe/Berlin:20261202T214500
-DTSTAMP:20261201T222127
-LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
-DESCRIPTION:Carlos Gardel (1890-1935) zählt zu den bedeutendsten Stimmen d
- es klassischen Tangos, wodurch er zu einer zentralen Persönlichkeit der T
- angoszene wurde. Seine Musik lebt von ausdrucksstarken Melodien und einer 
- besonderen emotionalen Tiefe. Viele seiner Stücke sind so zu zeitlosen Kl
- assikern geworden, die den Tango weit über Argentinien hinaus bekannt mac
- hten. Sophie Müller und Frank Rosenberger interpretieren eine Auswahl sei
- ner Werke und geben Einblick in die faszinierende Welt des frühen Tangos.
-   Tickets  After-Show-KonzertKuratiert von Frank RosenbergerMit Sophie Mü
- ller (Violine) und Frank Rosenberger (Klavier)MI, 02.12.26, CA. 20:45 UHRS
- O, 20.12.26, CA. 20:30 UHRIm Anschluss an die Vorstellung, Eintritt frei
-SUMMARY:Gardel-Tango-Lounge
-ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/gardel-tango-lounge-2/
+URL;VALUE=URI:https://ludwigshafen-wow.de/twl-lichterzauber/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
@@ -143,7 +53,7 @@ CREATED:20261203T102343
 UID:60864
 DTSTART;TZID=Europe/Berlin:20261203T200000
 DTEND;TZID=Europe/Berlin:20261203T210000
-DTSTAMP:20261201T222128
+DTSTAMP:20261203T033242
 LOCATION:
 DESCRIPTION:Als Begleiter zahlreicher Persönlichkeiten haben sich Arne Ja
  nsen und Stephan Braun einen Namen in der internationalen Jazzszene gema
@@ -167,11 +77,52 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/arne-jansen-stephan-braun/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261203T180000
+UID:63543
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTEND;TZID=Europe/Berlin:20261203T200000
+DTSTAMP:20261203T033244
+LOCATION:
+DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
+ d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
+  Pannendienst. Im Prinzregenten Theater wird daraus ein Feuerwerk aus Humo
+ r, Herz und Drama – „Tussipark“ ist die aktuelle Komödie im Hemshof
+ .\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Shopping-Centers: D
+ ie gestresste Hausfrau Grit trifft auf Jennifer, frisch entlassen und leid
+ enschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte Geschäftsfrau P
+ ascaline mit beachtlichem Männerverschleiß und Wanda, die sich nach ihre
+ r geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier Frauen, die nicht
+  unterschiedlicher sein könnten – bis auf eins: Männer. Und den Frust 
+ darüber.\nWas als zufällige Begegnung zwischen Betonpfeilern beginnt, wi
+ rd zur rasanten Achterbahnfahrt voller bissiger Wahrheiten, peinlicher Ges
+ tändnisse und ehrlicher Frauenpower – eine improvisierte Gruppentherapi
+ e ohne Diplom, dafür mit viel Biss. Lebensentwürfe werden zerpflückt, p
+ hilosophische Steilvorlagen geliefert, man wäscht sich gegenseitig ordent
+ lich den Kopf. Und je später die Nacht, desto steiler die Thesen über M
+ änner und desto kultiger die Hits.\nFür wen?\nFrech, turbulent und herrl
+ ich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlachen. Laut Theater
+  ein Pflichttermin für alle Tussis, Ladys und echte Damen – und ein Üb
+ erlebensratgeber für alle Männer, die schon immer wissen wollten, was Fr
+ auen wirklich bereden, wenn sie unter sich sind.\nDas Prinzregenten Theate
+ r\nDas private Theater in der Prinzregentenstraße spielt seit fast fünf 
+ Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als kleines „Thea
+ ter im Hemshof“ in einem Hinterhof. Der Saal ist klein, die Stimmung fas
+ t familiär – man sitzt nah dran an der Bühne. Parken lässt sich gut i
+ m Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTussipark auf der We
+ bsite des Theaters\nSpielplan und Tickets (Reservix)\nKontakt, Theaterkass
+ e und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Prinzregenten Theat
+ er
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-12/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261204T102848
 UID:60870
 DTSTART;TZID=Europe/Berlin:20261204T193000
 DTEND;TZID=Europe/Berlin:20261204T203000
-DTSTAMP:20261201T222130
+DTSTAMP:20261203T033245
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Der eine singt vor allem, der zweite spielt zumeist Klavier, de
@@ -203,7 +154,7 @@ CREATED:20261204T110540
 UID:56964
 DTSTART;TZID=Europe/Berlin:20261204T200000
 DTEND;TZID=Europe/Berlin:20261204T210000
-DTSTAMP:20261201T222131
+DTSTAMP:20261203T033247
 LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
  m Rhein
 DESCRIPTION:Die DDC, bekannt als zweimaliger Breakdance-Weltmeister und int
@@ -253,7 +204,7 @@ CREATED:20261204T180000
 UID:62923
 DTSTART;TZID=Europe/Berlin:20261204T190000
 DTEND;TZID=Europe/Berlin:20261204T200000
-DTSTAMP:20261201T222133
+DTSTAMP:20261203T033249
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Da Ton- und Filmspur in den frühen Jahren des Films noch nicht
@@ -276,11 +227,52 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/ditzners-kino-roulette-6/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261204T190000
+UID:63542
+DTSTART;TZID=Europe/Berlin:20261204T200000
+DTEND;TZID=Europe/Berlin:20261204T210000
+DTSTAMP:20261203T033251
+LOCATION:
+DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
+ d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
+  Pannendienst. Im Prinzregenten Theater wird daraus ein Feuerwerk aus Humo
+ r, Herz und Drama – „Tussipark“ ist die aktuelle Komödie im Hemshof
+ .\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Shopping-Centers: D
+ ie gestresste Hausfrau Grit trifft auf Jennifer, frisch entlassen und leid
+ enschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte Geschäftsfrau P
+ ascaline mit beachtlichem Männerverschleiß und Wanda, die sich nach ihre
+ r geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier Frauen, die nicht
+  unterschiedlicher sein könnten – bis auf eins: Männer. Und den Frust 
+ darüber.\nWas als zufällige Begegnung zwischen Betonpfeilern beginnt, wi
+ rd zur rasanten Achterbahnfahrt voller bissiger Wahrheiten, peinlicher Ges
+ tändnisse und ehrlicher Frauenpower – eine improvisierte Gruppentherapi
+ e ohne Diplom, dafür mit viel Biss. Lebensentwürfe werden zerpflückt, p
+ hilosophische Steilvorlagen geliefert, man wäscht sich gegenseitig ordent
+ lich den Kopf. Und je später die Nacht, desto steiler die Thesen über M
+ änner und desto kultiger die Hits.\nFür wen?\nFrech, turbulent und herrl
+ ich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlachen. Laut Theater
+  ein Pflichttermin für alle Tussis, Ladys und echte Damen – und ein Üb
+ erlebensratgeber für alle Männer, die schon immer wissen wollten, was Fr
+ auen wirklich bereden, wenn sie unter sich sind.\nDas Prinzregenten Theate
+ r\nDas private Theater in der Prinzregentenstraße spielt seit fast fünf 
+ Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als kleines „Thea
+ ter im Hemshof“ in einem Hinterhof. Der Saal ist klein, die Stimmung fas
+ t familiär – man sitzt nah dran an der Bühne. Parken lässt sich gut i
+ m Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTussipark auf der We
+ bsite des Theaters\nSpielplan und Tickets (Reservix)\nKontakt, Theaterkass
+ e und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Prinzregenten Theat
+ er
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-11/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261205T080000
 UID:62924
 DTSTART;TZID=Europe/Berlin:20261205T090000
 DTEND;TZID=Europe/Berlin:20261205T100000
-DTSTAMP:20261201T222134
+DTSTAMP:20261203T033253
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Kurz vor Weihnachten bietet sich die perfekte Gelegenheit, nach
@@ -314,7 +306,7 @@ CREATED:20261205T104440
 UID:60902
 DTSTART;TZID=Europe/Berlin:20261205T200000
 DTEND;TZID=Europe/Berlin:20261205T210000
-DTSTAMP:20261201T222136
+DTSTAMP:20261203T033254
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:„Unplugged 2026“ – Das WohnzimmerkonzertGefühlvoll, nahb
@@ -335,10 +327,10 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/gregor-meyle/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261201
+DTSTART;VALUE=DATE:20261203
 CREATED:20261205T104927
 UID:54838
-DTSTAMP:20261201T222138
+DTSTAMP:20261203T033256
 LOCATION:
 DESCRIPTION:Der Valentin-Bauer-Bunker wurde 1941 errichtet und ist ein zivi
  ler Luftschutzbunker, der den Menschen im Zweiten Weltkrieg Schutz vor Bom
@@ -359,7 +351,7 @@ CREATED:20261205T132833
 UID:58882
 DTSTART;TZID=Europe/Berlin:20261205T193000
 DTEND;TZID=Europe/Berlin:20261205T203000
-DTSTAMP:20261201T222139
+DTSTAMP:20261203T033258
 LOCATION:
 DESCRIPTION:Wenn die Tage kürzer, die Lichter heller und die Herzen offene
  r werden, lädt Kathy Kelly zu einer Reise ein, die mitten ins Fest führt
@@ -385,7 +377,7 @@ CREATED:20261205T134438
 UID:61886
 DTSTART;TZID=Europe/Berlin:20261205T140000
 DTEND;TZID=Europe/Berlin:20261205T150000
-DTSTAMP:20261201T222141
+DTSTAMP:20261203T033300
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Offene Atelier öffnet jeden Samstag seine Türen für Kind
  er zwischen sechs und zwölf Jahren.Im bunten Kunstlabor kann gemalt, geze
@@ -401,11 +393,53 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/offenes-atelier-152/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261205T150000
+UID:63535
+DTSTART;TZID=Europe/Berlin:20261205T160000
+DTEND;TZID=Europe/Berlin:20261205T170000
+DTSTAMP:20261203T033302
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nWas passiert, wenn vier Frauen, so unterschiedl
+ ich wie Feuer und Wasser, nachts in einem Parkhaus stranden? Normalerweise
+ : warten auf den Pannendienst. Im Prinzregenten Theater wird daraus ein Fe
+ uerwerk aus Humor, Herz und Drama – „Tussipark“ ist die aktuelle Kom
+ ödie im Hemshof.\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Sho
+ pping-Centers: Die gestresste Hausfrau Grit trifft auf Jennifer, frisch en
+ tlassen und leidenschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte 
+ Geschäftsfrau Pascaline mit beachtlichem Männerverschleiß und Wanda, di
+ e sich nach ihrer geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier F
+ rauen, die nicht unterschiedlicher sein könnten – bis auf eins: Männer
+ . Und den Frust darüber.\nWas als zufällige Begegnung zwischen Betonpfei
+ lern beginnt, wird zur rasanten Achterbahnfahrt voller bissiger Wahrheiten
+ , peinlicher Geständnisse und ehrlicher Frauenpower – eine improvisiert
+ e Gruppentherapie ohne Diplom, dafür mit viel Biss. Lebensentwürfe werde
+ n zerpflückt, philosophische Steilvorlagen geliefert, man wäscht sich ge
+ genseitig ordentlich den Kopf. Und je später die Nacht, desto steiler die
+  Thesen über Männer und desto kultiger die Hits.\nFür wen?\nFrech, turb
+ ulent und herrlich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlache
+ n. Laut Theater ein Pflichttermin für alle Tussis, Ladys und echte Damen 
+ – und ein Überlebensratgeber für alle Männer, die schon immer wissen 
+ wollten, was Frauen wirklich bereden, wenn sie unter sich sind.\nDas Prinz
+ regenten Theater\nDas private Theater in der Prinzregentenstraße spielt s
+ eit fast fünf Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als 
+ kleines „Theater im Hemshof“ in einem Hinterhof. Der Saal ist klein, d
+ ie Stimmung fast familiär – man sitzt nah dran an der Bühne. Parken l
+ ässt sich gut im Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTuss
+ ipark auf der Website des Theaters\nSpielplan und Tickets (Reservix)\nKont
+ akt, Theaterkasse und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Pri
+ nzregenten Theater
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-5/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261205T151637
 UID:62563
 DTSTART;TZID=Europe/Berlin:20261205T193000
 DTEND;TZID=Europe/Berlin:20261205T203000
-DTSTAMP:20261201T222143
+DTSTAMP:20261203T033305
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Dass sich Carl Zuckmayers Hauptmann von Köpenick, der eigentli
  ch acht "Hauptgestalten" nebst einer unbestimmten Anzahl von "Zeitgenossen
@@ -446,7 +480,7 @@ CREATED:20261205T151951
 UID:62571
 DTSTART;TZID=Europe/Berlin:20261205T213000
 DTEND;TZID=Europe/Berlin:20261205T223000
-DTSTAMP:20261201T222145
+DTSTAMP:20261203T033307
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die Musik der 20er und 30er Jahre begeistert bis heute mit ihre
  m besonderen Mix aus Chanson, Filmschlager und tanzbarer Leichtigkeit. Die
@@ -463,11 +497,34 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/schellack-lounge/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261205T213000
+UID:63530
+DTSTART;TZID=Europe/Berlin:20261205T223000
+DTEND;TZID=Europe/Berlin:20261205T233000
+DTSTAMP:20261203T033309
+LOCATION:
+DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
+  für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
+ iner Version, die eindeutig nicht mehr für Kinder gedacht ist. Rotkäppch
+ en diskutiert Dating-Regeln im dunklen Wald, Schneewittchen muss mit siebe
+ n überfürsorglichen Mitbewohnern klarkommen, und Dornröschen beschwert 
+ sich darüber, dass ein Fremder sie ungefragt wachküsst.\nJeder Sketch ni
+ mmt ein klassisches Märchen und überträgt es in die Welt moderner Bezie
+ hungen, Dating-Apps, Eifersucht, Missverständnisse und übertriebener Rom
+ antik. Die Figuren erkennen schnell, dass „und sie lebten glücklich bis
+  ans Ende ihrer Tage“ im echten Leben viel komplizierter ist.\nQuelle: p
+ rinzregenten-theater.de, Bild: Prinzregenten Theater
+SUMMARY:Mitternachtsspitzen
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/mitternachtsspitzen/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261206T000127
 UID:62082
 DTSTART;TZID=Europe/Berlin:20261206T110000
 DTEND;TZID=Europe/Berlin:20261206T120000
-DTSTAMP:20261201T222147
+DTSTAMP:20261203T033311
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Alle zwei Wochen sonntags veranstaltet die Pfälzische Musikges
  ellschaft e.V. Konzertmatineen im Museum. Quelle: Wilhelm-Hack-Museum, Bil
@@ -484,7 +541,7 @@ CREATED:20261206T000430
 UID:62088
 DTSTART;TZID=Europe/Berlin:20261206T140000
 DTEND;TZID=Europe/Berlin:20261206T150000
-DTSTAMP:20261201T222148
+DTSTAMP:20261203T033313
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:„Kann ich nicht“ – gibt es nicht! Unser generationen
  übergreifendes Format bringt Fantasie und Ideenreichtum der Kinder mit de
@@ -502,11 +559,38 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/zusammen-klappts-kunst-fuer-gross
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261206T140000
+UID:63526
+DTSTART;TZID=Europe/Berlin:20261206T150000
+DTEND;TZID=Europe/Berlin:20261206T160000
+DTSTAMP:20261203T033315
+LOCATION:
+DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
+ eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
+ g ist ein Zusammenspiel aus bekannten und neuen Figuren, die die beiden Ki
+ nder durch ihren Irrweg durch den teils freundlichen aber stellenweise auc
+ h unheimlichen Wald begleiten. Hase Willi, ein richtiger Angsthase und die
+  beiden frechen Raben helfen den Beiden und zeigen ihnen, dass es für jed
+ e Situation einen Ausweg gibt… Wäre da nicht plötzlich das verlockende
+ , aus Lebkuchen gebaute Knusperhäuschen, das einer bösen Hexe gehört. E
+ s kommt, wie es kommen muss… Hänsel und Gretel geraten in die Fänge de
+ r Hexe und müssen all ihren Mut zusammen nehmen, um sich zu befreien! Doc
+ h am Ende wird alles gut! Ein sehr lehrreiches Märchen darüber, was pass
+ ieren kann, wenn man mit Fremden mitgeht… aber auch über Mut, Zusammenh
+ alt, Freundschaft und Liebe in der Familie.\nQuelle: prinzregenten-theater
+ .de, Bild: Prinzregenten Theater
+SUMMARY:Hänsel, Gretel und Willi der Angsthase
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/haensel-gretel-und-willi-der-angs
+ thase-2/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261206T151835
 UID:62569
 DTSTART;TZID=Europe/Berlin:20261206T180000
 DTEND;TZID=Europe/Berlin:20261206T190000
-DTSTAMP:20261201T222150
+DTSTAMP:20261203T033317
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Dass sich Carl Zuckmayers Hauptmann von Köpenick, der eigentli
  ch acht "Hauptgestalten" nebst einer unbestimmten Anzahl von "Zeitgenossen
@@ -547,7 +631,7 @@ CREATED:20261206T152341
 UID:62576
 DTSTART;TZID=Europe/Berlin:20261206T160000
 DTEND;TZID=Europe/Berlin:20261206T170000
-DTSTAMP:20261201T222152
+DTSTAMP:20261203T033319
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Wenn man alle Geräusche auf einmal abstellen könnte, was wür
  de man dann hören? Wir werden leise und Stilles wird laut.Wir wenden uns 
@@ -576,7 +660,7 @@ CREATED:20261206T152709
 UID:62584
 DTSTART;TZID=Europe/Berlin:20261206T110000
 DTEND;TZID=Europe/Berlin:20261206T120000
-DTSTAMP:20261201T222153
+DTSTAMP:20261203T033321
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Gibt es Grenzen der Einfühlung in andere? Wozu verpflichtet un
  s die Erinnerung an die Geschichte? Gibt es Grenzen der Pflicht, im Namen 
@@ -603,11 +687,52 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/carolin-emcke-was-zaehlt-ein-mens
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261206T170000
+UID:63537
+DTSTART;TZID=Europe/Berlin:20261206T180000
+DTEND;TZID=Europe/Berlin:20261206T190000
+DTSTAMP:20261203T033323
+LOCATION:
+DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
+ d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
+  Pannendienst. Im Prinzregenten Theater wird daraus ein Feuerwerk aus Humo
+ r, Herz und Drama – „Tussipark“ ist die aktuelle Komödie im Hemshof
+ .\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Shopping-Centers: D
+ ie gestresste Hausfrau Grit trifft auf Jennifer, frisch entlassen und leid
+ enschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte Geschäftsfrau P
+ ascaline mit beachtlichem Männerverschleiß und Wanda, die sich nach ihre
+ r geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier Frauen, die nicht
+  unterschiedlicher sein könnten – bis auf eins: Männer. Und den Frust 
+ darüber.\nWas als zufällige Begegnung zwischen Betonpfeilern beginnt, wi
+ rd zur rasanten Achterbahnfahrt voller bissiger Wahrheiten, peinlicher Ges
+ tändnisse und ehrlicher Frauenpower – eine improvisierte Gruppentherapi
+ e ohne Diplom, dafür mit viel Biss. Lebensentwürfe werden zerpflückt, p
+ hilosophische Steilvorlagen geliefert, man wäscht sich gegenseitig ordent
+ lich den Kopf. Und je später die Nacht, desto steiler die Thesen über M
+ änner und desto kultiger die Hits.\nFür wen?\nFrech, turbulent und herrl
+ ich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlachen. Laut Theater
+  ein Pflichttermin für alle Tussis, Ladys und echte Damen – und ein Üb
+ erlebensratgeber für alle Männer, die schon immer wissen wollten, was Fr
+ auen wirklich bereden, wenn sie unter sich sind.\nDas Prinzregenten Theate
+ r\nDas private Theater in der Prinzregentenstraße spielt seit fast fünf 
+ Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als kleines „Thea
+ ter im Hemshof“ in einem Hinterhof. Der Saal ist klein, die Stimmung fas
+ t familiär – man sitzt nah dran an der Bühne. Parken lässt sich gut i
+ m Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTussipark auf der We
+ bsite des Theaters\nSpielplan und Tickets (Reservix)\nKontakt, Theaterkass
+ e und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Prinzregenten Theat
+ er
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-6/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261208T090000
 UID:63243
 DTSTART;TZID=Europe/Berlin:20261208T190000
 DTEND;TZID=Europe/Berlin:20261208T200000
-DTSTAMP:20261201T222156
+DTSTAMP:20261203T033327
 LOCATION:
 DESCRIPTION:Die Orientierung an ethischen Prinzipien gehört zum Standard m
  oderner medizinischer Einrichtungen. Ethische Fallberatungen bei moralisch
@@ -637,7 +762,7 @@ CREATED:20261208T180000
 UID:62590
 DTSTART;TZID=Europe/Berlin:20261208T190000
 DTEND;TZID=Europe/Berlin:20261208T200000
-DTSTAMP:20261201T222157
+DTSTAMP:20261203T033329
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Ebenezer Scrooge hasst Weihnachten, insbesondere die fröhliche
  n Menschen, die Lieder und das Gerede von der Nächstenliebe. Alle Dinge a
@@ -673,7 +798,7 @@ CREATED:20261208T190000
 UID:62925
 DTSTART;TZID=Europe/Berlin:20261208T200000
 DTEND;TZID=Europe/Berlin:20261208T210000
-DTSTAMP:20261201T222159
+DTSTAMP:20261203T033331
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Zwischen humorvollem Chaos, überraschenden Wendungen und ehrli
@@ -716,7 +841,7 @@ CREATED:20261210T001117
 UID:62102
 DTSTART;TZID=Europe/Berlin:20261211T173000
 DTEND;TZID=Europe/Berlin:20261211T183000
-DTSTAMP:20261201T222202
+DTSTAMP:20261203T033335
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Wir laden im Rahmen von Art After Work dazu ein, kreativ zu wer
  den. Zu jedem Termin bringen unsere Kunstvermittler*innen eine neue Techni
@@ -745,7 +870,7 @@ CREATED:20261210T105516
 UID:60908
 DTSTART;TZID=Europe/Berlin:20261210T200000
 DTEND;TZID=Europe/Berlin:20261210T210000
-DTSTAMP:20261201T222203
+DTSTAMP:20261203T033337
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:In den letzten 30 Jahren hat sich der international gefeierte B
@@ -775,7 +900,7 @@ CREATED:20261210T153232
 UID:62601
 DTSTART;TZID=Europe/Berlin:20261210T193000
 DTEND;TZID=Europe/Berlin:20261210T203000
-DTSTAMP:20261201T222205
+DTSTAMP:20261203T033339
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Wir treffen die politische Theoretikerin Hannah Arendt 1975, se
  chs Monate vor ihrem Tod, in einem Hotelzimmer in Kopenhagen. In wenigen S
@@ -820,11 +945,77 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/arendt/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261210T163000
+UID:63361
+DTSTART;TZID=Europe/Berlin:20261210T173000
+DTEND;TZID=Europe/Berlin:20261210T183000
+DTSTAMP:20261203T033341
+LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:Nach Feierabend kreativ werden? Das Wilhelm-Hack-Museum lädt w
+ ieder zu Art After Work ein. Zu jedem Termin bringen unsere Kunstvermittle
+ r*innen eine neue Technik mit, die es den Teilnehmer*innen ermöglicht, ih
+ re kreativen Fähigkeiten zu erweitern. Durch praktische Übungen und fund
+ ierte Anleitungen können verschiedene Methoden ausprobiert und vertieft w
+ erden, wodurch die Teilnehmer*innen immer wieder neue Aspekte der Kunst en
+ tdecken und einen abwechslungsreichen und inspirierenden Abend erleben!\nG
+ emeinsam mit der Kunstvermittlerin Heidrun Schmiedel beschäftigt ihr euch
+  am Donnerstag, 10. Dezember, von 17:30 bis 19:30 Uhr kreativ mit Collagen
+  und utopischer Architektur.\nWillkommen sind alle, die Freude am kreative
+ n Arbeiten haben oder diese Technik kennenlernen möchten.\nEine Anmeldung
+  ist erforderlich unter Telefon 0621 504-3045 oder per E-Mail an anmeldung
+ .whm@ludwigshafen.de.\nMehr Infos beim Veranstalter
+SUMMARY:Art After Work
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/art-after-work-11/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261210T180000
+UID:63538
+DTSTART;TZID=Europe/Berlin:20261210T190000
+DTEND;TZID=Europe/Berlin:20261210T200000
+DTSTAMP:20261203T033343
+LOCATION:
+DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
+ d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
+  Pannendienst. Im Prinzregenten Theater wird daraus ein Feuerwerk aus Humo
+ r, Herz und Drama – „Tussipark“ ist die aktuelle Komödie im Hemshof
+ .\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Shopping-Centers: D
+ ie gestresste Hausfrau Grit trifft auf Jennifer, frisch entlassen und leid
+ enschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte Geschäftsfrau P
+ ascaline mit beachtlichem Männerverschleiß und Wanda, die sich nach ihre
+ r geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier Frauen, die nicht
+  unterschiedlicher sein könnten – bis auf eins: Männer. Und den Frust 
+ darüber.\nWas als zufällige Begegnung zwischen Betonpfeilern beginnt, wi
+ rd zur rasanten Achterbahnfahrt voller bissiger Wahrheiten, peinlicher Ges
+ tändnisse und ehrlicher Frauenpower – eine improvisierte Gruppentherapi
+ e ohne Diplom, dafür mit viel Biss. Lebensentwürfe werden zerpflückt, p
+ hilosophische Steilvorlagen geliefert, man wäscht sich gegenseitig ordent
+ lich den Kopf. Und je später die Nacht, desto steiler die Thesen über M
+ änner und desto kultiger die Hits.\nFür wen?\nFrech, turbulent und herrl
+ ich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlachen. Laut Theater
+  ein Pflichttermin für alle Tussis, Ladys und echte Damen – und ein Üb
+ erlebensratgeber für alle Männer, die schon immer wissen wollten, was Fr
+ auen wirklich bereden, wenn sie unter sich sind.\nDas Prinzregenten Theate
+ r\nDas private Theater in der Prinzregentenstraße spielt seit fast fünf 
+ Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als kleines „Thea
+ ter im Hemshof“ in einem Hinterhof. Der Saal ist klein, die Stimmung fas
+ t familiär – man sitzt nah dran an der Bühne. Parken lässt sich gut i
+ m Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTussipark auf der We
+ bsite des Theaters\nSpielplan und Tickets (Reservix)\nKontakt, Theaterkass
+ e und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Prinzregenten Theat
+ er
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-7/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261210T190000
 UID:62926
 DTSTART;TZID=Europe/Berlin:20261210T200000
 DTEND;TZID=Europe/Berlin:20261210T210000
-DTSTAMP:20261201T222206
+DTSTAMP:20261203T033344
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
@@ -851,7 +1042,7 @@ CREATED:20261211T001252
 UID:62104
 DTSTART;TZID=Europe/Berlin:20261211T180000
 DTEND;TZID=Europe/Berlin:20261211T190000
-DTSTAMP:20261201T222207
+DTSTAMP:20261203T033346
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In Kooperation mit dem DJ-Kollektiv Waldrauschen verwandelt die
   ART Lounge das Wilhelm-Hack-Museum am Donnerstag in ein atmosphärisches 
@@ -874,7 +1065,7 @@ CREATED:20261211T110051
 UID:60914
 DTSTART;TZID=Europe/Berlin:20261211T193000
 DTEND;TZID=Europe/Berlin:20261211T203000
-DTSTAMP:20261201T222209
+DTSTAMP:20261203T033348
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:\nWenn alle Jahre wieder überraschend plötzlich und wie aus d
@@ -907,7 +1098,7 @@ CREATED:20261211T153438
 UID:62607
 DTSTART;TZID=Europe/Berlin:20261211T193000
 DTEND;TZID=Europe/Berlin:20261211T203000
-DTSTAMP:20261201T222210
+DTSTAMP:20261203T033350
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Wir treffen die politische Theoretikerin Hannah Arendt 1975, se
  chs Monate vor ihrem Tod, in einem Hotelzimmer in Kopenhagen. In wenigen S
@@ -952,11 +1143,52 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/arendt-2/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261211T190000
+UID:63539
+DTSTART;TZID=Europe/Berlin:20261211T200000
+DTEND;TZID=Europe/Berlin:20261211T210000
+DTSTAMP:20261203T033352
+LOCATION:
+DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
+ d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
+  Pannendienst. Im Prinzregenten Theater wird daraus ein Feuerwerk aus Humo
+ r, Herz und Drama – „Tussipark“ ist die aktuelle Komödie im Hemshof
+ .\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Shopping-Centers: D
+ ie gestresste Hausfrau Grit trifft auf Jennifer, frisch entlassen und leid
+ enschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte Geschäftsfrau P
+ ascaline mit beachtlichem Männerverschleiß und Wanda, die sich nach ihre
+ r geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier Frauen, die nicht
+  unterschiedlicher sein könnten – bis auf eins: Männer. Und den Frust 
+ darüber.\nWas als zufällige Begegnung zwischen Betonpfeilern beginnt, wi
+ rd zur rasanten Achterbahnfahrt voller bissiger Wahrheiten, peinlicher Ges
+ tändnisse und ehrlicher Frauenpower – eine improvisierte Gruppentherapi
+ e ohne Diplom, dafür mit viel Biss. Lebensentwürfe werden zerpflückt, p
+ hilosophische Steilvorlagen geliefert, man wäscht sich gegenseitig ordent
+ lich den Kopf. Und je später die Nacht, desto steiler die Thesen über M
+ änner und desto kultiger die Hits.\nFür wen?\nFrech, turbulent und herrl
+ ich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlachen. Laut Theater
+  ein Pflichttermin für alle Tussis, Ladys und echte Damen – und ein Üb
+ erlebensratgeber für alle Männer, die schon immer wissen wollten, was Fr
+ auen wirklich bereden, wenn sie unter sich sind.\nDas Prinzregenten Theate
+ r\nDas private Theater in der Prinzregentenstraße spielt seit fast fünf 
+ Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als kleines „Thea
+ ter im Hemshof“ in einem Hinterhof. Der Saal ist klein, die Stimmung fas
+ t familiär – man sitzt nah dran an der Bühne. Parken lässt sich gut i
+ m Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTussipark auf der We
+ bsite des Theaters\nSpielplan und Tickets (Reservix)\nKontakt, Theaterkass
+ e und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Prinzregenten Theat
+ er
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-8/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261212T110000
 UID:62107
 DTSTART;TZID=Europe/Berlin:20261212T120000
 DTEND;TZID=Europe/Berlin:20261212T130000
-DTSTAMP:20261201T222212
+DTSTAMP:20261203T033354
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Ein Tag im Wilhelm-Hack-Museum mal anders: Das Foyer verwandelt
   sich in ein Begegnungscafé mit kleinen künstlerischen Aktionen und eine
@@ -984,7 +1216,7 @@ CREATED:20261212T134437
 UID:61883
 DTSTART;TZID=Europe/Berlin:20261212T140000
 DTEND;TZID=Europe/Berlin:20261212T150000
-DTSTAMP:20261201T222213
+DTSTAMP:20261203T033355
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Offene Atelier öffnet jeden Samstag seine Türen für Kind
  er zwischen sechs und zwölf Jahren.Im bunten Kunstlabor kann gemalt, geze
@@ -1000,11 +1232,53 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/offenes-atelier-150/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261212T150000
+UID:63540
+DTSTART;TZID=Europe/Berlin:20261212T160000
+DTEND;TZID=Europe/Berlin:20261212T170000
+DTSTAMP:20261203T033357
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nWas passiert, wenn vier Frauen, so unterschiedl
+ ich wie Feuer und Wasser, nachts in einem Parkhaus stranden? Normalerweise
+ : warten auf den Pannendienst. Im Prinzregenten Theater wird daraus ein Fe
+ uerwerk aus Humor, Herz und Drama – „Tussipark“ ist die aktuelle Kom
+ ödie im Hemshof.\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Sho
+ pping-Centers: Die gestresste Hausfrau Grit trifft auf Jennifer, frisch en
+ tlassen und leidenschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte 
+ Geschäftsfrau Pascaline mit beachtlichem Männerverschleiß und Wanda, di
+ e sich nach ihrer geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier F
+ rauen, die nicht unterschiedlicher sein könnten – bis auf eins: Männer
+ . Und den Frust darüber.\nWas als zufällige Begegnung zwischen Betonpfei
+ lern beginnt, wird zur rasanten Achterbahnfahrt voller bissiger Wahrheiten
+ , peinlicher Geständnisse und ehrlicher Frauenpower – eine improvisiert
+ e Gruppentherapie ohne Diplom, dafür mit viel Biss. Lebensentwürfe werde
+ n zerpflückt, philosophische Steilvorlagen geliefert, man wäscht sich ge
+ genseitig ordentlich den Kopf. Und je später die Nacht, desto steiler die
+  Thesen über Männer und desto kultiger die Hits.\nFür wen?\nFrech, turb
+ ulent und herrlich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlache
+ n. Laut Theater ein Pflichttermin für alle Tussis, Ladys und echte Damen 
+ – und ein Überlebensratgeber für alle Männer, die schon immer wissen 
+ wollten, was Frauen wirklich bereden, wenn sie unter sich sind.\nDas Prinz
+ regenten Theater\nDas private Theater in der Prinzregentenstraße spielt s
+ eit fast fünf Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als 
+ kleines „Theater im Hemshof“ in einem Hinterhof. Der Saal ist klein, d
+ ie Stimmung fast familiär – man sitzt nah dran an der Bühne. Parken l
+ ässt sich gut im Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTuss
+ ipark auf der Website des Theaters\nSpielplan und Tickets (Reservix)\nKont
+ akt, Theaterkasse und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Pri
+ nzregenten Theater
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-9/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261212T153446
 UID:62608
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261212T203000
-DTSTAMP:20261201T222214
+DTSTAMP:20261203T033359
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Wie durch Zauberei gelangen am 24. Dezember unzählige Pakete u
  nter deutsche Weihnachtsbäume. Schlaue Kinder wissen, dass diese nicht vo
@@ -1032,7 +1306,7 @@ CREATED:20261212T190000
 UID:62927
 DTSTART;TZID=Europe/Berlin:20261212T200000
 DTEND;TZID=Europe/Berlin:20261212T210000
-DTSTAMP:20261201T222216
+DTSTAMP:20261203T033400
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Seit 1988 widmet sich der 1. Verein für türkische Kunstmusik 
@@ -1061,11 +1335,34 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/1-verein-fuer-tuerkische-kunstmus
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261212T213000
+UID:63534
+DTSTART;TZID=Europe/Berlin:20261212T223000
+DTEND;TZID=Europe/Berlin:20261212T233000
+DTSTAMP:20261203T033403
+LOCATION:
+DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
+  für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
+ iner Version, die eindeutig nicht mehr für Kinder gedacht ist. Rotkäppch
+ en diskutiert Dating-Regeln im dunklen Wald, Schneewittchen muss mit siebe
+ n überfürsorglichen Mitbewohnern klarkommen, und Dornröschen beschwert 
+ sich darüber, dass ein Fremder sie ungefragt wachküsst.\nJeder Sketch ni
+ mmt ein klassisches Märchen und überträgt es in die Welt moderner Bezie
+ hungen, Dating-Apps, Eifersucht, Missverständnisse und übertriebener Rom
+ antik. Die Figuren erkennen schnell, dass „und sie lebten glücklich bis
+  ans Ende ihrer Tage“ im echten Leben viel komplizierter ist.\nQuelle: p
+ rinzregenten-theater.de, Bild: Prinzregenten Theater
+SUMMARY:Mitternachtsspitzen
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/mitternachtsspitzen-4/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261213T001639
 UID:62112
 DTSTART;TZID=Europe/Berlin:20261213T140000
 DTEND;TZID=Europe/Berlin:20261213T150000
-DTSTAMP:20261201T222217
+DTSTAMP:20261203T033404
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In diesem inklusiven Weihnachts-Workshop entdecken wir Kunst je
  nseits des Sehens. Gemeinsam erkunden wir Materialien, formen im Blind-Mod
@@ -1088,7 +1385,7 @@ CREATED:20261213T111206
 UID:60923
 DTSTART;TZID=Europe/Berlin:20261213T110000
 DTEND;TZID=Europe/Berlin:20261213T120000
-DTSTAMP:20261201T222219
+DTSTAMP:20261203T033406
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Mit dem in Tiflis geborenen Sandro Nebieridze schickt sich ei
@@ -1112,11 +1409,38 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/sandro-nebieridze/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261213T140000
+UID:63529
+DTSTART;TZID=Europe/Berlin:20261213T150000
+DTEND;TZID=Europe/Berlin:20261213T160000
+DTSTAMP:20261203T033408
+LOCATION:
+DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
+ eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
+ g ist ein Zusammenspiel aus bekannten und neuen Figuren, die die beiden Ki
+ nder durch ihren Irrweg durch den teils freundlichen aber stellenweise auc
+ h unheimlichen Wald begleiten. Hase Willi, ein richtiger Angsthase und die
+  beiden frechen Raben helfen den Beiden und zeigen ihnen, dass es für jed
+ e Situation einen Ausweg gibt… Wäre da nicht plötzlich das verlockende
+ , aus Lebkuchen gebaute Knusperhäuschen, das einer bösen Hexe gehört. E
+ s kommt, wie es kommen muss… Hänsel und Gretel geraten in die Fänge de
+ r Hexe und müssen all ihren Mut zusammen nehmen, um sich zu befreien! Doc
+ h am Ende wird alles gut! Ein sehr lehrreiches Märchen darüber, was pass
+ ieren kann, wenn man mit Fremden mitgeht… aber auch über Mut, Zusammenh
+ alt, Freundschaft und Liebe in der Familie.\nQuelle: prinzregenten-theater
+ .de, Bild: Prinzregenten Theater
+SUMMARY:Hänsel, Gretel und Willi der Angsthase
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/haensel-gretel-und-willi-der-angs
+ thase-5/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261213T153705
 UID:62614
 DTSTART;TZID=Europe/Berlin:20261213T160000
 DTEND;TZID=Europe/Berlin:20261213T170000
-DTSTAMP:20261201T222220
+DTSTAMP:20261203T033410
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Im Café Concert Christmas führen Carolin Grein und die Sachs-
  Band durch verschiede Winterlandschaften und Weihnachtsstimmungen, und dab
@@ -1142,11 +1466,52 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/cafe-concert-christmas-2/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261213T170000
+UID:63541
+DTSTART;TZID=Europe/Berlin:20261213T180000
+DTEND;TZID=Europe/Berlin:20261213T190000
+DTSTAMP:20261203T033411
+LOCATION:
+DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
+ d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
+  Pannendienst. Im Prinzregenten Theater wird daraus ein Feuerwerk aus Humo
+ r, Herz und Drama – „Tussipark“ ist die aktuelle Komödie im Hemshof
+ .\nDarum geht’s\nNach Ladenschluss im Parkhaus eines Shopping-Centers: D
+ ie gestresste Hausfrau Grit trifft auf Jennifer, frisch entlassen und leid
+ enschaftliche Karaoke-Sängerin. Dazu kommen die eiskalte Geschäftsfrau P
+ ascaline mit beachtlichem Männerverschleiß und Wanda, die sich nach ihre
+ r geplatzten Hochzeit in ihrem Auto verschanzt hat. Vier Frauen, die nicht
+  unterschiedlicher sein könnten – bis auf eins: Männer. Und den Frust 
+ darüber.\nWas als zufällige Begegnung zwischen Betonpfeilern beginnt, wi
+ rd zur rasanten Achterbahnfahrt voller bissiger Wahrheiten, peinlicher Ges
+ tändnisse und ehrlicher Frauenpower – eine improvisierte Gruppentherapi
+ e ohne Diplom, dafür mit viel Biss. Lebensentwürfe werden zerpflückt, p
+ hilosophische Steilvorlagen geliefert, man wäscht sich gegenseitig ordent
+ lich den Kopf. Und je später die Nacht, desto steiler die Thesen über M
+ änner und desto kultiger die Hits.\nFür wen?\nFrech, turbulent und herrl
+ ich direkt: ein Abend zum Mitsingen, Mitweinen und Mitlachen. Laut Theater
+  ein Pflichttermin für alle Tussis, Ladys und echte Damen – und ein Üb
+ erlebensratgeber für alle Männer, die schon immer wissen wollten, was Fr
+ auen wirklich bereden, wenn sie unter sich sind.\nDas Prinzregenten Theate
+ r\nDas private Theater in der Prinzregentenstraße spielt seit fast fünf 
+ Jahrzehnten heitere Abendunterhaltung, angefangen 1977 als kleines „Thea
+ ter im Hemshof“ in einem Hinterhof. Der Saal ist klein, die Stimmung fas
+ t familiär – man sitzt nah dran an der Bühne. Parken lässt sich gut i
+ m Parkhaus Mottstraße, zwei Minuten zu Fuß.\nLinks\nTussipark auf der We
+ bsite des Theaters\nSpielplan und Tickets (Reservix)\nKontakt, Theaterkass
+ e und Anfahrt\nQuelle: prinzregenten-theater.de, Bild: Prinzregenten Theat
+ er
+SUMMARY:Tussipark
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/tussipark-10/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261213T215532
 UID:61914
 DTSTART;TZID=Europe/Berlin:20261213T110000
 DTEND;TZID=Europe/Berlin:20261213T120000
-DTSTAMP:20261201T222222
+DTSTAMP:20261203T033413
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Kunstangebot für Menschen mit Demenz und ihre AngehörigenMens
  chen mit Demenz und ihre Angehörigen haben die Möglichkeit, im Museumsat
@@ -1166,11 +1531,38 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/gemeinsam-kreativ-kunstangebot-fu
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261217T180000
+UID:63481
+DTSTART;TZID=Europe/Berlin:20261217T190000
+DTEND;TZID=Europe/Berlin:20261217T200000
+DTSTAMP:20261203T033415
+LOCATION:
+DESCRIPTION:Wiederaufnahme\nDie attraktive, wie knallharte Geschäftsfrau S
+ arah will ihrem vom Erfolg besessenen Vater heute Abend seinen zukünftige
+ n Schwiegersohn vorstellen und hat sich dafür eigentlich einen richtigen 
+ George Clooney bei der Agentur geordert. Aber durch eine Verwechslung bei 
+ der Agentur „Rent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich 
+ in eine völlig andere Situation. Schnell wird er dem gehobenen Milieu ent
+ sprechend gekleidet und grob über die Details seiner angeblichen Beziehun
+ g zu Sarah unterrichtet. Gabriel soll einen erfolgreichen Schönheitschiru
+ rgen im mittleren Alter mimen, der Tennis spielt und Marathon läuft. Noch
+  bevor er so richtig versteht, was hier eigentlich gespielt wird, wird sei
+ n Improvisationstalent ordentlich auf die Probe gestellt. Als Papa Karl mi
+ t Juanita, seiner Ehefrau Nummer vier, die Bühne betritt und die Lügenbl
+ ase in jedem Moment zu platzen droht, offenbart sich immer mehr, dass hier
+  alle Anwesenden nur eine Rolle spielen…\nQuelle: prinzregenten-theater.
+ de, Bild: Prinzregenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261217T190000
 UID:62928
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T210000
-DTSTAMP:20261201T222223
+DTSTAMP:20261203T033417
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -1194,7 +1586,7 @@ CREATED:20261217T190000
 UID:62929
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261219T210000
-DTSTAMP:20261201T222225
+DTSTAMP:20261203T033419
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Donnerstag, 17.12. ab 20:00\nDie Ausstellungseröffnung\nPhanta
@@ -1251,7 +1643,7 @@ CREATED:20261217T190000
 UID:62969
 DTSTART;TZID=Europe/Berlin:20261217T200000
 DTEND;TZID=Europe/Berlin:20261217T210000
-DTSTAMP:20261201T222226
+DTSTAMP:20261203T033421
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nAb dem dritten Mal darf man wohl von einer liebge
@@ -1276,7 +1668,7 @@ CREATED:20261218T112118
 UID:60932
 DTSTART;TZID=Europe/Berlin:20261218T180000
 DTEND;TZID=Europe/Berlin:20261218T190000
-DTSTAMP:20261201T222228
+DTSTAMP:20261203T033423
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Mitsingkonzert mit der Fire Evening House BandHeißer Glühwein
@@ -1299,7 +1691,7 @@ CREATED:20261218T153711
 UID:62615
 DTSTART;TZID=Europe/Berlin:20261218T193000
 DTEND;TZID=Europe/Berlin:20261218T203000
-DTSTAMP:20261201T222229
+DTSTAMP:20261203T033425
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Pina Bausch ist unbestritten eine der bedeutendsten Choreograph
  innen des 20. Jahrhunderts. Unter ihrer Leitung erlangte das Tanztheater W
@@ -1343,7 +1735,7 @@ CREATED:20261218T154456
 UID:62629
 DTSTART;TZID=Europe/Berlin:20261218T220000
 DTEND;TZID=Europe/Berlin:20261218T230000
-DTSTAMP:20261201T222231
+DTSTAMP:20261203T033427
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Seit einem Vierteljahrhundert ist das Münchner Kollektiv Expre
  ss Brass Band nun schon mit rund 20 Musiker*innen im internationalen Musik
@@ -1361,11 +1753,38 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/express-brass-band/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261218T190000
+UID:63484
+DTSTART;TZID=Europe/Berlin:20261218T200000
+DTEND;TZID=Europe/Berlin:20261218T210000
+DTSTAMP:20261203T033429
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-3/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261219T001824
 UID:62117
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T200000
-DTSTAMP:20261201T222232
+DTSTAMP:20261203T033431
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die erfolgreiche Konzertreihe “Ditzner‘s Club” im Wilhelm
  -Hack-Museum geht in eine neue Runde. Gastgeber Erwin Ditzner, einer der b
@@ -1405,7 +1824,7 @@ CREATED:20261219T134437
 UID:61884
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T150000
-DTSTAMP:20261201T222234
+DTSTAMP:20261203T033433
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Offene Atelier öffnet jeden Samstag seine Türen für Kind
  er zwischen sechs und zwölf Jahren.Im bunten Kunstlabor kann gemalt, geze
@@ -1421,11 +1840,39 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/offenes-atelier-151/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261219T150000
+UID:63483
+DTSTART;TZID=Europe/Berlin:20261219T160000
+DTEND;TZID=Europe/Berlin:20261219T170000
+DTSTAMP:20261203T033435
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
+ arah will ihrem vom Erfolg besessenen Vater heute Abend seinen zukünftige
+ n Schwiegersohn vorstellen und hat sich dafür eigentlich einen richtigen 
+ George Clooney bei der Agentur geordert. Aber durch eine Verwechslung bei 
+ der Agentur „Rent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich 
+ in eine völlig andere Situation. Schnell wird er dem gehobenen Milieu ent
+ sprechend gekleidet und grob über die Details seiner angeblichen Beziehun
+ g zu Sarah unterrichtet. Gabriel soll einen erfolgreichen Schönheitschiru
+ rgen im mittleren Alter mimen, der Tennis spielt und Marathon läuft. Noch
+  bevor er so richtig versteht, was hier eigentlich gespielt wird, wird sei
+ n Improvisationstalent ordentlich auf die Probe gestellt. Als Papa Karl mi
+ t Juanita, seiner Ehefrau Nummer vier, die Bühne betritt und die Lügenbl
+ ase in jedem Moment zu platzen droht, offenbart sich immer mehr, dass hier
+  alle Anwesenden nur eine Rolle spielen…\nQuelle: prinzregenten-theater.
+ de, Bild: Prinzregenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-2/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261219T154142
 UID:62625
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T203000
-DTSTAMP:20261201T222235
+DTSTAMP:20261203T033436
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Pina Bausch ist unbestritten eine der bedeutendsten Choreograph
  innen des 20. Jahrhunderts. Unter ihrer Leitung erlangte das Tanztheater W
@@ -1469,7 +1916,7 @@ CREATED:20261219T154701
 UID:62635
 DTSTART;TZID=Europe/Berlin:20261219T220000
 DTEND;TZID=Europe/Berlin:20261219T230000
-DTSTAMP:20261201T222236
+DTSTAMP:20261203T033438
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Seit einem Vierteljahrhundert ist das Münchner Kollektiv Expre
  ss Brass Band nun schon mit rund 20 Musiker*innen im internationalen Musik
@@ -1487,11 +1934,34 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/express-brass-band-2/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261219T213000
+UID:63533
+DTSTART;TZID=Europe/Berlin:20261219T223000
+DTEND;TZID=Europe/Berlin:20261219T233000
+DTSTAMP:20261203T033440
+LOCATION:
+DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
+  für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
+ iner Version, die eindeutig nicht mehr für Kinder gedacht ist. Rotkäppch
+ en diskutiert Dating-Regeln im dunklen Wald, Schneewittchen muss mit siebe
+ n überfürsorglichen Mitbewohnern klarkommen, und Dornröschen beschwert 
+ sich darüber, dass ein Fremder sie ungefragt wachküsst.\nJeder Sketch ni
+ mmt ein klassisches Märchen und überträgt es in die Welt moderner Bezie
+ hungen, Dating-Apps, Eifersucht, Missverständnisse und übertriebener Rom
+ antik. Die Figuren erkennen schnell, dass „und sie lebten glücklich bis
+  ans Ende ihrer Tage“ im echten Leben viel komplizierter ist.\nQuelle: p
+ rinzregenten-theater.de, Bild: Prinzregenten Theater
+SUMMARY:Mitternachtsspitzen
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/mitternachtsspitzen-3/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261220T002238
 UID:62122
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T120000
-DTSTAMP:20261201T222238
+DTSTAMP:20261203T033442
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Alle zwei Wochen sonntags veranstaltet die Pfälzische Musikges
  ellschaft e.V. Konzertmatineen im Museum. Quelle: Wilhelm-Hack-Museum, Bil
@@ -1508,7 +1978,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261221
 CREATED:20261220T094950
 UID:62287
-DTSTAMP:20261201T222239
+DTSTAMP:20261203T033444
 LOCATION:
 DESCRIPTION:Im Repair Café der BetonbLUme kannst du Kleidung und andere Li
  eblingsstücke reparieren, verschönern oder ihnen ein neues Leben schenke
@@ -1536,11 +2006,38 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/repair-cafe-betonblume-4/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261220T140000
+UID:63528
+DTSTART;TZID=Europe/Berlin:20261220T150000
+DTEND;TZID=Europe/Berlin:20261220T160000
+DTSTAMP:20261203T033445
+LOCATION:
+DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
+ eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
+ g ist ein Zusammenspiel aus bekannten und neuen Figuren, die die beiden Ki
+ nder durch ihren Irrweg durch den teils freundlichen aber stellenweise auc
+ h unheimlichen Wald begleiten. Hase Willi, ein richtiger Angsthase und die
+  beiden frechen Raben helfen den Beiden und zeigen ihnen, dass es für jed
+ e Situation einen Ausweg gibt… Wäre da nicht plötzlich das verlockende
+ , aus Lebkuchen gebaute Knusperhäuschen, das einer bösen Hexe gehört. E
+ s kommt, wie es kommen muss… Hänsel und Gretel geraten in die Fänge de
+ r Hexe und müssen all ihren Mut zusammen nehmen, um sich zu befreien! Doc
+ h am Ende wird alles gut! Ein sehr lehrreiches Märchen darüber, was pass
+ ieren kann, wenn man mit Fremden mitgeht… aber auch über Mut, Zusammenh
+ alt, Freundschaft und Liebe in der Familie.\nQuelle: prinzregenten-theater
+ .de, Bild: Prinzregenten Theater
+SUMMARY:Hänsel, Gretel und Willi der Angsthase
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/haensel-gretel-und-willi-der-angs
+ thase-4/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261220T151354
 UID:62556
 DTSTART;TZID=Europe/Berlin:20261220T203000
 DTEND;TZID=Europe/Berlin:20261220T213000
-DTSTAMP:20261201T222241
+DTSTAMP:20261203T033447
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Carlos Gardel (1890-1935) zählt zu den bedeutendsten Stimmen d
  es klassischen Tangos, wodurch er zu einer zentralen Persönlichkeit der T
@@ -1562,7 +2059,7 @@ CREATED:20261220T154147
 UID:62626
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T190000
-DTSTAMP:20261201T222242
+DTSTAMP:20261203T033449
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Pina Bausch ist unbestritten eine der bedeutendsten Choreograph
  innen des 20. Jahrhunderts. Unter ihrer Leitung erlangte das Tanztheater W
@@ -1602,11 +2099,38 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/vollmond-3/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261220T170000
+UID:63493
+DTSTART;TZID=Europe/Berlin:20261220T180000
+DTEND;TZID=Europe/Berlin:20261220T190000
+DTSTAMP:20261203T033450
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-12/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20261222T183000
 UID:62630
 DTSTART;TZID=Europe/Berlin:20261222T193000
 DTEND;TZID=Europe/Berlin:20261222T203000
-DTSTAMP:20261201T222245
+DTSTAMP:20261203T033454
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:So besinnlich, überraschend, und glitzernd wie die Weihnachtsz
  eit selbst:Nina Petri liest Gedichte und Prosa von Erich Kästner, Mascha 
@@ -1637,11 +2161,230 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/morgen-kinder-wirds-was-geben/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20261225T170000
+UID:63492
+DTSTART;TZID=Europe/Berlin:20261225T180000
+DTEND;TZID=Europe/Berlin:20261225T190000
+DTSTAMP:20261203T033456
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-11/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261226T150000
+UID:63491
+DTSTART;TZID=Europe/Berlin:20261226T160000
+DTEND;TZID=Europe/Berlin:20261226T170000
+DTSTAMP:20261203T033457
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
+ arah will ihrem vom Erfolg besessenen Vater heute Abend seinen zukünftige
+ n Schwiegersohn vorstellen und hat sich dafür eigentlich einen richtigen 
+ George Clooney bei der Agentur geordert. Aber durch eine Verwechslung bei 
+ der Agentur „Rent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich 
+ in eine völlig andere Situation. Schnell wird er dem gehobenen Milieu ent
+ sprechend gekleidet und grob über die Details seiner angeblichen Beziehun
+ g zu Sarah unterrichtet. Gabriel soll einen erfolgreichen Schönheitschiru
+ rgen im mittleren Alter mimen, der Tennis spielt und Marathon läuft. Noch
+  bevor er so richtig versteht, was hier eigentlich gespielt wird, wird sei
+ n Improvisationstalent ordentlich auf die Probe gestellt. Als Papa Karl mi
+ t Juanita, seiner Ehefrau Nummer vier, die Bühne betritt und die Lügenbl
+ ase in jedem Moment zu platzen droht, offenbart sich immer mehr, dass hier
+  alle Anwesenden nur eine Rolle spielen…\nQuelle: prinzregenten-theater.
+ de, Bild: Prinzregenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-10/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261227T140000
+UID:63527
+DTSTART;TZID=Europe/Berlin:20261227T150000
+DTEND;TZID=Europe/Berlin:20261227T160000
+DTSTAMP:20261203T033459
+LOCATION:
+DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
+ eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
+ g ist ein Zusammenspiel aus bekannten und neuen Figuren, die die beiden Ki
+ nder durch ihren Irrweg durch den teils freundlichen aber stellenweise auc
+ h unheimlichen Wald begleiten. Hase Willi, ein richtiger Angsthase und die
+  beiden frechen Raben helfen den Beiden und zeigen ihnen, dass es für jed
+ e Situation einen Ausweg gibt… Wäre da nicht plötzlich das verlockende
+ , aus Lebkuchen gebaute Knusperhäuschen, das einer bösen Hexe gehört. E
+ s kommt, wie es kommen muss… Hänsel und Gretel geraten in die Fänge de
+ r Hexe und müssen all ihren Mut zusammen nehmen, um sich zu befreien! Doc
+ h am Ende wird alles gut! Ein sehr lehrreiches Märchen darüber, was pass
+ ieren kann, wenn man mit Fremden mitgeht… aber auch über Mut, Zusammenh
+ alt, Freundschaft und Liebe in der Familie.\nQuelle: prinzregenten-theater
+ .de, Bild: Prinzregenten Theater
+SUMMARY:Hänsel, Gretel und Willi der Angsthase
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/haensel-gretel-und-willi-der-angs
+ thase-3/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261227T170000
+UID:63490
+DTSTART;TZID=Europe/Berlin:20261227T180000
+DTEND;TZID=Europe/Berlin:20261227T190000
+DTSTAMP:20261203T033502
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-9/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261230T180000
+UID:63489
+DTSTART;TZID=Europe/Berlin:20261230T190000
+DTEND;TZID=Europe/Berlin:20261230T200000
+DTSTAMP:20261203T033505
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-8/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20261231T160000
+UID:63488
+DTSTART;TZID=Europe/Berlin:20261231T170000
+DTEND;TZID=Europe/Berlin:20261231T180000
+DTSTAMP:20261203T033507
+LOCATION:
+DESCRIPTION:Silvester-Special – An diesem Tag gibt es zwei Vorstellungen:
+  um 17 und um 20 Uhr. Tickets: 17 Uhr · 20 Uhr\nDie attraktive, wie knall
+ harte Geschäftsfrau Sarah will ihrem vom Erfolg besessenen Vater heute Ab
+ end seinen zukünftigen Schwiegersohn vorstellen und hat sich dafür eigen
+ tlich einen richtigen George Clooney bei der Agentur geordert. Aber durch 
+ eine Verwechslung bei der Agentur „Rent-a-friend“ kommt Gabriel, der S
+ paßvogel, plötzlich in eine völlig andere Situation. Schnell wird er de
+ m gehobenen Milieu entsprechend gekleidet und grob über die Details seine
+ r angeblichen Beziehung zu Sarah unterrichtet. Gabriel soll einen erfolgre
+ ichen Schönheitschirurgen im mittleren Alter mimen, der Tennis spielt und
+  Marathon läuft. Noch bevor er so richtig versteht, was hier eigentlich g
+ espielt wird, wird sein Improvisationstalent ordentlich auf die Probe gest
+ ellt. Als Papa Karl mit Juanita, seiner Ehefrau Nummer vier, die Bühne be
+ tritt und die Lügenblase in jedem Moment zu platzen droht, offenbart sich
+  immer mehr, dass hier alle Anwesenden nur eine Rolle spielen…\nQuelle: 
+ prinzregenten-theater.de, Bild: Prinzregenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-7/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270102T150000
+UID:63487
+DTSTART;TZID=Europe/Berlin:20270102T160000
+DTEND;TZID=Europe/Berlin:20270102T170000
+DTSTAMP:20261203T033509
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
+ arah will ihrem vom Erfolg besessenen Vater heute Abend seinen zukünftige
+ n Schwiegersohn vorstellen und hat sich dafür eigentlich einen richtigen 
+ George Clooney bei der Agentur geordert. Aber durch eine Verwechslung bei 
+ der Agentur „Rent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich 
+ in eine völlig andere Situation. Schnell wird er dem gehobenen Milieu ent
+ sprechend gekleidet und grob über die Details seiner angeblichen Beziehun
+ g zu Sarah unterrichtet. Gabriel soll einen erfolgreichen Schönheitschiru
+ rgen im mittleren Alter mimen, der Tennis spielt und Marathon läuft. Noch
+  bevor er so richtig versteht, was hier eigentlich gespielt wird, wird sei
+ n Improvisationstalent ordentlich auf die Probe gestellt. Als Papa Karl mi
+ t Juanita, seiner Ehefrau Nummer vier, die Bühne betritt und die Lügenbl
+ ase in jedem Moment zu platzen droht, offenbart sich immer mehr, dass hier
+  alle Anwesenden nur eine Rolle spielen…\nQuelle: prinzregenten-theater.
+ de, Bild: Prinzregenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-6/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270103T140000
+UID:63524
+DTSTART;TZID=Europe/Berlin:20270103T150000
+DTEND;TZID=Europe/Berlin:20270103T160000
+DTSTAMP:20261203T033511
+LOCATION:
+DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
+ eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
+ g ist ein Zusammenspiel aus bekannten und neuen Figuren, die die beiden Ki
+ nder durch ihren Irrweg durch den teils freundlichen aber stellenweise auc
+ h unheimlichen Wald begleiten. Hase Willi, ein richtiger Angsthase und die
+  beiden frechen Raben helfen den Beiden und zeigen ihnen, dass es für jed
+ e Situation einen Ausweg gibt… Wäre da nicht plötzlich das verlockende
+ , aus Lebkuchen gebaute Knusperhäuschen, das einer bösen Hexe gehört. E
+ s kommt, wie es kommen muss… Hänsel und Gretel geraten in die Fänge de
+ r Hexe und müssen all ihren Mut zusammen nehmen, um sich zu befreien! Doc
+ h am Ende wird alles gut! Ein sehr lehrreiches Märchen darüber, was pass
+ ieren kann, wenn man mit Fremden mitgeht… aber auch über Mut, Zusammenh
+ alt, Freundschaft und Liebe in der Familie.\nQuelle: prinzregenten-theater
+ .de, Bild: Prinzregenten Theater
+SUMMARY:Hänsel, Gretel und Willi der Angsthase
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/haensel-gretel-und-willi-der-angs
+ thase/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270103T153643
 UID:57302
 DTSTART;TZID=Europe/Berlin:20270103T180000
 DTEND;TZID=Europe/Berlin:20270103T190000
-DTSTAMP:20261201T222246
+DTSTAMP:20261203T033513
 LOCATION:
 DESCRIPTION:Ein Konzertabend, der das Wesentliche feiert: die Stimme. Mit d
  er Jubiläumstournee 2026/2027 blickt „Die Himmlische Nacht der Tenöre
@@ -1689,11 +2432,143 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/die-himmlische-nacht-der-tenoere-
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270103T170000
+UID:63486
+DTSTART;TZID=Europe/Berlin:20270103T180000
+DTEND;TZID=Europe/Berlin:20270103T190000
+DTSTAMP:20261203T033515
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-5/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270107T180000
+UID:63485
+DTSTART;TZID=Europe/Berlin:20270107T190000
+DTEND;TZID=Europe/Berlin:20270107T200000
+DTSTAMP:20261203T033517
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-4/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270108T190000
+UID:63496
+DTSTART;TZID=Europe/Berlin:20270108T200000
+DTEND;TZID=Europe/Berlin:20270108T210000
+DTSTAMP:20261203T033518
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-15/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270109T150000
+UID:63495
+DTSTART;TZID=Europe/Berlin:20270109T160000
+DTEND;TZID=Europe/Berlin:20270109T170000
+DTSTAMP:20261203T033520
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
+ arah will ihrem vom Erfolg besessenen Vater heute Abend seinen zukünftige
+ n Schwiegersohn vorstellen und hat sich dafür eigentlich einen richtigen 
+ George Clooney bei der Agentur geordert. Aber durch eine Verwechslung bei 
+ der Agentur „Rent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich 
+ in eine völlig andere Situation. Schnell wird er dem gehobenen Milieu ent
+ sprechend gekleidet und grob über die Details seiner angeblichen Beziehun
+ g zu Sarah unterrichtet. Gabriel soll einen erfolgreichen Schönheitschiru
+ rgen im mittleren Alter mimen, der Tennis spielt und Marathon läuft. Noch
+  bevor er so richtig versteht, was hier eigentlich gespielt wird, wird sei
+ n Improvisationstalent ordentlich auf die Probe gestellt. Als Papa Karl mi
+ t Juanita, seiner Ehefrau Nummer vier, die Bühne betritt und die Lügenbl
+ ase in jedem Moment zu platzen droht, offenbart sich immer mehr, dass hier
+  alle Anwesenden nur eine Rolle spielen…\nQuelle: prinzregenten-theater.
+ de, Bild: Prinzregenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-14/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270109T213000
+UID:63532
+DTSTART;TZID=Europe/Berlin:20270109T223000
+DTEND;TZID=Europe/Berlin:20270109T233000
+DTSTAMP:20261203T033522
+LOCATION:
+DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
+  für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
+ iner Version, die eindeutig nicht mehr für Kinder gedacht ist. Rotkäppch
+ en diskutiert Dating-Regeln im dunklen Wald, Schneewittchen muss mit siebe
+ n überfürsorglichen Mitbewohnern klarkommen, und Dornröschen beschwert 
+ sich darüber, dass ein Fremder sie ungefragt wachküsst.\nJeder Sketch ni
+ mmt ein klassisches Märchen und überträgt es in die Welt moderner Bezie
+ hungen, Dating-Apps, Eifersucht, Missverständnisse und übertriebener Rom
+ antik. Die Figuren erkennen schnell, dass „und sie lebten glücklich bis
+  ans Ende ihrer Tage“ im echten Leben viel komplizierter ist.\nQuelle: p
+ rinzregenten-theater.de, Bild: Prinzregenten Theater
+SUMMARY:Mitternachtsspitzen
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/mitternachtsspitzen-2/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270113T141736
 UID:61206
 DTSTART;TZID=Europe/Berlin:20270113T193000
 DTEND;TZID=Europe/Berlin:20270113T203000
-DTSTAMP:20261201T222248
+DTSTAMP:20261203T033524
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Preisfrage: Warum hat eine handelsübliche Compact-Disc eine Sp
@@ -1728,7 +2603,7 @@ CREATED:20270114T122322
 UID:60605
 DTSTART;TZID=Europe/Berlin:20270114T193000
 DTEND;TZID=Europe/Berlin:20270114T203000
-DTSTAMP:20261201T222249
+DTSTAMP:20261203T033526
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Poetry Slam, das ist die Kunst, Worte zu verdichten, Emotionen 
@@ -1752,7 +2627,7 @@ CREATED:20270115T143623
 UID:61225
 DTSTART;TZID=Europe/Berlin:20270115T193000
 DTEND;TZID=Europe/Berlin:20270115T203000
-DTSTAMP:20261201T222251
+DTSTAMP:20261203T033527
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Nicht alles, was die Philharmonix machen, ist klassische Musi
@@ -1776,11 +2651,130 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/philharmonix-the-vienna-berlin-mu
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270115T190000
+UID:63494
+DTSTART;TZID=Europe/Berlin:20270115T200000
+DTEND;TZID=Europe/Berlin:20270115T210000
+DTSTAMP:20261203T033529
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-13/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270116T150000
+UID:63500
+DTSTART;TZID=Europe/Berlin:20270116T160000
+DTEND;TZID=Europe/Berlin:20270116T170000
+DTSTAMP:20261203T033531
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
+ arah will ihrem vom Erfolg besessenen Vater heute Abend seinen zukünftige
+ n Schwiegersohn vorstellen und hat sich dafür eigentlich einen richtigen 
+ George Clooney bei der Agentur geordert. Aber durch eine Verwechslung bei 
+ der Agentur „Rent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich 
+ in eine völlig andere Situation. Schnell wird er dem gehobenen Milieu ent
+ sprechend gekleidet und grob über die Details seiner angeblichen Beziehun
+ g zu Sarah unterrichtet. Gabriel soll einen erfolgreichen Schönheitschiru
+ rgen im mittleren Alter mimen, der Tennis spielt und Marathon läuft. Noch
+  bevor er so richtig versteht, was hier eigentlich gespielt wird, wird sei
+ n Improvisationstalent ordentlich auf die Probe gestellt. Als Papa Karl mi
+ t Juanita, seiner Ehefrau Nummer vier, die Bühne betritt und die Lügenbl
+ ase in jedem Moment zu platzen droht, offenbart sich immer mehr, dass hier
+  alle Anwesenden nur eine Rolle spielen…\nQuelle: prinzregenten-theater.
+ de, Bild: Prinzregenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-17/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270117T170000
+UID:63499
+DTSTART;TZID=Europe/Berlin:20270117T180000
+DTEND;TZID=Europe/Berlin:20270117T190000
+DTSTAMP:20261203T033533
+LOCATION:
+DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
+ vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
+ vorstellen und hat sich dafür eigentlich einen richtigen George Clooney b
+ ei der Agentur geordert. Aber durch eine Verwechslung bei der Agentur „R
+ ent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich in eine völlig 
+ andere Situation. Schnell wird er dem gehobenen Milieu entsprechend geklei
+ det und grob über die Details seiner angeblichen Beziehung zu Sarah unter
+ richtet. Gabriel soll einen erfolgreichen Schönheitschirurgen im mittlere
+ n Alter mimen, der Tennis spielt und Marathon läuft. Noch bevor er so ric
+ htig versteht, was hier eigentlich gespielt wird, wird sein Improvisations
+ talent ordentlich auf die Probe gestellt. Als Papa Karl mit Juanita, seine
+ r Ehefrau Nummer vier, die Bühne betritt und die Lügenblase in jedem Mom
+ ent zu platzen droht, offenbart sich immer mehr, dass hier alle Anwesenden
+  nur eine Rolle spielen…\nQuelle: prinzregenten-theater.de, Bild: Prinzr
+ egenten Theater
+SUMMARY:Rent-a-Friend
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend-16/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270121T180000
+UID:63497
+DTSTART;TZID=Europe/Berlin:20270121T190000
+DTEND;TZID=Europe/Berlin:20270121T200000
+DTSTAMP:20261203T033534
+LOCATION:
+DESCRIPTION:Wiederaufnahme\nGünter German ist Schichtarbeiter und Gewerksc
+ haftler. Wenn sich einer in den Vordergrund spielt, dann ist er es. Er ist
+  ein Vorzeigeexemplar von einem sogenannten Wichtigtuer, der aber dann all
+ es durch´s Vergrößerungsglas sieht, wenn die Nachbarn, Kollegen und Bek
+ annten mal was falsch machen. „In moiner Familie iss jo schließlich all
+ es normal“. Doch in Wirklichkeit sieht das anders aus. Seine Frau Anita 
+ wirft sein sauer verdientes Geld geradezu zum Fenster raus. Sie ist Hausfr
+ au und Avonberaterin sowie leidenschaftliche QVC-Seher- und Bestellerin. U
+ nd sie bestellt und bestellt. Sie hat nicht nur ihr Haushaltsgeld für dub
+ iose Versicherungen und Käufe an der Haustüre verspekuliert, nein sie ha
+ t auch sehr hohe Schulden gemacht; ein Kredithai hat ihr mir Wucherzinsen 
+ ein Darlehen aufgeschwatzt. Jetzt soll sie es zurück bezahlen, aber wie? 
+ Die Nachbarin Anitas, Haushalts- und Helferin in der Not, Aische, muss ret
+ ten, was zu retten ist. Bloß Günter darf davon ja nichts erfahren, denn 
+ Aische, die Nachbarin, ist, wie der Name verrät, keine Deutsche. Der Sohn
+  Kevin hat keine besondere Vorstellung, sein Leben zu gestalten und die To
+ chter Gaby hat sich in einen Polizisten verliebt, der eingedeutscht werden
+  muss, damit er für die Familie standesgemäß wird. Und dann die Schwier
+ igkeiten im Geschäft! Aber „de German“ wie er genannt wird, ist ja ni
+ cht umsonst Gewerkschaftler und als solcher lässt man sich nicht unterkri
+ egen, schließlich weiß er, wie immer, alles besser. Aber sein Chef hat d
+ a ganz besondere Ansichten. Außerdem gehen ihm die vielen Ausländer hier
+  im Hemshof ganz schön auf die Nerven. Das alles ist kaum auszuhalten! Er
+ leben Sie die Schicksalsjahre eines Hemshöfers.\nQuelle: prinzregenten-th
+ eater.de, Bild: Prinzregenten Theater
+SUMMARY:Familie Germann
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/familie-germann/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270122T132816
 UID:62337
 DTSTART;TZID=Europe/Berlin:20270122T193000
 DTEND;TZID=Europe/Berlin:20270122T203000
-DTSTAMP:20261201T222252
+DTSTAMP:20261203T033536
 LOCATION:
 DESCRIPTION:In einer kleinen Stadt, die überall sein könnte, geht es gem
  ächlich zu. Die Bürgerinnen und Bürger gehen ihren Geschäften nach, ü
@@ -1816,11 +2810,48 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/der-drache-4/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270122T190000
+UID:63523
+DTSTART;TZID=Europe/Berlin:20270122T200000
+DTEND;TZID=Europe/Berlin:20270122T210000
+DTSTAMP:20261203T033538
+LOCATION:
+DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
+ ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
+ mplar von einem sogenannten Wichtigtuer, der aber dann alles durch´s Verg
+ rößerungsglas sieht, wenn die Nachbarn, Kollegen und Bekannten mal was f
+ alsch machen. „In moiner Familie iss jo schließlich alles normal“. Do
+ ch in Wirklichkeit sieht das anders aus. Seine Frau Anita wirft sein sauer
+  verdientes Geld geradezu zum Fenster raus. Sie ist Hausfrau und Avonberat
+ erin sowie leidenschaftliche QVC-Seher- und Bestellerin. Und sie bestellt 
+ und bestellt. Sie hat nicht nur ihr Haushaltsgeld für dubiose Versicherun
+ gen und Käufe an der Haustüre verspekuliert, nein sie hat auch sehr hohe
+  Schulden gemacht; ein Kredithai hat ihr mir Wucherzinsen ein Darlehen auf
+ geschwatzt. Jetzt soll sie es zurück bezahlen, aber wie? Die Nachbarin An
+ itas, Haushalts- und Helferin in der Not, Aische, muss retten, was zu rett
+ en ist. Bloß Günter darf davon ja nichts erfahren, denn Aische, die Nach
+ barin, ist, wie der Name verrät, keine Deutsche. Der Sohn Kevin hat keine
+  besondere Vorstellung, sein Leben zu gestalten und die Tochter Gaby hat s
+ ich in einen Polizisten verliebt, der eingedeutscht werden muss, damit er 
+ für die Familie standesgemäß wird. Und dann die Schwierigkeiten im Gesc
+ häft! Aber „de German“ wie er genannt wird, ist ja nicht umsonst Gewe
+ rkschaftler und als solcher lässt man sich nicht unterkriegen, schließli
+ ch weiß er, wie immer, alles besser. Aber sein Chef hat da ganz besondere
+  Ansichten. Außerdem gehen ihm die vielen Ausländer hier im Hemshof ganz
+  schön auf die Nerven. Das alles ist kaum auszuhalten! Erleben Sie die Sc
+ hicksalsjahre eines Hemshöfers.\nQuelle: prinzregenten-theater.de, Bild: 
+ Prinzregenten Theater
+SUMMARY:Familie Germann
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/familie-germann-4/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270123T111751
 UID:56971
 DTSTART;TZID=Europe/Berlin:20270123T150000
 DTEND;TZID=Europe/Berlin:20270123T160000
-DTSTAMP:20261201T222253
+DTSTAMP:20261203T033540
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Zwischen Traumwelt und Wirklichkeit: Im Musical-Highlight „Sc
  hneekönigin“ wird das Publikum Teil eines spannenden Abenteuers mit zau
@@ -1859,7 +2890,7 @@ CREATED:20270123T133010
 UID:62342
 DTSTART;TZID=Europe/Berlin:20270123T193000
 DTEND;TZID=Europe/Berlin:20270123T203000
-DTSTAMP:20261201T222255
+DTSTAMP:20261203T033542
 LOCATION:
 DESCRIPTION:In einer kleinen Stadt, die überall sein könnte, geht es gem
  ächlich zu. Die Bürgerinnen und Bürger gehen ihren Geschäften nach, ü
@@ -1895,11 +2926,138 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/der-drache-5/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270123T150000
+UID:63502
+DTSTART;TZID=Europe/Berlin:20270123T160000
+DTEND;TZID=Europe/Berlin:20270123T170000
+DTSTAMP:20261203T033543
+LOCATION:
+DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
+ Tickets: 16 Uhr · 19 Uhr\nGünter German ist Schichtarbeiter und Gewerksc
+ haftler. Wenn sich einer in den Vordergrund spielt, dann ist er es. Er ist
+  ein Vorzeigeexemplar von einem sogenannten Wichtigtuer, der aber dann all
+ es durch´s Vergrößerungsglas sieht, wenn die Nachbarn, Kollegen und Bek
+ annten mal was falsch machen. „In moiner Familie iss jo schließlich all
+ es normal“. Doch in Wirklichkeit sieht das anders aus. Seine Frau Anita 
+ wirft sein sauer verdientes Geld geradezu zum Fenster raus. Sie ist Hausfr
+ au und Avonberaterin sowie leidenschaftliche QVC-Seher- und Bestellerin. U
+ nd sie bestellt und bestellt. Sie hat nicht nur ihr Haushaltsgeld für dub
+ iose Versicherungen und Käufe an der Haustüre verspekuliert, nein sie ha
+ t auch sehr hohe Schulden gemacht; ein Kredithai hat ihr mir Wucherzinsen 
+ ein Darlehen aufgeschwatzt. Jetzt soll sie es zurück bezahlen, aber wie? 
+ Die Nachbarin Anitas, Haushalts- und Helferin in der Not, Aische, muss ret
+ ten, was zu retten ist. Bloß Günter darf davon ja nichts erfahren, denn 
+ Aische, die Nachbarin, ist, wie der Name verrät, keine Deutsche. Der Sohn
+  Kevin hat keine besondere Vorstellung, sein Leben zu gestalten und die To
+ chter Gaby hat sich in einen Polizisten verliebt, der eingedeutscht werden
+  muss, damit er für die Familie standesgemäß wird. Und dann die Schwier
+ igkeiten im Geschäft! Aber „de German“ wie er genannt wird, ist ja ni
+ cht umsonst Gewerkschaftler und als solcher lässt man sich nicht unterkri
+ egen, schließlich weiß er, wie immer, alles besser. Aber sein Chef hat d
+ a ganz besondere Ansichten. Außerdem gehen ihm die vielen Ausländer hier
+  im Hemshof ganz schön auf die Nerven. Das alles ist kaum auszuhalten! Er
+ leben Sie die Schicksalsjahre eines Hemshöfers.\nQuelle: prinzregenten-th
+ eater.de, Bild: Prinzregenten Theater
+SUMMARY:Familie Germann
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/familie-germann-3/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270124T080000
+UID:63359
+DTSTART;TZID=Europe/Berlin:20270124T090000
+DTEND;TZID=Europe/Berlin:20270124T100000
+DTSTAMP:20261203T033545
+LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
+ m Rhein
+DESCRIPTION:Mehr Infos beim Veranstalter
+SUMMARY:Stadtmeisterschaft im Hallenfußball
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/stadtmeisterschaft-im-hallenfussb
+ all/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270124T170000
+UID:63501
+DTSTART;TZID=Europe/Berlin:20270124T180000
+DTEND;TZID=Europe/Berlin:20270124T190000
+DTSTAMP:20261203T033547
+LOCATION:
+DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
+ ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
+ mplar von einem sogenannten Wichtigtuer, der aber dann alles durch´s Verg
+ rößerungsglas sieht, wenn die Nachbarn, Kollegen und Bekannten mal was f
+ alsch machen. „In moiner Familie iss jo schließlich alles normal“. Do
+ ch in Wirklichkeit sieht das anders aus. Seine Frau Anita wirft sein sauer
+  verdientes Geld geradezu zum Fenster raus. Sie ist Hausfrau und Avonberat
+ erin sowie leidenschaftliche QVC-Seher- und Bestellerin. Und sie bestellt 
+ und bestellt. Sie hat nicht nur ihr Haushaltsgeld für dubiose Versicherun
+ gen und Käufe an der Haustüre verspekuliert, nein sie hat auch sehr hohe
+  Schulden gemacht; ein Kredithai hat ihr mir Wucherzinsen ein Darlehen auf
+ geschwatzt. Jetzt soll sie es zurück bezahlen, aber wie? Die Nachbarin An
+ itas, Haushalts- und Helferin in der Not, Aische, muss retten, was zu rett
+ en ist. Bloß Günter darf davon ja nichts erfahren, denn Aische, die Nach
+ barin, ist, wie der Name verrät, keine Deutsche. Der Sohn Kevin hat keine
+  besondere Vorstellung, sein Leben zu gestalten und die Tochter Gaby hat s
+ ich in einen Polizisten verliebt, der eingedeutscht werden muss, damit er 
+ für die Familie standesgemäß wird. Und dann die Schwierigkeiten im Gesc
+ häft! Aber „de German“ wie er genannt wird, ist ja nicht umsonst Gewe
+ rkschaftler und als solcher lässt man sich nicht unterkriegen, schließli
+ ch weiß er, wie immer, alles besser. Aber sein Chef hat da ganz besondere
+  Ansichten. Außerdem gehen ihm die vielen Ausländer hier im Hemshof ganz
+  schön auf die Nerven. Das alles ist kaum auszuhalten! Erleben Sie die Sc
+ hicksalsjahre eines Hemshöfers.\nQuelle: prinzregenten-theater.de, Bild: 
+ Prinzregenten Theater
+SUMMARY:Familie Germann
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/familie-germann-2/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270128T180000
+UID:63615
+DTSTART;TZID=Europe/Berlin:20270128T190000
+DTEND;TZID=Europe/Berlin:20270128T200000
+DTSTAMP:20261203T033549
+LOCATION:
+DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
+ ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
+ mplar von einem sogenannten Wichtigtuer, der aber dann alles durch´s Verg
+ rößerungsglas sieht, wenn die Nachbarn, Kollegen und Bekannten mal was f
+ alsch machen. „In moiner Familie iss jo schließlich alles normal“. Do
+ ch in Wirklichkeit sieht das anders aus. Seine Frau Anita wirft sein sauer
+  verdientes Geld geradezu zum Fenster raus. Sie ist Hausfrau und Avonberat
+ erin sowie leidenschaftliche QVC-Seher- und Bestellerin. Und sie bestellt 
+ und bestellt. Sie hat nicht nur ihr Haushaltsgeld für dubiose Versicherun
+ gen und Käufe an der Haustüre verspekuliert, nein sie hat auch sehr hohe
+  Schulden gemacht; ein Kredithai hat ihr mir Wucherzinsen ein Darlehen auf
+ geschwatzt. Jetzt soll sie es zurück bezahlen, aber wie? Die Nachbarin An
+ itas, Haushalts- und Helferin in der Not, Aische, muss retten, was zu rett
+ en ist. Bloß Günter darf davon ja nichts erfahren, denn Aische, die Nach
+ barin, ist, wie der Name verrät, keine Deutsche. Der Sohn Kevin hat keine
+  besondere Vorstellung, sein Leben zu gestalten und die Tochter Gaby hat s
+ ich in einen Polizisten verliebt, der eingedeutscht werden muss, damit er 
+ für die Familie standesgemäß wird. Und dann die Schwierigkeiten im Gesc
+ häft! Aber „de German“ wie er genannt wird, ist ja nicht umsonst Gewe
+ rkschaftler und als solcher lässt man sich nicht unterkriegen, schließli
+ ch weiß er, wie immer, alles besser. Aber sein Chef hat da ganz besondere
+  Ansichten. Außerdem gehen ihm die vielen Ausländer hier im Hemshof ganz
+  schön auf die Nerven. Das alles ist kaum auszuhalten! Erleben Sie die Sc
+ hicksalsjahre eines Hemshöfers.\nQuelle: prinzregenten-theater.de, Bild: 
+ Prinzregenten Theater
+SUMMARY:Familie Germann
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/familie-germann-5/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270128T183000
 UID:62970
 DTSTART;TZID=Europe/Berlin:20270128T193000
 DTEND;TZID=Europe/Berlin:20270128T203000
-DTSTAMP:20261201T222256
+DTSTAMP:20261203T033551
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nLeonie Klein, Schlagzeug\nInteraktives Hörspiel-
@@ -1930,7 +3088,7 @@ CREATED:20270130T145606
 UID:61237
 DTSTART;TZID=Europe/Berlin:20270130T150000
 DTEND;TZID=Europe/Berlin:20270130T160000
-DTSTAMP:20261201T222259
+DTSTAMP:20261203T033555
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:In dieser Performance von Leonie Klein dreht sich alles um de
@@ -1953,11 +3111,64 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/1000-beats-per-minute-schulkonzer
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270204T190000
+UID:63358
+DTSTART;TZID=Europe/Berlin:20270204T200000
+DTEND;TZID=Europe/Berlin:20270204T210000
+DTSTAMP:20261203T033557
+LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
+ m Rhein
+DESCRIPTION:Mehr Infos beim Veranstalter
+SUMMARY:Altweiberfasnacht
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/altweiberfasnacht-3/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270205T183000
+UID:63364
+DTSTART;TZID=Europe/Berlin:20270205T193000
+DTEND;TZID=Europe/Berlin:20270205T203000
+DTSTAMP:20261203T033558
+LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:  Ladies und Gentlemen, halten Sie sich fest: Das hier wird ei
+ n Konzert, das klingt wie ein transatlantisches   Roadmovie mit Rhythmus,
+  Swing, Saxofon-Soli und gelegentlicher politischer Ironie. Nixon tanzt, d
+ ie Venus urlaubt in Miami, Harmonien fliegen wie frischgebackene Pancakes 
+ ü ber die Appalachen und Sie werden sich fragen: War das Musik? Ist das S
+ atire oder haben Sie etwa gerade aus Versehen das beste Konzertprogramm de
+ s Jahres erwischt?  Tickets & Infos beim Veranstalter
+SUMMARY:Adams | Copland | Gershwin
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/adams-copland-gershwin-2/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270207T100000
+UID:63365
+DTSTART;TZID=Europe/Berlin:20270207T110000
+DTEND;TZID=Europe/Berlin:20270207T120000
+DTSTAMP:20261203T033600
+LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:  Ladies und Gentlemen, halten Sie sich fest: Das hier wird ei
+ n Konzert, das klingt wie ein transatlantisches   Roadmovie mit Rhythmus,
+  Swing, Saxofon-Soli und gelegentlicher politischer Ironie. Nixon tanzt, d
+ ie Venus urlaubt in Miami, Harmonien fliegen wie frischgebackene Pancakes 
+ ü ber die Appalachen und Sie werden sich fragen: War das Musik? Ist das S
+ atire oder haben Sie etwa gerade aus Versehen das beste Konzertprogramm de
+ s Jahres erwischt? mit gratis Kaffee und Croissants  Tickets & Infos beim 
+ Veranstalter
+SUMMARY:Adams | Copland | Gershwin
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/adams-copland-gershwin/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270207T145828
 UID:61241
 DTSTART;TZID=Europe/Berlin:20270207T110000
 DTEND;TZID=Europe/Berlin:20270207T120000
-DTSTAMP:20261201T222300
+DTSTAMP:20261203T033603
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Clarissa Bevilacqua war schon immer früh dran. Im Alter von n
@@ -1985,7 +3196,7 @@ CREATED:20270210T150630
 UID:61254
 DTSTART;TZID=Europe/Berlin:20270210T193000
 DTEND;TZID=Europe/Berlin:20270210T203000
-DTSTAMP:20261201T222302
+DTSTAMP:20261203T033605
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Zum Beginn der Fastenzeit wird traditionell ordentlich ausgetei
@@ -2016,7 +3227,7 @@ CREATED:20270213T152412
 UID:61269
 DTSTART;TZID=Europe/Berlin:20270213T150000
 DTEND;TZID=Europe/Berlin:20270213T160000
-DTSTAMP:20261201T222305
+DTSTAMP:20261203T033608
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Wenn die Klangpiraten in See stechen, haben sie in ihrer Scha
@@ -2039,11 +3250,44 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/die-klangpiraten-mitmachkonzert-f
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270214T150000
+UID:63345
+DTSTART;TZID=Europe/Berlin:20270214T160000
+DTEND;TZID=Europe/Berlin:20270214T170000
+DTSTAMP:20261203T033610
+LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:Die beiden kauzigen Geschwister im Geiste Dröse und Rupp haben
+  sich mit Leidenschaft der unendlich reichen Welt der Tiere verschrieben, 
+ und dabei gibt es allerhand Fragen zu klären: Warum tanzen Bienen, warum 
+ fliegen Kolibris rückwärts und warum mögen Schafe nur freundliche Gesic
+ hter? Weshalb pupsen Heringe, weshalb wechseln gewisse Fische ihr Geschlec
+ ht und weshalb pfeifen Schnecken gleich ganz auf verschiedene Geschlechter
+ ?Wieso werden bei den Seepferdchen die Männer schwanger, wieso sind Orang
+  Utans die Tenöre der Affen und wieso berauschen sich Koalas dermaßen an
+  den Blättern der Eukalyptusbäume, dass ihnen ab und an die Jungtiere au
+ s dem Beutel fallen? Dröse und Rupp wissen es. Und falls nicht, bringen s
+ ie es in Erfahrung, koste es, was es wolle!Die beiden Forscher*innen sind 
+ auf ihren Expeditionen in das faszinierende Reich der Tiere vor allem den 
+ seltenen, bedrohten und unbekannten Kreaturen auf der Spur. Immer getriebe
+ n von der Frage, was der zweibeinige und felllose Homo sapiens sapiens vom
+  Leben seiner vielfältigen Geschwister lernen kann. Dabei ist kein See zu
+  tief und kein Gipfel zu hoch, um das Leben der geheimnisvollen Tierwesen 
+ zu entdecken.\nAb 6 Jahren\nVorstadttheater Basel\nInszenierung Matthias G
+ ruppDramaturgie Ueli BlumMusik Florian GruppBühne Fabian NicheleKostüme 
+ Benjamin Burgunder\nSTUDIOBÜHNESO, 14.02.27, 16:00 UHRMO, 15.02.27, 10:00
+  UHREinheitspreis 9 € / ermäßigt 6 €Familienpaket 27 €Dauer ca. 70
+  Minuten Tickets & Infos beim Veranstalter
+SUMMARY:Expedition Tierreich
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/expedition-tierreich-2/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270214T152731
 UID:61275
 DTSTART;TZID=Europe/Berlin:20270214T110000
 DTEND;TZID=Europe/Berlin:20270214T120000
-DTSTAMP:20261201T222306
+DTSTAMP:20261203T033612
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Dass klassische Musik in anderen Regionen der Welt einen höher
@@ -2067,11 +3311,44 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/taehe-lee-liiv/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270220T150000
+UID:63348
+DTSTART;TZID=Europe/Berlin:20270220T160000
+DTEND;TZID=Europe/Berlin:20270220T170000
+DTSTAMP:20261203T033617
+LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:Die drei Meisterdetektive Peter Shaw, Bob Andrews und Justus Jo
+ nas müssen wieder einmal einen heiklen Fall lösen. Alles beginnt mit ein
+ er alten, knallgelben Standuhr aus dem Besitz ihres Onkels Justus, die off
+ enbar ein Geheimnis birgt, denn aus welchem Grunde sollte sich sonst plöt
+ zlich Mrs. Wilmers brennend für die Antiquität interessieren? Mit allen 
+ Mitteln will sie die Standuhr ergattern und scheut dabei auch nicht vor Ei
+ nbruch und Erpressung zurück.Im Zuge ihrer Nachforschungen geraten die Fr
+ eunde auf die Fährte von Fred Fireman, einem längst verstorbenen Helden 
+ von Rocky Beach. Mrs. Wilmers und ihr Handlanger sind den Detektiven dicht
+  auf den Fersen und so steigert sich die Spannung der Ermittlungen in ein 
+ fesselndes Kopf-an-Kopf-Rennen.Die Junge Ulmer Bühne bringt Die drei ??? 
+ Kids – Der singende Geist mit einem wandelbaren Bühnenbild, ausgefeilte
+ n Regieeffekten und sechs spielfreudigen Darstellern temporeich und mit gr
+ oßer Dynamik auf die Bühne.\nHier geht's zum Trailer!\nDer singende Geis
+ tVon Ulf Blanck und Boris Pfeiffer nach der Fabel von Robert ArthurAb 8 Ja
+ hren\nJunge Ulmer Bühne\nInszenierung Sven WisserAusstattung und Dramatur
+ gie Marek S. BednarskyMit Fenja Abel, Sina Baajour, Larissa Fuchs, Lars vo
+ n Kiedrowski, Rouven Klischies, Fabian Rogall\nGROSSE BÜHNEFR, 19.02.27, 
+ 10:00 UHRSA, 20.02.27, 16:00 UHREinheitspreis 17 € / ermäßigt 10 €Fa
+ milienpaket 46 €Dauer ca. 1 Stunde 40 Minuten, eine Pause Tickets & Info
+ s beim Veranstalter
+SUMMARY:Die drei ??? Kids – Der singende Geist
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/die-drei-kids-der-singende-geist/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270222T085117
 UID:61282
 DTSTART;TZID=Europe/Berlin:20270222T180000
 DTEND;TZID=Europe/Berlin:20270222T190000
-DTSTAMP:20261201T222308
+DTSTAMP:20261203T033619
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Gabor Vosteen beherrscht nicht nur sein Instrument in kunstvol
@@ -2100,7 +3377,7 @@ CREATED:20270224T090435
 UID:61306
 DTSTART;TZID=Europe/Berlin:20270224T193000
 DTEND;TZID=Europe/Berlin:20270224T203000
-DTSTAMP:20261201T222311
+DTSTAMP:20261203T033623
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Im Orchester bildet der Kontrabass das klangliche Fundament. Er
@@ -2133,7 +3410,7 @@ CREATED:20270226T183000
 UID:62971
 DTSTART;TZID=Europe/Berlin:20270226T193000
 DTEND;TZID=Europe/Berlin:20270226T203000
-DTSTAMP:20261201T222312
+DTSTAMP:20261203T033624
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nMaybebop, A-cappella-Ensemble\nVokalGenial, Pop-J
@@ -2160,7 +3437,7 @@ CREATED:20270228T183000
 UID:62972
 DTSTART;TZID=Europe/Berlin:20270228T193000
 DTEND;TZID=Europe/Berlin:20270228T203000
-DTSTAMP:20261201T222313
+DTSTAMP:20261203T033626
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nLe Concert de la Loge\nJulien Chauvin, Violine & 
@@ -2195,7 +3472,7 @@ CREATED:20270304T183000
 UID:62973
 DTSTART;TZID=Europe/Berlin:20270304T193000
 DTEND;TZID=Europe/Berlin:20270304T203000
-DTSTAMP:20261201T222315
+DTSTAMP:20261203T033628
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nGeben Sie es zu, Sie haben gerade „Power to the
@@ -2226,7 +3503,7 @@ CREATED:20270307T100000
 UID:62976
 DTSTART;TZID=Europe/Berlin:20270307T110000
 DTEND;TZID=Europe/Berlin:20270307T120000
-DTSTAMP:20261201T222317
+DTSTAMP:20261203T033630
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nFlorian Heinisch, Klavier & Moderation\nProgramm:
@@ -2251,11 +3528,33 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/florian-heinisch-an-die-unsterbli
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270307T160000
+UID:63366
+DTSTART;TZID=Europe/Berlin:20270307T170000
+DTEND;TZID=Europe/Berlin:20270307T180000
+DTSTAMP:20261203T033632
+LOCATION:
+DESCRIPTION:MITWIRKENDE Kira Kohlmann Violine Felix Wulfert Violine Karolin
+ e Markert Viola Stella Sykora-Nawri Viola Hoang Nguyen Violoncello PROGRAM
+ M Ludwig van Beethoven Streichquintett C-Dur, op. 29 Johannes Brahms Strei
+ chquintett Nr. 2 G-Dur, op. 111 Zwei Werke voller Energie: Beethovens Quin
+ tett C-Dur op. 29 entfacht ein lebendiges Spiel aus Klang und Bewegung, le
+ ichtf ü ß ig, brillant und voller ü berraschender Funken. Brahms denkt 
+ im G-Dur-Quintett op. 111 noch gr ö ß er. Die Musik gl ü ht, str ö mt 
+ und lodert vor Kraft, getragen von jener warmen, leuchtenden Melancholie, 
+ die seine sp ä ten Werke so unverwechselbar macht.  Tickets & Infos beim 
+ Veranstalter
+SUMMARY:Flamme und Feuer
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/flamme-und-feuer/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270312T183000
 UID:62977
 DTSTART;TZID=Europe/Berlin:20270312T193000
 DTEND;TZID=Europe/Berlin:20270312T203000
-DTSTAMP:20261201T222318
+DTSTAMP:20261203T033634
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nEr trägt stets den Schalk im Nacken, verliert da
@@ -2286,7 +3585,7 @@ CREATED:20270314T100000
 UID:62978
 DTSTART;TZID=Europe/Berlin:20270314T110000
 DTEND;TZID=Europe/Berlin:20270314T120000
-DTSTAMP:20261201T222320
+DTSTAMP:20261203T033635
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nFranziska Hölscher & Friends\nFranziska Hölsche
@@ -2313,11 +3612,71 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/franziska-hoelscher-friends/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270320T140000
+UID:63351
+DTSTART;TZID=Europe/Berlin:20270320T150000
+DTEND;TZID=Europe/Berlin:20270320T160000
+DTSTAMP:20261203T033641
+LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:Der gutmütige Kater Zorbas gibt einer sterbenden Möwe das Ver
+ sprechen, ihr Ei auszubrüten, das Möwenküken großzuziehen und ihm das 
+ Fliegen beizubringen. Keine leichte Aufgabe für einen Kater, aber verspro
+ chen ist versprochen! Anfangs stehen ihm die Hamburger Hafenkatzen mit Rat
+  und Tat zur Seite. Die kleine Möwe wächst und gedeiht. Aber mit dem Fli
+ egenlernen ist es schwerer als gedacht. Da muss sich Zorbas etwas Besonder
+ es einfallen lassen. Eine abenteuerliche Geschichte über Verantwortung, V
+ ersprechen und über Freundschaft.\nAusgehend von klassischen Puppentheate
+ rformen nutzen die Artisanen Formen des Objekt- und Materialtheaters ebens
+ o wie Elemente aus Schauspiel und Performance, bildender Kunst und Musik, 
+ um eigene Theaterformen zu entwickeln. In ihren Inszenierungen geben sie i
+ nnovativem, jungem, frischem Stoff einen ganz eigenen Blick auf die Welt u
+ nd sie verzaubern durch die poetische Idee, die Wahl der Gestaltungsmittel
+  und eine besondere Erzählweise.\nPuppenspiel nach dem bekannten Kinderbu
+ ch von Luis SepúlvedaFür Flugtüchtige ab 5 Jahren\nArtisanen Berlin\nId
+ ee/Konzeption ArtisanenSpiel Inga Schmidt, Stefan SpitzerPuppen/Bühnenbau
+  Stefan SpitzerInszenierung France Damian\nSTUDIOBÜHNEFR, 19.03.27, 10:00
+  UHRSA, 20.03.27, 15:00 UHREinheitspreis 9 € / ermäßigt 6 €Familienp
+ aket 27 €Dauer ca. 50 Minuten Tickets & Infos beim Veranstalter
+SUMMARY:Wie Kater Zorbas der kleinen Möwe das Fliegen beibrachte
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/wie-kater-zorbas-der-kleinen-moew
+ e-das-fliegen-beibrachte/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270323T160000
+UID:63356
+DTSTART;TZID=Europe/Berlin:20270323T170000
+DTEND;TZID=Europe/Berlin:20270323T180000
+DTSTAMP:20261203T033643
+LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:Tickets & Infos beim Veranstalter
+SUMMARY:Die Magische Musik von Harry Potter
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/die-magische-musik-von-harry-pott
+ er-3/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270323T190000
+UID:63357
+DTSTART;TZID=Europe/Berlin:20270323T200000
+DTEND;TZID=Europe/Berlin:20270323T210000
+DTSTAMP:20261203T033644
+LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:Tickets & Infos beim Veranstalter
+SUMMARY:The Music of Hans Zimmer & Others
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/the-music-of-hans-zimmer-others-3
+ /
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270403T102831
 UID:56978
 DTSTART;TZID=Europe/Berlin:20270403T203000
 DTEND;TZID=Europe/Berlin:20270403T213000
-DTSTAMP:20261201T222321
+DTSTAMP:20261203T033646
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Valentin Findling bringt die Magie von Freddie Mercury auf Euro
  pas Bühnen„The Music of Queen Live“ ist weit mehr als ein Tribute –
@@ -2358,7 +3717,7 @@ CREATED:20270403T105618
 UID:57414
 DTSTART;TZID=Europe/Berlin:20270403T143000
 DTEND;TZID=Europe/Berlin:20270403T153000
-DTSTAMP:20261201T222322
+DTSTAMP:20261203T033648
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Absurd und urkomisch. Seine unvergesslichen Sketche live in üb
  er 80 Städten. Vicco von Bülow alias Loriot zählt zu den größten Humo
@@ -2386,11 +3745,29 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/loriot-die-ente-bleibt-draussen/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270403T173000
+UID:63367
+DTSTART;TZID=Europe/Berlin:20270403T193000
+DTEND;TZID=Europe/Berlin:20270403T203000
+DTSTAMP:20261203T033650
+LOCATION:
+DESCRIPTION:  Haben Sie schon einmal zu klassischer Musik getanzt? Bei die
+ sem Programm w ä re es sicher m ö glich. Es muss nur einer den Anfang ma
+ chen …   Denn Barockmusik ist unheimlich rhythmisch, sehr strukturiert
+ , periodisch und symmetrisch, was ihr einen beeindruckenden Beat verleiht.
+  Bei den langsamen S ä tzen sorgt das f ü r meditative Ausgeglichenheit 
+ und bei den schnellen f ü r Tanzwut.  Tickets & Infos beim Veranstalter
+SUMMARY:Philharmonischer Barock
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/philharmonischer-barock/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270404T150000
 UID:62980
 DTSTART;TZID=Europe/Berlin:20270404T170000
 DTEND;TZID=Europe/Berlin:20270404T180000
-DTSTAMP:20261201T222324
+DTSTAMP:20261203T033652
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nLandesjugendorchester Rheinland-Pfalz\nNicolas Ki
@@ -2410,7 +3787,7 @@ CREATED:20270406T173000
 UID:62981
 DTSTART;TZID=Europe/Berlin:20270406T193000
 DTEND;TZID=Europe/Berlin:20270406T203000
-DTSTAMP:20261201T222325
+DTSTAMP:20261203T033654
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nJoseph Moog, Klavier & Moderation\nProgramm:\nLud
@@ -2443,7 +3820,7 @@ CREATED:20270411T090000
 UID:62985
 DTSTART;TZID=Europe/Berlin:20270411T110000
 DTEND;TZID=Europe/Berlin:20270411T120000
-DTSTAMP:20261201T222327
+DTSTAMP:20261203T033656
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nJaeden Izik-Dzurko, Klavier\nProgramm:\nFrédéri
@@ -2468,11 +3845,40 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/jaeden-izik-dzurko/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270415T170000
+UID:63369
+DTSTART;TZID=Europe/Berlin:20270415T190000
+DTEND;TZID=Europe/Berlin:20270415T200000
+DTSTAMP:20261203T033657
+LOCATION:
+DESCRIPTION:MITWIRKENDE Kai Adomeit Klavier PROGRAMM Werke von Beethoven  M
+ ehr Infos beim Veranstalter
+SUMMARY:Musik für alle
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/musik-fuer-alle-5/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270417T180000
+UID:63352
+DTSTART;TZID=Europe/Berlin:20270417T200000
+DTEND;TZID=Europe/Berlin:20270417T210000
+DTSTAMP:20261203T033659
+LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
+ m Rhein
+DESCRIPTION:Tickets & Infos beim Veranstalter
+SUMMARY:Hazel Brugger – Good Evening Europe
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/hazel-brugger-good-evening-europe
+ /
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270418T090000
 UID:62986
 DTSTART;TZID=Europe/Berlin:20270418T110000
 DTEND;TZID=Europe/Berlin:20270418T120000
-DTSTAMP:20261201T222328
+DTSTAMP:20261203T033701
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nClarinet Trio Anthology\nDaniel Ottensamer, Klari
@@ -2504,7 +3910,7 @@ CREATED:20270428T173000
 UID:62989
 DTSTART;TZID=Europe/Berlin:20270428T193000
 DTEND;TZID=Europe/Berlin:20270428T203000
-DTSTAMP:20261201T222330
+DTSTAMP:20261203T033703
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nHet Residentie Orkest Den Haag\nJun Märkl, Leitu
@@ -2529,11 +3935,122 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/tobias-feldmann/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270430T173000
+UID:63370
+DTSTART;TZID=Europe/Berlin:20270430T193000
+DTEND;TZID=Europe/Berlin:20270430T203000
+DTSTAMP:20261203T033705
+LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:  Gro ß e Entscheidungen trifft man selten sofort. Man steht 
+ davor wie vor einem M ö belst ü ck mit 200 Schrauben und einer Anleitung
+ , die verd ä chtig optimistisch nur drei Schritte vorsieht. Johannes Brah
+ ms kannte dieses Gef ü hl gut. Erst 22 Jahre nach seinem ersten Klavierko
+ nzert traute er sich ein zweites zu: keine jugendliche Virtuosenpose, sond
+ ern ein Werk der sp ä ten Reife mit gro ß em musikalischem Selbstbewusst
+ sein. Und weil man nach so viel innerer Arbeit auch einmal die Faust heben
+  darf, kombinieren wir dieses Konzert heute mit Beethovens „ Egmont “ 
+ : eine Ode an die Freiheit.  Tickets & Infos beim Veranstalter
+SUMMARY:Brahms | Beethoven
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/brahms-beethoven-2/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270430T220000
+UID:63335
+DTSTART;TZID=Europe/Berlin:20270501T000000
+DTEND;TZID=Europe/Berlin:20271031T010000
+DTSTAMP:20261203T033707
+LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
+ in
+DESCRIPTION:Der Ludwigshafener Kultursommer fördert, unterstützt und bewi
+ rbt Kulturprojekte aus allen Kunstsparten, die eigens für den Ludwigshafe
+ ner Kultursommer konzipiert und realisiert werden. Zugleich steht der Ludw
+ igshafener Kultursommer sinnbildlich für ein wertschätzendes und lebendi
+ ges Miteinander von Kulturschaffenden, Publikum, Stadt und Land, Sponsoren
+  sowie weiten Teilen der Zivilgesellschaft. Er fühlt sich dem Ludwigshafe
+ ner Leitgedanken „Vielfalt als Chance“ verpflichtet und trägt der int
+ erkulturell geprägten Stadtgesellschaft in besonderer Weise Rechnung.\nF
+ ür den Ludwigshafener Kultursommer 2027 empfiehlt sich eine inhaltliche A
+ nlehnung an das Motto des rheinland-pfälzischen Kultursommers 2027 „Wen
+ n man trotzdem lacht“. Im Jahr 2027 wird Dada 111 Jahre alt; zugleich j
+ ährt sich der 100. Todestag von Hugo Ball, einem der Mitbegründer dieser
+  avantgardistischen Bewegung. Diese beiden Jubiläen bieten einen besonder
+ en Anlass für einen Kultursommer voller Witz, Komik, Parodie, Satire und 
+ „schräger“ Ideen. Unsinn, Frohsinn und Hintersinn dürfen dabei auf u
+ nterhaltsame, überraschende und gerne auch irritierende Weise miteinander
+  verbunden werden und zugleich eine tiefere Bedeutung entfalten.\nDada hat
+  zahlreiche Kunst- und Ausdrucksformen nachhaltig geprägt, die heute selb
+ stverständlich zur zeitgenössischen Kultur gehören, vom Absurden Theate
+ r über Performance und Happening bis hin zum Poetry Slam. Der Ludwigshafe
+ ner Kultursommer 2027 möchte dazu anregen, diese Tradition des spielerisc
+ hen Regelbruchs, der überraschenden Perspektivwechsel und des kreativen W
+ iderspruchs aufzugreifen und für die Gegenwart neu zu interpretieren.\nEi
+ n besonderes Augenmerk soll dabei auf Orte gelegt werden, an denen Kunst u
+ nd Kultur im Alltag üblicherweise nicht stattfinden. Hafenanlagen, Indust
+ rieareale, Parkhäuser, Straßenbahnen, Vereinsheime oder andere ungewöhn
+ liche und unerwartete Orte können für kurze Zeit zu Bühnen, Ausstellung
+ sflächen und Kunsträumen werden. Gerade die Verbindung von künstlerisch
+ em Ausdruck und ungewohnten Orten kann neue Perspektiven eröffnen, Begegn
+ ungen ermöglichen und den öffentlichen Raum auf überraschende Weise erf
+ ahrbar machen.\nDie Wahl eines außergewöhnlichen Veranstaltungsortes ist
+  dabei ausdrücklich keine Voraussetzung für eine positive Förderentsche
+ idung. Entscheidend bleibt die künstlerische Qualität und die überzeuge
+ nde inhaltliche Konzeption des jeweiligen Projekts.\nEin Antrag kann über
+  das PDF-Formular eingereicht werden, das unten im Download-Bereich zu fin
+ den ist. Der ausgefüllte Antrag kann entweder postalisch an das Kulturbü
+ ro oder per E-Mail an charlotte.strecker@ludwigshafen.de gesendet werden.
+  \nDer Ludwigshafener Kultursommer ist eine Veranstaltung im Kultursommer
+  Rheinland-Pfalz, gefördert vom Ministerium für Familie, Frauen, Kultur 
+ und Integration. Hauptsponsor ist die Sparkasse Vorderpfalz.  Mehr Infos 
+ beim Veranstalter
+SUMMARY:37. Ludwigshafener Kultursommer
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/37-ludwigshafener-kultursommer/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270502T090000
+UID:63371
+DTSTART;TZID=Europe/Berlin:20270502T110000
+DTEND;TZID=Europe/Berlin:20270502T120000
+DTSTAMP:20261203T033708
+LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:  Gro ß e Entscheidungen trifft man selten sofort. Man steht 
+ davor wie vor einem M ö belst ü ck mit 200 Schrauben und einer Anleitung
+ , die verd ä chtig optimistisch nur drei Schritte vorsieht. Johannes Brah
+ ms kannte dieses Gef ü hl gut. Erst 22 Jahre nach seinem ersten Klavierko
+ nzert traute er sich ein zweites zu: keine jugendliche Virtuosenpose, sond
+ ern ein Werk der sp ä ten Reife mit gro ß em musikalischem Selbstbewusst
+ sein. Und weil man nach so viel innerer Arbeit auch einmal die Faust heben
+  darf, kombinieren wir dieses Konzert heute mit Beethovens „ Egmont “ 
+ : eine Ode an die Freiheit. mit gratis Kaffee und Croissants  Tickets & In
+ fos beim Veranstalter
+SUMMARY:Brahms | Beethoven
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/brahms-beethoven/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270504T180000
+UID:63355
+DTSTART;TZID=Europe/Berlin:20270504T200000
+DTEND;TZID=Europe/Berlin:20270504T210000
+DTSTAMP:20261203T033710
+LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
+ m Rhein
+DESCRIPTION:Tickets & Infos beim Veranstalter
+SUMMARY:DARK TENOR – ROCK MEETS KLASSIK
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/dark-tenor-rock-meets-klassik/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270505T173000
 UID:62990
 DTSTART;TZID=Europe/Berlin:20270505T193000
 DTEND;TZID=Europe/Berlin:20270505T203000
-DTSTAMP:20261201T222331
+DTSTAMP:20261203T033712
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nKammerorchester Basel\nGiovanni Antonini, Leitung
@@ -2564,11 +4081,38 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/sol-gabetta/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+CREATED:20270509T150000
+UID:63372
+DTSTART;TZID=Europe/Berlin:20270509T170000
+DTEND;TZID=Europe/Berlin:20270509T180000
+DTSTAMP:20261203T033714
+LOCATION:
+DESCRIPTION:MITWIRKENDE Kira Kohlmann Violine Felix Wulfert Violine Guillem
+  Selfa Oliver Viola Hoang Nguyen Violoncello Anselm Legl Bass Ah Ruem Ahn 
+ Cembalo Anton Keller Trompete Johannes Hund Fagott PROGRAMM Antonio Vivald
+ i Doppelkonzert f ü r Trompete, Fagott, Streicher und  \nContinuo G-Dur,
+  RV 545 Antonio Vivaldi Konzert f ü r Fagott, Streicher und Continuo g-Mo
+ ll,  \nRV 495 Georg Friedrich H ä ndel Doppelkonzert c-Moll f ü r Tromp
+ ete, Fagott,  \nStreicher und Continuo, HWV 308 Jean Fran ç aix Divertis
+ sement f ü r Fagott und Streichquintett Paul Hindemith Doppelkonzert f ü
+  r Trompete, Fagott und Streicher Wenn Trompete und Fagott aufeinandertref
+ fen, entsteht ein Dialog der Gegens ä tze: Hier die strahlende H ö he, d
+ ort die warme Tiefe, zusammen ü berraschend beweglich und farbenreich. Vi
+ valdi und H ä ndel lassen die beiden Instrumente im barocken Wettstreit g
+ l ä nzen. Nach der Pause bringt Jean Fran ç aix Charme und Witz ins Spie
+ l, bevor Hindemith im Doppelkonzert beide Stimmen zu einem dichten, spannu
+ ngsvollen Gespr ä ch verbindet.  Tickets & Infos beim Veranstalter
+SUMMARY:Schlagabtausch
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/schlagabtausch/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 CREATED:20270512T180000
 UID:62991
 DTSTART;TZID=Europe/Berlin:20270512T200000
 DTEND;TZID=Europe/Berlin:20270512T210000
-DTSTAMP:20261201T222332
+DTSTAMP:20261203T033715
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nFrüher spielte er in Hardcore-Punkbands, heute e
@@ -2590,6 +4134,67 @@ DESCRIPTION:Ludwigshafen\nFrüher spielte er in Hardcore-Punkbands, heute e
 SUMMARY:Ólafur Arnalds
 ORGANIZER:ludwigshafen-wow
 URL;VALUE=URI:https://ludwigshafen-wow.de/olafur-arnalds/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270617T170000
+UID:63373
+DTSTART;TZID=Europe/Berlin:20270617T190000
+DTEND;TZID=Europe/Berlin:20270617T200000
+DTSTAMP:20261203T033717
+LOCATION:
+DESCRIPTION:MITWIRKENDE Kai Adomeit Klavier PROGRAMM Werke von Schubert und
+  Alkan  Mehr Infos beim Veranstalter
+SUMMARY:Musik für alle
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/musik-fuer-alle-4/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270626T123000
+UID:63374
+DTSTART;TZID=Europe/Berlin:20270626T143000
+DTEND;TZID=Europe/Berlin:20270626T153000
+DTSTAMP:20261203T033720
+LOCATION:
+DESCRIPTION:Bei unseren demenzsensiblen Konzerten können betroffene Mensch
+ en und ihre pflegenden Angehörigen gemeinsam im geschützten Rahmen unser
+ er Philharmonie die Musik genießen. Unser Konzert ist sorgfältig an die 
+ Bedürfnisse angepasst, sowohl in Bezug auf Dauer als auch auf den musikal
+ ischen Inhalt. Darüber hinaus berücksichtigen wir die besonderen logisti
+ schen und personellen Anforderungen, um sicherzustellen, dass sich jeder G
+ ast wohlfühlen kann. Im Konzertprogramm sind bekannte klassische Werke eb
+ enso vertreten wie musikalische Interventionen, die gezielt auf Aspekte wi
+ e Sturzprävention, Koordination und die Förderung der Verbindung beider 
+ Gehirnhälften abzielen. Und natürlich dürfen auch gemeinsam gesungene L
+ ieder nicht fehlen. Im Anschluss an das Konzert laden Kaffee und Kuchen zu
+ m Verweilen ein. Hier können Sie gemeinsam Erfahrungen austauschen und we
+ itere Informationen und Unterstützungsmöglichkeiten zu Ihrem herausforde
+ rnden Alltag als Betroffene und pflegende Angehörige erhalten. Eine Voran
+ meldung per Mail (elges@staatsphilharmonie.de) ist erforderlich, damit wir
+  Ihren Konzertbesuch so angenehm wie möglich gestalten können. Der Eintr
+ itt muss erst am Tag des Konzertes an der Tageskasse bezahlt werden. Sie h
+ aben dadurch die Möglichkeit, je nach Tagesverfassung zu entscheiden, ob 
+ ein Konzert besuch möglich ist. Das Konzert dauert 45 Minuten und ist rol
+ lstuhlgerecht. Die Anzahl der Plätze ist begrenzt. Informationen über An
+ fahrt- und Parkmöglichkeiten sowie den Ablauf werden Ihnen nach der Anmel
+ dung per E-Mail zugeschickt. Mehr Infos beim Veranstalter
+SUMMARY:Musik unvergessen
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/musik-unvergessen-5/
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+CREATED:20270819T173000
+UID:63353
+DTSTART;TZID=Europe/Berlin:20270819T193000
+DTEND;TZID=Europe/Berlin:20270819T203000
+DTSTAMP:20261203T033723
+LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
+DESCRIPTION:Tickets & Infos beim Veranstalter
+SUMMARY:SEBASTIAN FITZEKS: DIE EINLADUNG
+ORGANIZER:ludwigshafen-wow
+URL;VALUE=URI:https://ludwigshafen-wow.de/sebastian-fitzeks-die-einladung/
 TRANSP:OPAQUE
 END:VEVENT
 END:VCALENDAR
