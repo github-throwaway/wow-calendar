@@ -25,10 +25,10 @@ RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20261218
 CREATED:20261110T230000
 UID:63354
-DTSTAMP:20261217T105058
+DTSTAMP:20261218T102450
 LOCATION:
 DESCRIPTION:Mehr Infos beim Veranstalter
 SUMMARY:Weihnachtsmarkt
@@ -37,10 +37,10 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/weihnachtsmarkt/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20261218
 CREATED:20261112T230000
 UID:63360
-DTSTAMP:20261217T105100
+DTSTAMP:20261218T102451
 LOCATION:
 DESCRIPTION:Mehr Infos beim Veranstalter
 SUMMARY:TWL Lichterzauber
@@ -49,144 +49,11 @@ URL;VALUE=URI:https://ludwigshafen-wow.de/twl-lichterzauber/
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-CREATED:20261217T180000
-UID:63481
-DTSTART;TZID=Europe/Berlin:20261217T190000
-DTEND;TZID=Europe/Berlin:20261217T200000
-DTSTAMP:20261217T105104
-LOCATION:
-DESCRIPTION:Wiederaufnahme\nDie attraktive, wie knallharte Geschäftsfrau S
- arah will ihrem vom Erfolg besessenen Vater heute Abend seinen zukünftige
- n Schwiegersohn vorstellen und hat sich dafür eigentlich einen richtigen 
- George Clooney bei der Agentur geordert. Aber durch eine Verwechslung bei 
- der Agentur „Rent-a-friend“ kommt Gabriel, der Spaßvogel, plötzlich 
- in eine völlig andere Situation. Schnell wird er dem gehobenen Milieu ent
- sprechend gekleidet und grob über die Details seiner angeblichen Beziehun
- g zu Sarah unterrichtet. Gabriel soll einen erfolgreichen Schönheitschiru
- rgen im mittleren Alter mimen, der Tennis spielt und Marathon läuft. Noch
-  bevor er so richtig versteht, was hier eigentlich gespielt wird, wird sei
- n Improvisationstalent ordentlich auf die Probe gestellt. Als Papa Karl mi
- t Juanita, seiner Ehefrau Nummer vier, die Bühne betritt und die Lügenbl
- ase in jedem Moment zu platzen droht, offenbart sich immer mehr, dass hier
-  alle Anwesenden nur eine Rolle spielen…\nQuelle: prinzregenten-theater.
- de, Bild: Prinzregenten Theater
-SUMMARY:Rent-a-Friend
-ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/rent-a-friend/
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-CREATED:20261217T190000
-UID:62928
-DTSTART;TZID=Europe/Berlin:20261217T200000
-DTEND;TZID=Europe/Berlin:20261217T210000
-DTSTAMP:20261217T105105
-LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
- in
-DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
- n der ElVille Blues Band um Gitarrist Tom Schaffert gestaltet. Gemeinsam m
- it Sam Sommer (Schlagzeug), Frowin Ickler (Bass) und Tom Karb (Hammond) so
- wie wechselnden Gastmusiker*innen aus der deutschen und internationalen Bl
- ues-Szene entsteht jeden Monat ein abwechslungsreiches Konzerterlebnis.\nU
- nter dem Motto „What you see is what you get“ präsentiert die Band ha
- ndgemachten Blues und Blues-Rock voller Spielfreude und musikalischer Leid
- enschaft. Die Blues Session lädt dazu ein, bekannte Klassiker und neue In
- terpretationen in besonderer Live-Atmosphäre zu erleben.\nDer Eintritt is
- t frei.\nHier findet ihr unsere Mitfahrbörse für Veranstaltungen im dasH
- aus: Mitfahrgelegenheiten dasHaus - TaskCards Mehr Infos beim Veranstalter
-SUMMARY:BLUES SESSION
-ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/blues-session-16/
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-CREATED:20261217T190000
-UID:62929
-DTSTART;TZID=Europe/Berlin:20261217T200000
-DTEND;TZID=Europe/Berlin:20261219T210000
-DTSTAMP:20261217T105106
-LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
- in
-DESCRIPTION:Donnerstag, 17.12. ab 20:00\nDie Ausstellungseröffnung\nPhanta
- sielos gemalte Bilder, belanglose Konzepte, die dann doch noch ausgeführt
-  wurden, fehlgeschlagene Experimente, sinnloses Produzieren am Markt vorbe
- i, missratene Vorbereitungen, geometrische Stümpereien oder schlichte, ab
- er deutliche Hinweise auf mangelndes Talent der Kunstschaffenden. Klassisc
- hes Herzstück von Niveau unter Null ist die Ausstellung all dieser misslu
- ngenen Dinge, die dem staunenden Publikum für knapp 55 Stunden präsentie
- rt werden. \nDonnerstag, 17.12. ab 20:30\nDas Pubquiz\nIm Anschluss an di
- e Eröffnung erfolgt ein Exkurs in die Kultur des Wissens: Und um den Erö
- ffnungsabend zu einem Erlebnis zu machen, wird die Vernissage mit einem be
- liebten Pubquiz bereichert. \nMit kniffligen Raterunden, attraktiven Prei
- sen und prickelnder Gruppendynamik. Und selbstverständlich ist es hier ke
- ine Schande, wenn das eigene Wissen deutlich vom Motto Niveau unter Null a
- bweichen sollte. Tischmannschaften dürfen sich jetzt schon unter buero@an
- gewandter.de anmelden.\nFreitag, 18.12. ab 20:00\nDie Performancenacht\nAm
-  zweiten Tag von Niveau unter Null sind dann die Kolleg*innen von der schr
- eibenden, darstellenden und musizierenden Zunft am Zug. Sie treten an, um 
- zu zeigen, dass sie in Sachen schlechten Geschmacks und mangelnder Qualit
- ät den bildenden KünstlerInnen in nichts nachstehen: \nPeinliche Betrof
- fenheitsgedichte, dilletantische Performances, unrhythmische und unbeholfe
- ne Tänze, phantasielose Tierdarsteller, unsportliche Sportliebhaber und u
- nmusikalische Kunstpfeifer. \nKurz: All das, was man schon immer einmal m
- achen wollte, sich aber in einem anderen Rahmen niemals traute. Hier ist d
- ie Gelegenheit. Und wie immer gilt: Eintritt oder Auftritt.\nSamstag, 19.1
- 2. ab 18:30\nDie Auktion\nDer dritte und letzte Tag von Niveau unter Null.
-  Das Auktionsteam macht sich zum alljährlichen Finale bereit. Die gute Ch
- ance, um noch schnell an preiswerte und originelle Weihnachtsgeschenke zu 
- kommen. Alle ausgestellten Werke müssen raus.\nOhne Erbarmen. Hier könne
- n all jene glänzen, die unter Kultur nicht das Zelebrieren der eigenen kr
- eativen Potenziale verstehen, sondern eher den Einsatz des eigenen Geldbeu
- tels zur finanziellen Unterstützung anderer. Oder jene, die fest damit re
- chnen, dass der eine oder die andere der hier ausstellenden KünstlerInnen
-  doch noch berühmt wird und die darauf spekulieren, dass man hier für we
- nig Geld ein in Zukunft einmal sehr wertvolles Objekt ersteigern kann. \n
- Unter der fachkundigen Leitung eines bewährten Auktionsteams mit langer E
- rfahrung („Bitte noch ein Sekt für die Assistentin!“) wird alles in e
- iner Veranstaltung versteigert. Da die Zahl der Werke dieses Mal nicht red
- uziert ist, wird es wohl wieder ein sehr langer Abend werden. Und wie imme
- r: Ohne unteres Limit, d.h. jeder Artikel startet bei Null und das erste G
- ebot lautet 1 Cent. So soll es auch dieses Mal sein.\nKeine Angst. Alles w
- ird gut.\nEintritt: Donnerstag und Samstag frei \nFreitag 5,- € oder Au
- ftritt\nVoranmeldung möglich unter buero@angewandter.de\nHier findet ihr
-  unsere Mitfahrbörse für Veranstaltungen im dasHaus: Mitfahrgelegenheit
- en dasHaus - TaskCards Mehr Infos beim Veranstalter
-SUMMARY:Niveau unter Null 33
-ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/niveau-unter-null-33/
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-CREATED:20261217T190000
-UID:62969
-DTSTART;TZID=Europe/Berlin:20261217T200000
-DTEND;TZID=Europe/Berlin:20261217T210000
-DTSTAMP:20261217T105108
-LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
- Rhein
-DESCRIPTION:Ludwigshafen\nAb dem dritten Mal darf man wohl von einer liebge
- wonnenen Tradition sprechen. Nach 2024 und 2025 führt Gringo Mayer seine 
- Kegelband auch 2026 wieder zum Jahresabschlusskonzert ins Feierabendhaus. 
- Dabei hat der gebürtige Ludwigshafener einmal mehr seine unverwechselbare
- n Hymnen über die Absurditäten des Alltags, übers Straucheln und Aufrap
- peln im Gepäck. Doch auch wenn er aus den schattigen Ecken des Lebens ber
- ichtet, bewahrt er sich eine sympathische Prise Humor, gepaart mit einer g
- esunden Portion Selbstironie. Seine immer zahlreicheren Anhänger wissen g
- enau, worauf sie sich bei Gringo freuen dürfen – und das ist nicht nur 
- gut so, sondern sicherlich auch ein Geheimnis seines Erfolgs: Geradliniger
-  Sound und ehrlicher Dialekt, der nicht provinziell wirkt, sondern ganz im
-  Gegenteil den Horizont weitet. Mehr Infos beim Veranstalter
-SUMMARY:Gringo Mayer & Die Kegelband
-ORGANIZER:ludwigshafen-wow
-URL;VALUE=URI:https://ludwigshafen-wow.de/gringo-mayer-die-kegelband-2/
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 CREATED:20261218T112118
 UID:60932
 DTSTART;TZID=Europe/Berlin:20261218T180000
 DTEND;TZID=Europe/Berlin:20261218T190000
-DTSTAMP:20261217T105109
+DTSTAMP:20261218T102453
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Mitsingkonzert mit der Fire Evening House BandHeißer Glühwein
@@ -209,7 +76,7 @@ CREATED:20261218T153711
 UID:62615
 DTSTART;TZID=Europe/Berlin:20261218T193000
 DTEND;TZID=Europe/Berlin:20261218T203000
-DTSTAMP:20261217T105110
+DTSTAMP:20261218T102454
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Pina Bausch ist unbestritten eine der bedeutendsten Choreograph
  innen des 20. Jahrhunderts. Unter ihrer Leitung erlangte das Tanztheater W
@@ -253,7 +120,7 @@ CREATED:20261218T154456
 UID:62629
 DTSTART;TZID=Europe/Berlin:20261218T220000
 DTEND;TZID=Europe/Berlin:20261218T230000
-DTSTAMP:20261217T105112
+DTSTAMP:20261218T102456
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Seit einem Vierteljahrhundert ist das Münchner Kollektiv Expre
  ss Brass Band nun schon mit rund 20 Musiker*innen im internationalen Musik
@@ -275,7 +142,7 @@ CREATED:20261218T190000
 UID:63277
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T210000
-DTSTAMP:20261217T105113
+DTSTAMP:20261218T102457
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Drei Bands. Drei Facetten. Ein Ziel: das Dôme zum Beben bringe
@@ -297,7 +164,7 @@ CREATED:20261218T190000
 UID:63484
 DTSTART;TZID=Europe/Berlin:20261218T200000
 DTEND;TZID=Europe/Berlin:20261218T210000
-DTSTAMP:20261217T105115
+DTSTAMP:20261218T102459
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -324,7 +191,7 @@ CREATED:20261219T001824
 UID:62117
 DTSTART;TZID=Europe/Berlin:20261219T190000
 DTEND;TZID=Europe/Berlin:20261219T200000
-DTSTAMP:20261217T105116
+DTSTAMP:20261218T102500
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die erfolgreiche Konzertreihe “Ditzner‘s Club” im Wilhelm
  -Hack-Museum geht in eine neue Runde. Gastgeber Erwin Ditzner, einer der b
@@ -364,7 +231,7 @@ CREATED:20261219T130000
 UID:63264
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T150000
-DTSTAMP:20261217T105117
+DTSTAMP:20261218T102502
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -381,7 +248,7 @@ CREATED:20261219T134437
 UID:61884
 DTSTART;TZID=Europe/Berlin:20261219T140000
 DTEND;TZID=Europe/Berlin:20261219T150000
-DTSTAMP:20261217T105119
+DTSTAMP:20261218T102504
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Offene Atelier öffnet jeden Samstag seine Türen für Kind
  er zwischen sechs und zwölf Jahren.Im bunten Kunstlabor kann gemalt, geze
@@ -401,7 +268,7 @@ CREATED:20261219T150000
 UID:63483
 DTSTART;TZID=Europe/Berlin:20261219T160000
 DTEND;TZID=Europe/Berlin:20261219T170000
-DTSTAMP:20261217T105120
+DTSTAMP:20261218T102506
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
@@ -429,7 +296,7 @@ CREATED:20261219T154142
 UID:62625
 DTSTART;TZID=Europe/Berlin:20261219T193000
 DTEND;TZID=Europe/Berlin:20261219T203000
-DTSTAMP:20261217T105121
+DTSTAMP:20261218T102508
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Pina Bausch ist unbestritten eine der bedeutendsten Choreograph
  innen des 20. Jahrhunderts. Unter ihrer Leitung erlangte das Tanztheater W
@@ -473,7 +340,7 @@ CREATED:20261219T154701
 UID:62635
 DTSTART;TZID=Europe/Berlin:20261219T220000
 DTEND;TZID=Europe/Berlin:20261219T230000
-DTSTAMP:20261217T105122
+DTSTAMP:20261218T102510
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Seit einem Vierteljahrhundert ist das Münchner Kollektiv Expre
  ss Brass Band nun schon mit rund 20 Musiker*innen im internationalen Musik
@@ -495,7 +362,7 @@ CREATED:20261219T213000
 UID:63533
 DTSTART;TZID=Europe/Berlin:20261219T223000
 DTEND;TZID=Europe/Berlin:20261219T233000
-DTSTAMP:20261217T105124
+DTSTAMP:20261218T102511
 LOCATION:
 DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
   für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
@@ -518,7 +385,7 @@ CREATED:20261220T002238
 UID:62122
 DTSTART;TZID=Europe/Berlin:20261220T110000
 DTEND;TZID=Europe/Berlin:20261220T120000
-DTSTAMP:20261217T105125
+DTSTAMP:20261218T102513
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Alle zwei Wochen sonntags veranstaltet die Pfälzische Musikges
  ellschaft e.V. Konzertmatineen im Museum. Quelle: Wilhelm-Hack-Museum, Bil
@@ -535,7 +402,7 @@ BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261221
 CREATED:20261220T094950
 UID:62287
-DTSTAMP:20261217T105126
+DTSTAMP:20261218T102515
 LOCATION:
 DESCRIPTION:Im Repair Café der BetonbLUme kannst du Kleidung und andere Li
  eblingsstücke reparieren, verschönern oder ihnen ein neues Leben schenke
@@ -567,7 +434,7 @@ CREATED:20261220T130000
 UID:63275
 DTSTART;TZID=Europe/Berlin:20261220T140000
 DTEND;TZID=Europe/Berlin:20261220T150000
-DTSTAMP:20261217T105128
+DTSTAMP:20261218T102517
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -586,7 +453,7 @@ CREATED:20261220T140000
 UID:63528
 DTSTART;TZID=Europe/Berlin:20261220T150000
 DTEND;TZID=Europe/Berlin:20261220T160000
-DTSTAMP:20261217T105129
+DTSTAMP:20261218T102519
 LOCATION:
 DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
  eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
@@ -613,7 +480,7 @@ CREATED:20261220T151354
 UID:62556
 DTSTART;TZID=Europe/Berlin:20261220T203000
 DTEND;TZID=Europe/Berlin:20261220T213000
-DTSTAMP:20261217T105130
+DTSTAMP:20261218T102521
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Carlos Gardel (1890-1935) zählt zu den bedeutendsten Stimmen d
  es klassischen Tangos, wodurch er zu einer zentralen Persönlichkeit der T
@@ -635,7 +502,7 @@ CREATED:20261220T154147
 UID:62626
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T190000
-DTSTAMP:20261217T105132
+DTSTAMP:20261218T102522
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Pina Bausch ist unbestritten eine der bedeutendsten Choreograph
  innen des 20. Jahrhunderts. Unter ihrer Leitung erlangte das Tanztheater W
@@ -679,7 +546,7 @@ CREATED:20261220T170000
 UID:63493
 DTSTART;TZID=Europe/Berlin:20261220T180000
 DTEND;TZID=Europe/Berlin:20261220T190000
-DTSTAMP:20261217T105133
+DTSTAMP:20261218T102524
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -706,7 +573,7 @@ CREATED:20261222T183000
 UID:62630
 DTSTART;TZID=Europe/Berlin:20261222T193000
 DTEND;TZID=Europe/Berlin:20261222T203000
-DTSTAMP:20261217T105137
+DTSTAMP:20261218T102529
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:So besinnlich, überraschend, und glitzernd wie die Weihnachtsz
  eit selbst:Nina Petri liest Gedichte und Prosa von Erich Kästner, Mascha 
@@ -741,7 +608,7 @@ CREATED:20261225T170000
 UID:63492
 DTSTART;TZID=Europe/Berlin:20261225T180000
 DTEND;TZID=Europe/Berlin:20261225T190000
-DTSTAMP:20261217T105140
+DTSTAMP:20261218T102533
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -768,7 +635,7 @@ CREATED:20261226T130000
 UID:63274
 DTSTART;TZID=Europe/Berlin:20261226T140000
 DTEND;TZID=Europe/Berlin:20261226T150000
-DTSTAMP:20261217T105141
+DTSTAMP:20261218T102534
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -787,7 +654,7 @@ CREATED:20261226T150000
 UID:63491
 DTSTART;TZID=Europe/Berlin:20261226T160000
 DTEND;TZID=Europe/Berlin:20261226T170000
-DTSTAMP:20261217T105142
+DTSTAMP:20261218T102536
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
@@ -815,7 +682,7 @@ CREATED:20261227T130000
 UID:63262
 DTSTART;TZID=Europe/Berlin:20261227T140000
 DTEND;TZID=Europe/Berlin:20261227T150000
-DTSTAMP:20261217T105144
+DTSTAMP:20261218T102538
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -832,7 +699,7 @@ CREATED:20261227T140000
 UID:63527
 DTSTART;TZID=Europe/Berlin:20261227T150000
 DTEND;TZID=Europe/Berlin:20261227T160000
-DTSTAMP:20261217T105145
+DTSTAMP:20261218T102539
 LOCATION:
 DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
  eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
@@ -859,7 +726,7 @@ CREATED:20261227T170000
 UID:63490
 DTSTART;TZID=Europe/Berlin:20261227T180000
 DTEND;TZID=Europe/Berlin:20261227T190000
-DTSTAMP:20261217T105147
+DTSTAMP:20261218T102541
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -886,7 +753,7 @@ CREATED:20261230T180000
 UID:63489
 DTSTART;TZID=Europe/Berlin:20261230T190000
 DTEND;TZID=Europe/Berlin:20261230T200000
-DTSTAMP:20261217T105148
+DTSTAMP:20261218T102542
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -913,7 +780,7 @@ CREATED:20261231T160000
 UID:63488
 DTSTART;TZID=Europe/Berlin:20261231T170000
 DTEND;TZID=Europe/Berlin:20261231T180000
-DTSTAMP:20261217T105150
+DTSTAMP:20261218T102544
 LOCATION:
 DESCRIPTION:Silvester-Special – An diesem Tag gibt es zwei Vorstellungen:
   um 17 und um 20 Uhr. Tickets: 17 Uhr · 20 Uhr\nDie attraktive, wie knall
@@ -941,7 +808,7 @@ CREATED:20270102T130000
 UID:63261
 DTSTART;TZID=Europe/Berlin:20270102T140000
 DTEND;TZID=Europe/Berlin:20270102T150000
-DTSTAMP:20261217T105156
+DTSTAMP:20261218T102551
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -958,7 +825,7 @@ CREATED:20270102T150000
 UID:63487
 DTSTART;TZID=Europe/Berlin:20270102T160000
 DTEND;TZID=Europe/Berlin:20270102T170000
-DTSTAMP:20261217T105157
+DTSTAMP:20261218T102553
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
@@ -986,7 +853,7 @@ CREATED:20270102T183000
 UID:63028
 DTSTART;TZID=Europe/Berlin:20270102T193000
 DTEND;TZID=Europe/Berlin:20270102T203000
-DTSTAMP:20261217T105158
+DTSTAMP:20261218T102555
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Björn Diemel ist zurück! Auch der im Januar 2024 veröffentli
  chte fünfte Band der Krimireihe startete direkt auf Platz 1 der SPIEGEL-B
@@ -1028,7 +895,7 @@ CREATED:20270103T130000
 UID:63272
 DTSTART;TZID=Europe/Berlin:20270103T140000
 DTEND;TZID=Europe/Berlin:20270103T150000
-DTSTAMP:20261217T105200
+DTSTAMP:20261218T102557
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -1047,7 +914,7 @@ CREATED:20270103T133000
 UID:63029
 DTSTART;TZID=Europe/Berlin:20270103T143000
 DTEND;TZID=Europe/Berlin:20270103T153000
-DTSTAMP:20261217T105201
+DTSTAMP:20261218T102559
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Björn Diemel ist zurück! Auch der im Januar 2024 veröffentli
  chte fünfte Band der Krimireihe startete direkt auf Platz 1 der SPIEGEL-B
@@ -1089,7 +956,7 @@ CREATED:20270103T140000
 UID:63524
 DTSTART;TZID=Europe/Berlin:20270103T150000
 DTEND;TZID=Europe/Berlin:20270103T160000
-DTSTAMP:20261217T105203
+DTSTAMP:20261218T102600
 LOCATION:
 DESCRIPTION:Ein Märchen für die ganze Familie! Die wohl Jedem bekannten G
  eschwister Hänsel und Gretel sind wieder da! Die kindgerechte Inszenierun
@@ -1116,7 +983,7 @@ CREATED:20270103T153643
 UID:57302
 DTSTART;TZID=Europe/Berlin:20270103T180000
 DTEND;TZID=Europe/Berlin:20270103T190000
-DTSTAMP:20261217T105204
+DTSTAMP:20261218T102602
 LOCATION:
 DESCRIPTION:Ein Konzertabend, der das Wesentliche feiert: die Stimme. Mit d
  er Jubiläumstournee 2026/2027 blickt „Die Himmlische Nacht der Tenöre
@@ -1168,7 +1035,7 @@ CREATED:20270103T170000
 UID:63486
 DTSTART;TZID=Europe/Berlin:20270103T180000
 DTEND;TZID=Europe/Berlin:20270103T190000
-DTSTAMP:20261217T105206
+DTSTAMP:20261218T102604
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -1195,7 +1062,7 @@ CREATED:20270106T170000
 UID:63030
 DTSTART;TZID=Europe/Berlin:20270106T180000
 DTEND;TZID=Europe/Berlin:20270106T190000
-DTSTAMP:20261217T105207
+DTSTAMP:20261218T102606
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Aschenbrödel lebt auf dem Gut seines verstorbenen Vaters. Dort
   führt die Stiefmutter ein unbarmherziges Regiment. Sie hasst Aschenbröd
@@ -1235,7 +1102,7 @@ CREATED:20270107T180000
 UID:63485
 DTSTART;TZID=Europe/Berlin:20270107T190000
 DTEND;TZID=Europe/Berlin:20270107T200000
-DTSTAMP:20261217T105208
+DTSTAMP:20261218T102607
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -1262,7 +1129,7 @@ CREATED:20270108T190000
 UID:63496
 DTSTART;TZID=Europe/Berlin:20270108T200000
 DTEND;TZID=Europe/Berlin:20270108T210000
-DTSTAMP:20261217T105209
+DTSTAMP:20261218T102609
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -1289,7 +1156,7 @@ CREATED:20270109T130000
 UID:63259
 DTSTART;TZID=Europe/Berlin:20270109T140000
 DTEND;TZID=Europe/Berlin:20270109T150000
-DTSTAMP:20261217T105211
+DTSTAMP:20261218T102611
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie Kabinettstücke: In Ordnung. Strukturprinzipien vo
  n Mondrian bis Vasarely bei einer öffentlichen Führung. Der gemeinsame A
@@ -1306,7 +1173,7 @@ CREATED:20270109T150000
 UID:63495
 DTSTART;TZID=Europe/Berlin:20270109T160000
 DTEND;TZID=Europe/Berlin:20270109T170000
-DTSTAMP:20261217T105212
+DTSTAMP:20261218T102613
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
@@ -1334,7 +1201,7 @@ CREATED:20270109T213000
 UID:63532
 DTSTART;TZID=Europe/Berlin:20270109T223000
 DTEND;TZID=Europe/Berlin:20270109T233000
-DTSTAMP:20261217T105213
+DTSTAMP:20261218T102615
 LOCATION:
 DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
   für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
@@ -1357,7 +1224,7 @@ CREATED:20270110T100000
 UID:63087
 DTSTART;TZID=Europe/Berlin:20270110T110000
 DTEND;TZID=Europe/Berlin:20270110T120000
-DTSTAMP:20261217T105214
+DTSTAMP:20261218T102616
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die Theaterleitung des Pfalztheaters Kaiserslautern stellt die 
  neuen Produktionen vor, die im Laufe der nächsten Monate auf den Pfalzbau
@@ -1381,7 +1248,7 @@ CREATED:20270110T130000
 UID:63258
 DTSTART;TZID=Europe/Berlin:20270110T140000
 DTEND;TZID=Europe/Berlin:20270110T150000
-DTSTAMP:20261217T105216
+DTSTAMP:20261218T102617
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -1398,7 +1265,7 @@ CREATED:20270110T150000
 UID:63091
 DTSTART;TZID=Europe/Berlin:20270110T160000
 DTEND;TZID=Europe/Berlin:20270110T170000
-DTSTAMP:20261217T105217
+DTSTAMP:20261218T102619
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Als der fiese Räuber Hotzenplotz die nigelnagelneue Kaffeemüh
  le der Großmutter klaut, ist für Kasperl und Seppel sofort klar: Der mus
@@ -1440,7 +1307,7 @@ CREATED:20270112T180000
 UID:64034
 DTSTART;TZID=Europe/Berlin:20270112T190000
 DTEND;TZID=Europe/Berlin:20270112T200000
-DTSTAMP:20261217T105220
+DTSTAMP:20261218T102622
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Wenn die Stadt zur Ruhe kommt, beginnt für viele Polizistinnen
@@ -1479,7 +1346,7 @@ CREATED:20270113T141736
 UID:61206
 DTSTART;TZID=Europe/Berlin:20270113T193000
 DTEND;TZID=Europe/Berlin:20270113T203000
-DTSTAMP:20261217T105221
+DTSTAMP:20261218T102623
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Preisfrage: Warum hat eine handelsübliche Compact-Disc eine Sp
@@ -1514,7 +1381,7 @@ CREATED:20270114T122322
 UID:60605
 DTSTART;TZID=Europe/Berlin:20270114T193000
 DTEND;TZID=Europe/Berlin:20270114T203000
-DTSTAMP:20261217T105222
+DTSTAMP:20261218T102625
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Poetry Slam, das ist die Kunst, Worte zu verdichten, Emotionen 
@@ -1538,7 +1405,7 @@ CREATED:20270114T190000
 UID:63674
 DTSTART;TZID=Europe/Berlin:20270114T200000
 DTEND;TZID=Europe/Berlin:20270114T210000
-DTSTAMP:20261217T105223
+DTSTAMP:20261218T102626
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
@@ -1566,7 +1433,7 @@ CREATED:20270115T143623
 UID:61225
 DTSTART;TZID=Europe/Berlin:20270115T193000
 DTEND;TZID=Europe/Berlin:20270115T203000
-DTSTAMP:20261217T105225
+DTSTAMP:20261218T102627
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Nicht alles, was die Philharmonix machen, ist klassische Musi
@@ -1594,7 +1461,7 @@ CREATED:20270115T170000
 UID:63064
 DTSTART;TZID=Europe/Berlin:20270115T180000
 DTEND;TZID=Europe/Berlin:20270115T190000
-DTSTAMP:20261217T105226
+DTSTAMP:20261218T102629
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In unübertroffener Eleganz verbinden Hugo von Hofmannsthal und
   Richard Strauss in ihrer „Komödie für Musik“, die 1911 in Dresden i
@@ -1627,7 +1494,7 @@ CREATED:20270115T190000
 UID:63494
 DTSTART;TZID=Europe/Berlin:20270115T200000
 DTEND;TZID=Europe/Berlin:20270115T210000
-DTSTAMP:20261217T105227
+DTSTAMP:20261218T102630
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -1654,7 +1521,7 @@ CREATED:20270116T080000
 UID:63675
 DTSTART;TZID=Europe/Berlin:20270116T090000
 DTEND;TZID=Europe/Berlin:20270116T100000
-DTSTAMP:20261217T105229
+DTSTAMP:20261218T102631
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Darüber hinaus gibt es ein offenes Klavier, das alle interessi
@@ -1681,7 +1548,7 @@ CREATED:20270116T130000
 UID:63257
 DTSTART;TZID=Europe/Berlin:20270116T140000
 DTEND;TZID=Europe/Berlin:20270116T150000
-DTSTAMP:20261217T105230
+DTSTAMP:20261218T102633
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -1698,7 +1565,7 @@ CREATED:20270116T150000
 UID:63500
 DTSTART;TZID=Europe/Berlin:20270116T160000
 DTEND;TZID=Europe/Berlin:20270116T170000
-DTSTAMP:20261217T105231
+DTSTAMP:20261218T102634
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nDie attraktive, wie knallharte Geschäftsfrau S
@@ -1726,7 +1593,7 @@ CREATED:20270117T130000
 UID:63270
 DTSTART;TZID=Europe/Berlin:20270117T140000
 DTEND;TZID=Europe/Berlin:20270117T150000
-DTSTAMP:20261217T105233
+DTSTAMP:20261218T102636
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -1745,7 +1612,7 @@ CREATED:20270117T160000
 UID:63065
 DTSTART;TZID=Europe/Berlin:20270117T170000
 DTEND;TZID=Europe/Berlin:20270117T180000
-DTSTAMP:20261217T105234
+DTSTAMP:20261218T102637
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In unübertroffener Eleganz verbinden Hugo von Hofmannsthal und
   Richard Strauss in ihrer „Komödie für Musik“, die 1911 in Dresden i
@@ -1778,7 +1645,7 @@ CREATED:20270117T160000
 UID:64044
 DTSTART;TZID=Europe/Berlin:20270117T170000
 DTEND;TZID=Europe/Berlin:20270117T180000
-DTSTAMP:20261217T105235
+DTSTAMP:20261218T102638
 LOCATION:
 DESCRIPTION:Die Band herbysworld bringt Weihnachts- und Winterlieder aus zw
  ölf Ländern nach Edigheim. Ihr Programm „Ich mach dir ein Lied aus Sti
@@ -1805,7 +1672,7 @@ CREATED:20270117T170000
 UID:63499
 DTSTART;TZID=Europe/Berlin:20270117T180000
 DTEND;TZID=Europe/Berlin:20270117T190000
-DTSTAMP:20261217T105236
+DTSTAMP:20261218T102640
 LOCATION:
 DESCRIPTION:Die attraktive, wie knallharte Geschäftsfrau Sarah will ihrem 
  vom Erfolg besessenen Vater heute Abend seinen zukünftigen Schwiegersohn 
@@ -1832,7 +1699,7 @@ CREATED:20270119T183000
 UID:63303
 DTSTART;TZID=Europe/Berlin:20270119T193000
 DTEND;TZID=Europe/Berlin:20270119T203000
-DTSTAMP:20261217T105239
+DTSTAMP:20261218T102643
 LOCATION:Freischwimmer\, Pettenkoferstraße 9\, 67063 Ludwigshafen am Rhein
 DESCRIPTION:Einlass: 18:30 Uhr\nSchönborn’s Schlagerjazz — Olaf Schön
  born (Saxophon), Laszlo Szitko (Keyboard), Martin Simon (Bass), Johannes H
@@ -1864,7 +1731,7 @@ CREATED:20270120T161100
 UID:63651
 DTSTART;TZID=Europe/Berlin:20270120T171100
 DTEND;TZID=Europe/Berlin:20270120T181100
-DTSTAMP:20261217T105240
+DTSTAMP:20261218T102644
 LOCATION:
 DESCRIPTION:Närrisch geht es wieder zu, wenn sich die Munnemer Göckel fü
  r die Seniorensitzung angesagt haben!\nTermin: Mittwoch, 20. Januar 2027, 
@@ -1883,7 +1750,7 @@ CREATED:20270121T180000
 UID:63497
 DTSTART;TZID=Europe/Berlin:20270121T190000
 DTEND;TZID=Europe/Berlin:20270121T200000
-DTSTAMP:20261217T105242
+DTSTAMP:20261218T102645
 LOCATION:
 DESCRIPTION:Wiederaufnahme\nGünter German ist Schichtarbeiter und Gewerksc
  haftler. Wenn sich einer in den Vordergrund spielt, dann ist er es. Er ist
@@ -1920,7 +1787,7 @@ CREATED:20270121T190000
 UID:63676
 DTSTART;TZID=Europe/Berlin:20270121T200000
 DTEND;TZID=Europe/Berlin:20270121T210000
-DTSTAMP:20261217T105243
+DTSTAMP:20261218T102647
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -1948,7 +1815,7 @@ CREATED:20270122T132816
 UID:62337
 DTSTART;TZID=Europe/Berlin:20270122T193000
 DTEND;TZID=Europe/Berlin:20270122T203000
-DTSTAMP:20261217T105244
+DTSTAMP:20261218T102648
 LOCATION:
 DESCRIPTION:In einer kleinen Stadt, die überall sein könnte, geht es gem
  ächlich zu. Die Bürgerinnen und Bürger gehen ihren Geschäften nach, ü
@@ -1988,7 +1855,7 @@ CREATED:20270122T190000
 UID:63523
 DTSTART;TZID=Europe/Berlin:20270122T200000
 DTEND;TZID=Europe/Berlin:20270122T210000
-DTSTAMP:20261217T105245
+DTSTAMP:20261218T102649
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -2025,7 +1892,7 @@ CREATED:20270123T111751
 UID:56971
 DTSTART;TZID=Europe/Berlin:20270123T150000
 DTEND;TZID=Europe/Berlin:20270123T160000
-DTSTAMP:20261217T105247
+DTSTAMP:20261218T102651
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Zwischen Traumwelt und Wirklichkeit: Im Musical-Highlight „Sc
  hneekönigin“ wird das Publikum Teil eines spannenden Abenteuers mit zau
@@ -2064,7 +1931,7 @@ CREATED:20270123T130000
 UID:63333
 DTSTART;TZID=Europe/Berlin:20270123T140000
 DTEND;TZID=Europe/Berlin:20270123T150000
-DTSTAMP:20261217T105248
+DTSTAMP:20261218T102652
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -2083,7 +1950,7 @@ CREATED:20270123T133000
 UID:63332
 DTSTART;TZID=Europe/Berlin:20270123T143000
 DTEND;TZID=Europe/Berlin:20270123T153000
-DTSTAMP:20261217T105249
+DTSTAMP:20261218T102653
 LOCATION:
 DESCRIPTION:Bei unseren demenzsensiblen Konzerten können betroffene Mensch
  en und ihre pflegenden Angehörigen gemeinsam im geschützten Rahmen unser
@@ -2118,7 +1985,7 @@ CREATED:20270123T133010
 UID:62342
 DTSTART;TZID=Europe/Berlin:20270123T193000
 DTEND;TZID=Europe/Berlin:20270123T203000
-DTSTAMP:20261217T105251
+DTSTAMP:20261218T102655
 LOCATION:
 DESCRIPTION:In einer kleinen Stadt, die überall sein könnte, geht es gem
  ächlich zu. Die Bürgerinnen und Bürger gehen ihren Geschäften nach, ü
@@ -2158,7 +2025,7 @@ CREATED:20270123T150000
 UID:63502
 DTSTART;TZID=Europe/Berlin:20270123T160000
 DTEND;TZID=Europe/Berlin:20270123T170000
-DTSTAMP:20261217T105252
+DTSTAMP:20261218T102656
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nGünter German ist Schichtarbeiter und Gewerksc
@@ -2196,7 +2063,7 @@ CREATED:20270124T080000
 UID:63359
 DTSTART;TZID=Europe/Berlin:20270124T090000
 DTEND;TZID=Europe/Berlin:20270124T100000
-DTSTAMP:20261217T105254
+DTSTAMP:20261218T102658
 LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
  m Rhein
 DESCRIPTION:Mehr Infos beim Veranstalter
@@ -2211,7 +2078,7 @@ CREATED:20270124T130000
 UID:63330
 DTSTART;TZID=Europe/Berlin:20270124T140000
 DTEND;TZID=Europe/Berlin:20270124T150000
-DTSTAMP:20261217T105255
+DTSTAMP:20261218T102659
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -2228,7 +2095,7 @@ CREATED:20270124T160000
 UID:63331
 DTSTART;TZID=Europe/Berlin:20270124T170000
 DTEND;TZID=Europe/Berlin:20270124T180000
-DTSTAMP:20261217T105256
+DTSTAMP:20261218T102700
 LOCATION:
 DESCRIPTION:MITWIRKENDE Alexandra Obermeier Klarinette Rainer Schick Oboe Y
  oerae Kim Violine Jueun Hwang Violine Guillem Selfa Oliver Viola Rut B á 
@@ -2257,7 +2124,7 @@ CREATED:20270124T170000
 UID:63501
 DTSTART;TZID=Europe/Berlin:20270124T180000
 DTEND;TZID=Europe/Berlin:20270124T190000
-DTSTAMP:20261217T105258
+DTSTAMP:20261218T102702
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -2294,7 +2161,7 @@ CREATED:20270127T180000
 UID:63658
 DTSTART;TZID=Europe/Berlin:20270127T190000
 DTEND;TZID=Europe/Berlin:20270127T200000
-DTSTAMP:20261217T105259
+DTSTAMP:20261218T102703
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Was uns unterscheidet, ist oft weniger als das, was uns verbind
@@ -2329,7 +2196,7 @@ CREATED:20270128T180000
 UID:63615
 DTSTART;TZID=Europe/Berlin:20270128T190000
 DTEND;TZID=Europe/Berlin:20270128T200000
-DTSTAMP:20261217T105300
+DTSTAMP:20261218T102705
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -2366,7 +2233,7 @@ CREATED:20270128T183000
 UID:62970
 DTSTART;TZID=Europe/Berlin:20270128T193000
 DTEND;TZID=Europe/Berlin:20270128T203000
-DTSTAMP:20261217T105302
+DTSTAMP:20261218T102706
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nLeonie Klein, Schlagzeug\nInteraktives Hörspiel-
@@ -2397,7 +2264,7 @@ CREATED:20270129T183000
 UID:63066
 DTSTART;TZID=Europe/Berlin:20270129T193000
 DTEND;TZID=Europe/Berlin:20270129T203000
-DTSTAMP:20261217T105305
+DTSTAMP:20261218T102709
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Junge Musical der Pfalzbau Bühnen plant seine nächste Pro
  duktion, das Musical Footloose nach dem gleichnamigen Film aus dem Jahr 19
@@ -2434,7 +2301,7 @@ CREATED:20270129T190000
 UID:63618
 DTSTART;TZID=Europe/Berlin:20270129T200000
 DTEND;TZID=Europe/Berlin:20270129T210000
-DTSTAMP:20261217T105306
+DTSTAMP:20261218T102710
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -2471,7 +2338,7 @@ CREATED:20270130T130000
 UID:63627
 DTSTART;TZID=Europe/Berlin:20270130T140000
 DTEND;TZID=Europe/Berlin:20270130T150000
-DTSTAMP:20261217T105307
+DTSTAMP:20261218T102711
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -2490,7 +2357,7 @@ CREATED:20270130T145606
 UID:61237
 DTSTART;TZID=Europe/Berlin:20270130T150000
 DTEND;TZID=Europe/Berlin:20270130T160000
-DTSTAMP:20261217T105309
+DTSTAMP:20261218T102713
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:In dieser Performance von Leonie Klein dreht sich alles um de
@@ -2517,7 +2384,7 @@ CREATED:20270130T150000
 UID:63626
 DTSTART;TZID=Europe/Berlin:20270130T160000
 DTEND;TZID=Europe/Berlin:20270130T170000
-DTSTAMP:20261217T105310
+DTSTAMP:20261218T102714
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nGünter German ist Schichtarbeiter und Gewerksc
@@ -2555,7 +2422,7 @@ CREATED:20270130T160000
 UID:63677
 DTSTART;TZID=Europe/Berlin:20270130T170000
 DTEND;TZID=Europe/Berlin:20270130T180000
-DTSTAMP:20261217T105311
+DTSTAMP:20261218T102716
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Krautrock ist mehr als ein musikalisches Genre, er ist Ausdruck
@@ -2611,7 +2478,7 @@ CREATED:20270130T183000
 UID:63067
 DTSTART;TZID=Europe/Berlin:20270130T193000
 DTEND;TZID=Europe/Berlin:20270130T203000
-DTSTAMP:20261217T105313
+DTSTAMP:20261218T102717
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Junge Musical der Pfalzbau Bühnen plant seine nächste Pro
  duktion, das Musical Footloose nach dem gleichnamigen Film aus dem Jahr 19
@@ -2648,7 +2515,7 @@ CREATED:20270131T170000
 UID:63634
 DTSTART;TZID=Europe/Berlin:20270131T180000
 DTEND;TZID=Europe/Berlin:20270131T190000
-DTSTAMP:20261217T105314
+DTSTAMP:20261218T102719
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -2685,7 +2552,7 @@ CREATED:20270204T183000
 UID:63048
 DTSTART;TZID=Europe/Berlin:20270204T193000
 DTEND;TZID=Europe/Berlin:20270204T203000
-DTSTAMP:20261217T105316
+DTSTAMP:20261218T102722
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Mit Ihsane präsentiert der internationale Star-Choreograph Sid
  i Larbi Cherkaoui eines seiner persönlichsten und bewegendsten Werke. ‚
@@ -2731,7 +2598,7 @@ CREATED:20270204T190000
 UID:63358
 DTSTART;TZID=Europe/Berlin:20270204T200000
 DTEND;TZID=Europe/Berlin:20270204T210000
-DTSTAMP:20261217T105318
+DTSTAMP:20261218T102724
 LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
  m Rhein
 DESCRIPTION:Mehr Infos beim Veranstalter
@@ -2745,7 +2612,7 @@ CREATED:20270205T183000
 UID:63049
 DTSTART;TZID=Europe/Berlin:20270205T193000
 DTEND;TZID=Europe/Berlin:20270205T203000
-DTSTAMP:20261217T105319
+DTSTAMP:20261218T102725
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Mit Ihsane präsentiert der internationale Star-Choreograph Sid
  i Larbi Cherkaoui eines seiner persönlichsten und bewegendsten Werke. ‚
@@ -2791,7 +2658,7 @@ CREATED:20270205T183000
 UID:63364
 DTSTART;TZID=Europe/Berlin:20270205T193000
 DTEND;TZID=Europe/Berlin:20270205T203000
-DTSTAMP:20261217T105320
+DTSTAMP:20261218T102727
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:  Ladies und Gentlemen, halten Sie sich fest: Das hier wird ei
  n Konzert, das klingt wie ein transatlantisches   Roadmovie mit Rhythmus,
@@ -2810,7 +2677,7 @@ CREATED:20270205T190000
 UID:63669
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T210000
-DTSTAMP:20261217T105322
+DTSTAMP:20261218T102728
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -2847,7 +2714,7 @@ CREATED:20270206T080000
 UID:63678
 DTSTART;TZID=Europe/Berlin:20270206T090000
 DTEND;TZID=Europe/Berlin:20270206T100000
-DTSTAMP:20261217T105323
+DTSTAMP:20261218T102729
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Auch wenn draußen noch Winter herrscht, gibt es im Kulturzentr
@@ -2871,7 +2738,7 @@ CREATED:20270206T180000
 UID:63672
 DTSTART;TZID=Europe/Berlin:20270206T190000
 DTEND;TZID=Europe/Berlin:20270206T200000
-DTSTAMP:20261217T105324
+DTSTAMP:20261218T102731
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -2908,7 +2775,7 @@ CREATED:20270206T183000
 UID:63088
 DTSTART;TZID=Europe/Berlin:20270206T193000
 DTEND;TZID=Europe/Berlin:20270206T203000
-DTSTAMP:20261217T105326
+DTSTAMP:20261218T102732
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:“Wort & Wein” ist etwas Besonderes. Als sie mit ihrem Mann 
  das Konzept entwickelt habe, sei es ihnen beiden in erster Linie darum geg
@@ -2950,7 +2817,7 @@ CREATED:20270207T100000
 UID:63365
 DTSTART;TZID=Europe/Berlin:20270207T110000
 DTEND;TZID=Europe/Berlin:20270207T120000
-DTSTAMP:20261217T105327
+DTSTAMP:20261218T102734
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:  Ladies und Gentlemen, halten Sie sich fest: Das hier wird ei
  n Konzert, das klingt wie ein transatlantisches   Roadmovie mit Rhythmus,
@@ -2970,7 +2837,7 @@ CREATED:20270207T130000
 UID:63736
 DTSTART;TZID=Europe/Berlin:20270207T140000
 DTEND;TZID=Europe/Berlin:20270207T150000
-DTSTAMP:20261217T105328
+DTSTAMP:20261218T102735
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -2987,7 +2854,7 @@ CREATED:20270207T133000
 UID:63031
 DTSTART;TZID=Europe/Berlin:20270207T143000
 DTEND;TZID=Europe/Berlin:20270207T153000
-DTSTAMP:20261217T105330
+DTSTAMP:20261218T102737
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Tragödien, Komödien, und garantierter Theaterspaß – diese 
  Vorstellung voller Ulk und Unfug präsentiert alle 37 Stücke des größte
@@ -3026,7 +2893,7 @@ CREATED:20270207T145828
 UID:61241
 DTSTART;TZID=Europe/Berlin:20270207T110000
 DTEND;TZID=Europe/Berlin:20270207T120000
-DTSTAMP:20261217T105331
+DTSTAMP:20261218T102739
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Clarissa Bevilacqua war schon immer früh dran. Im Alter von n
@@ -3054,7 +2921,7 @@ CREATED:20270207T170000
 UID:63735
 DTSTART;TZID=Europe/Berlin:20270207T180000
 DTEND;TZID=Europe/Berlin:20270207T190000
-DTSTAMP:20261217T105332
+DTSTAMP:20261218T102740
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -3091,7 +2958,7 @@ CREATED:20270208T183000
 UID:63032
 DTSTART;TZID=Europe/Berlin:20270208T193000
 DTEND;TZID=Europe/Berlin:20270208T203000
-DTSTAMP:20261217T105333
+DTSTAMP:20261218T102742
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Tragödien, Komödien, und garantierter Theaterspaß – diese 
  Vorstellung voller Ulk und Unfug präsentiert alle 37 Stücke des größte
@@ -3130,7 +2997,7 @@ CREATED:20270210T150630
 UID:61254
 DTSTART;TZID=Europe/Berlin:20270210T193000
 DTEND;TZID=Europe/Berlin:20270210T203000
-DTSTAMP:20261217T105336
+DTSTAMP:20261218T102745
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Zum Beginn der Fastenzeit wird traditionell ordentlich ausgetei
@@ -3161,7 +3028,7 @@ CREATED:20270211T190000
 UID:63679
 DTSTART;TZID=Europe/Berlin:20270211T200000
 DTEND;TZID=Europe/Berlin:20270211T210000
-DTSTAMP:20261217T105337
+DTSTAMP:20261218T102746
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
@@ -3189,7 +3056,7 @@ CREATED:20270212T183000
 UID:63083
 DTSTART;TZID=Europe/Berlin:20270212T193000
 DTEND;TZID=Europe/Berlin:20270212T203000
-DTSTAMP:20261217T105340
+DTSTAMP:20261218T102749
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Nachdem er im Film Das wilde Leben bereits Keith Richards verk
  örperte, trifft Alexander Scheer nun auf die Pop-Ikone David Bowie: HEROE
@@ -3221,7 +3088,7 @@ CREATED:20270212T190000
 UID:63812
 DTSTART;TZID=Europe/Berlin:20270212T200000
 DTEND;TZID=Europe/Berlin:20270212T210000
-DTSTAMP:20261217T105341
+DTSTAMP:20261218T102751
 LOCATION:
 DESCRIPTION:Günter German ist Schichtarbeiter und Gewerkschaftler. Wenn si
  ch einer in den Vordergrund spielt, dann ist er es. Er ist ein Vorzeigeexe
@@ -3258,7 +3125,7 @@ CREATED:20270213T150000
 UID:63811
 DTSTART;TZID=Europe/Berlin:20270213T160000
 DTEND;TZID=Europe/Berlin:20270213T170000
-DTSTAMP:20261217T105343
+DTSTAMP:20261218T102752
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nGünter German ist Schichtarbeiter und Gewerksc
@@ -3296,7 +3163,7 @@ CREATED:20270213T152412
 UID:61269
 DTSTART;TZID=Europe/Berlin:20270213T150000
 DTEND;TZID=Europe/Berlin:20270213T160000
-DTSTAMP:20261217T105344
+DTSTAMP:20261218T102754
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Wenn die Klangpiraten in See stechen, haben sie in ihrer Scha
@@ -3323,7 +3190,7 @@ CREATED:20270213T183000
 UID:63084
 DTSTART;TZID=Europe/Berlin:20270213T193000
 DTEND;TZID=Europe/Berlin:20270213T203000
-DTSTAMP:20261217T105345
+DTSTAMP:20261218T102755
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Nachdem er im Film Das wilde Leben bereits Keith Richards verk
  örperte, trifft Alexander Scheer nun auf die Pop-Ikone David Bowie: HEROE
@@ -3355,7 +3222,7 @@ CREATED:20270214T130000
 UID:63743
 DTSTART;TZID=Europe/Berlin:20270214T140000
 DTEND;TZID=Europe/Berlin:20270214T150000
-DTSTAMP:20261217T105346
+DTSTAMP:20261218T102757
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -3374,7 +3241,7 @@ CREATED:20270214T150000
 UID:63345
 DTSTART;TZID=Europe/Berlin:20270214T160000
 DTEND;TZID=Europe/Berlin:20270214T170000
-DTSTAMP:20261217T105348
+DTSTAMP:20261218T102758
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die beiden kauzigen Geschwister im Geiste Dröse und Rupp haben
   sich mit Leidenschaft der unendlich reichen Welt der Tiere verschrieben, 
@@ -3407,7 +3274,7 @@ CREATED:20270214T152731
 UID:61275
 DTSTART;TZID=Europe/Berlin:20270214T110000
 DTEND;TZID=Europe/Berlin:20270214T120000
-DTSTAMP:20261217T105349
+DTSTAMP:20261218T102800
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Dass klassische Musik in anderen Regionen der Welt einen höher
@@ -3435,7 +3302,7 @@ CREATED:20270214T170000
 UID:63810
 DTSTART;TZID=Europe/Berlin:20270214T180000
 DTEND;TZID=Europe/Berlin:20270214T190000
-DTSTAMP:20261217T105350
+DTSTAMP:20261218T102801
 LOCATION:
 DESCRIPTION:Valentinstags-Special\nGünter German ist Schichtarbeiter und G
  ewerkschaftler. Wenn sich einer in den Vordergrund spielt, dann ist er es.
@@ -3472,7 +3339,7 @@ CREATED:20270216T183000
 UID:63800
 DTSTART;TZID=Europe/Berlin:20270216T193000
 DTEND;TZID=Europe/Berlin:20270216T203000
-DTSTAMP:20261217T105353
+DTSTAMP:20261218T102804
 LOCATION:Freischwimmer\, Pettenkoferstraße 9\, 67063 Ludwigshafen am Rhein
 DESCRIPTION:Einlass: 18:30 Uhr\n1982 in Mannheim geboren, entdeckt Marcus A
  rmani schon früh seine Liebe zur Musik. Im elterlichen Plattenschrank ste
@@ -3502,7 +3369,7 @@ CREATED:20270217T183000
 UID:63050
 DTSTART;TZID=Europe/Berlin:20270217T193000
 DTEND;TZID=Europe/Berlin:20270217T203000
-DTSTAMP:20261217T105354
+DTSTAMP:20261218T102806
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Der spanische Choreograph Marcos Morau hat eine sehr persönlic
  he Beziehung zur Musik Ennio Morricones. Seine Musik war der Soundtrack se
@@ -3545,7 +3412,7 @@ CREATED:20270218T180000
 UID:63808
 DTSTART;TZID=Europe/Berlin:20270218T190000
 DTEND;TZID=Europe/Berlin:20270218T200000
-DTSTAMP:20261217T105356
+DTSTAMP:20261218T102807
 LOCATION:
 DESCRIPTION:Premiere\nDeutsche Erstaufführung\nVier Freunde, ein Abendesse
  n und eine Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr
@@ -3564,7 +3431,7 @@ CREATED:20270218T190000
 UID:63680
 DTSTART;TZID=Europe/Berlin:20270218T200000
 DTEND;TZID=Europe/Berlin:20270218T210000
-DTSTAMP:20261217T105358
+DTSTAMP:20261218T102808
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -3592,7 +3459,7 @@ CREATED:20270219T190000
 UID:63814
 DTSTART;TZID=Europe/Berlin:20270219T200000
 DTEND;TZID=Europe/Berlin:20270219T210000
-DTSTAMP:20261217T105400
+DTSTAMP:20261218T102812
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -3611,7 +3478,7 @@ CREATED:20270220T130000
 UID:63744
 DTSTART;TZID=Europe/Berlin:20270220T140000
 DTEND;TZID=Europe/Berlin:20270220T150000
-DTSTAMP:20261217T105402
+DTSTAMP:20261218T102813
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -3628,7 +3495,7 @@ CREATED:20270220T150000
 UID:63348
 DTSTART;TZID=Europe/Berlin:20270220T160000
 DTEND;TZID=Europe/Berlin:20270220T170000
-DTSTAMP:20261217T105403
+DTSTAMP:20261218T102815
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die drei Meisterdetektive Peter Shaw, Bob Andrews und Justus Jo
  nas müssen wieder einmal einen heiklen Fall lösen. Alles beginnt mit ein
@@ -3661,7 +3528,7 @@ CREATED:20270220T180000
 UID:63813
 DTSTART;TZID=Europe/Berlin:20270220T190000
 DTEND;TZID=Europe/Berlin:20270220T200000
-DTSTAMP:20261217T105404
+DTSTAMP:20261218T102816
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -3680,7 +3547,7 @@ CREATED:20270220T213000
 UID:63873
 DTSTART;TZID=Europe/Berlin:20270220T223000
 DTEND;TZID=Europe/Berlin:20270220T233000
-DTSTAMP:20261217T105406
+DTSTAMP:20261218T102817
 LOCATION:
 DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
   für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
@@ -3703,7 +3570,7 @@ CREATED:20270221T130000
 UID:63745
 DTSTART;TZID=Europe/Berlin:20270221T140000
 DTEND;TZID=Europe/Berlin:20270221T150000
-DTSTAMP:20261217T105407
+DTSTAMP:20261218T102819
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -3722,7 +3589,7 @@ CREATED:20270221T170000
 UID:63821
 DTSTART;TZID=Europe/Berlin:20270221T180000
 DTEND;TZID=Europe/Berlin:20270221T190000
-DTSTAMP:20261217T105408
+DTSTAMP:20261218T102820
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -3741,7 +3608,7 @@ CREATED:20270222T085117
 UID:61282
 DTSTART;TZID=Europe/Berlin:20270222T180000
 DTEND;TZID=Europe/Berlin:20270222T190000
-DTSTAMP:20261217T105410
+DTSTAMP:20261218T102822
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Gabor Vosteen beherrscht nicht nur sein Instrument in kunstvol
@@ -3770,7 +3637,7 @@ CREATED:20270224T090435
 UID:61306
 DTSTART;TZID=Europe/Berlin:20270224T193000
 DTEND;TZID=Europe/Berlin:20270224T203000
-DTSTAMP:20261217T105412
+DTSTAMP:20261218T102824
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Im Orchester bildet der Kontrabass das klangliche Fundament. Er
@@ -3793,7 +3660,7 @@ DESCRIPTION:Im Orchester bildet der Kontrabass das klangliche Fundament. Er
  9 EuroWeitere Infos18:30 Uhr Konzerteinführung Die Einführungsveranstalt
  ung ist für Karteninhaber im Preis inbegriffen. Begrenzte Platzzahl.  ZU 
  DEN TICKETS 
-SUMMARY:Tabakova | Rota | Beethoven
+SUMMARY:Dominik Wagner
 ORGANIZER:ludwigshafen-wow
 URL;VALUE=URI:https://ludwigshafen-wow.de/dominik-wagner-2/
 TRANSP:OPAQUE
@@ -3803,7 +3670,7 @@ CREATED:20270224T180000
 UID:63681
 DTSTART;TZID=Europe/Berlin:20270224T190000
 DTEND;TZID=Europe/Berlin:20270224T200000
-DTSTAMP:20261217T105414
+DTSTAMP:20261218T102826
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Im Mittelpunkt stehen vier Frauen, deren Geschichten auf den er
@@ -3838,7 +3705,7 @@ CREATED:20270225T160000
 UID:63802
 DTSTART;TZID=Europe/Berlin:20270225T170000
 DTEND;TZID=Europe/Berlin:20270225T180000
-DTSTAMP:20261217T105415
+DTSTAMP:20261218T102828
 LOCATION:Stadtbibliothek Ludwigshafen\, Bismarckstraße 44-48\, 67059 Ludwi
  gshafen am Rhein
 DESCRIPTION:In diesem Jahr entführt Sie Schauspieler Rainer Harder wieder 
@@ -3861,7 +3728,7 @@ CREATED:20270226T183000
 UID:62971
 DTSTART;TZID=Europe/Berlin:20270226T193000
 DTEND;TZID=Europe/Berlin:20270226T203000
-DTSTAMP:20261217T105416
+DTSTAMP:20261218T102829
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nMaybebop, A-cappella-Ensemble\nVokalGenial, Pop-J
@@ -3888,7 +3755,7 @@ CREATED:20270226T183000
 UID:63033
 DTSTART;TZID=Europe/Berlin:20270226T193000
 DTEND;TZID=Europe/Berlin:20270226T203000
-DTSTAMP:20261217T105418
+DTSTAMP:20261218T102831
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Schneewittchen irrt durch den Wald und sucht die Wahrheit. Die 
  aber hat sich längst im Dickicht verloren, auch die sieben Zwerge lassen 
@@ -3930,7 +3797,7 @@ CREATED:20270226T190000
 UID:63820
 DTSTART;TZID=Europe/Berlin:20270226T200000
 DTEND;TZID=Europe/Berlin:20270226T210000
-DTSTAMP:20261217T105419
+DTSTAMP:20261218T102832
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -3949,7 +3816,7 @@ CREATED:20270227T130000
 UID:63746
 DTSTART;TZID=Europe/Berlin:20270227T140000
 DTEND;TZID=Europe/Berlin:20270227T150000
-DTSTAMP:20261217T105420
+DTSTAMP:20261218T102834
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sammlungspräsentation Die Unendlichkeit des R
  aumes. Raumkonzepte in der Moderne bei einer öffentlichen Führung. Der g
@@ -3968,7 +3835,7 @@ CREATED:20270227T150000
 UID:63819
 DTSTART;TZID=Europe/Berlin:20270227T160000
 DTEND;TZID=Europe/Berlin:20270227T170000
-DTSTAMP:20261217T105421
+DTSTAMP:20261218T102835
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nDeutsche Erstaufführung\nVier Freunde, ein Abe
@@ -3989,7 +3856,7 @@ CREATED:20270227T183000
 UID:63034
 DTSTART;TZID=Europe/Berlin:20270227T193000
 DTEND;TZID=Europe/Berlin:20270227T203000
-DTSTAMP:20261217T105423
+DTSTAMP:20261218T102836
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Schneewittchen irrt durch den Wald und sucht die Wahrheit. Die 
  aber hat sich längst im Dickicht verloren, auch die sieben Zwerge lassen 
@@ -4031,7 +3898,7 @@ CREATED:20270227T213000
 UID:63872
 DTSTART;TZID=Europe/Berlin:20270227T223000
 DTEND;TZID=Europe/Berlin:20270227T233000
-DTSTAMP:20261217T105424
+DTSTAMP:20261218T102838
 LOCATION:
 DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
   für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
@@ -4054,7 +3921,7 @@ CREATED:20270228T130000
 UID:63748
 DTSTART;TZID=Europe/Berlin:20270228T140000
 DTEND;TZID=Europe/Berlin:20270228T150000
-DTSTAMP:20261217T105425
+DTSTAMP:20261218T102839
 LOCATION:Wilhelm-Hack-MuseumBerliner Str. 23\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Erkunden Sie die Sonderausstellung Richard Paul Lohse. Retrospe
  ktive bei einer öffentlichen Führung. Der gemeinsame Austausch mit unser
@@ -4071,7 +3938,7 @@ CREATED:20270228T170000
 UID:63818
 DTSTART;TZID=Europe/Berlin:20270228T180000
 DTEND;TZID=Europe/Berlin:20270228T190000
-DTSTAMP:20261217T105427
+DTSTAMP:20261218T102840
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4090,7 +3957,7 @@ CREATED:20270228T183000
 UID:62972
 DTSTART;TZID=Europe/Berlin:20270228T193000
 DTEND;TZID=Europe/Berlin:20270228T203000
-DTSTAMP:20261217T105428
+DTSTAMP:20261218T102842
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nLe Concert de la Loge\nJulien Chauvin, Violine & 
@@ -4125,7 +3992,7 @@ CREATED:20270304T180000
 UID:63817
 DTSTART;TZID=Europe/Berlin:20270304T190000
 DTEND;TZID=Europe/Berlin:20270304T200000
-DTSTAMP:20261217T105429
+DTSTAMP:20261218T102843
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4144,7 +4011,7 @@ CREATED:20270304T183000
 UID:62973
 DTSTART;TZID=Europe/Berlin:20270304T193000
 DTEND;TZID=Europe/Berlin:20270304T203000
-DTSTAMP:20261217T105430
+DTSTAMP:20261218T102845
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nGeben Sie es zu, Sie haben gerade „Power to the
@@ -4175,7 +4042,7 @@ CREATED:20270304T190000
 UID:62974
 DTSTART;TZID=Europe/Berlin:20270304T200000
 DTEND;TZID=Europe/Berlin:20270304T210000
-DTSTAMP:20261217T105432
+DTSTAMP:20261218T102846
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nDer Moment, wenn das Lampenfieber steigt, die Sch
@@ -4209,7 +4076,7 @@ CREATED:20270305T183000
 UID:63068
 DTSTART;TZID=Europe/Berlin:20270305T193000
 DTEND;TZID=Europe/Berlin:20270305T203000
-DTSTAMP:20261217T105433
+DTSTAMP:20261218T102847
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die Premiere von Shakespeares Der Widerspenstigen Zähmung steh
  t an. Die Hauptrollen scheinen mit Fred Graham und Lilli Vanessi vielversp
@@ -4256,7 +4123,7 @@ CREATED:20270305T190000
 UID:63816
 DTSTART;TZID=Europe/Berlin:20270305T200000
 DTEND;TZID=Europe/Berlin:20270305T210000
-DTSTAMP:20261217T105434
+DTSTAMP:20261218T102849
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4275,7 +4142,7 @@ CREATED:20270306T140000
 UID:62975
 DTSTART;TZID=Europe/Berlin:20270306T150000
 DTEND;TZID=Europe/Berlin:20270306T160000
-DTSTAMP:20261217T105436
+DTSTAMP:20261218T102850
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nJunior-Konzert (geeignet für Kinder und Jugendli
@@ -4297,7 +4164,7 @@ CREATED:20270306T150000
 UID:63815
 DTSTART;TZID=Europe/Berlin:20270306T160000
 DTEND;TZID=Europe/Berlin:20270306T170000
-DTSTAMP:20261217T105437
+DTSTAMP:20261218T102852
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nDeutsche Erstaufführung\nVier Freunde, ein Abe
@@ -4318,7 +4185,7 @@ CREATED:20270306T183000
 UID:63069
 DTSTART;TZID=Europe/Berlin:20270306T193000
 DTEND;TZID=Europe/Berlin:20270306T203000
-DTSTAMP:20261217T105438
+DTSTAMP:20261218T102853
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die Premiere von Shakespeares Der Widerspenstigen Zähmung steh
  t an. Die Hauptrollen scheinen mit Fred Graham und Lilli Vanessi vielversp
@@ -4365,7 +4232,7 @@ CREATED:20270307T100000
 UID:62976
 DTSTART;TZID=Europe/Berlin:20270307T110000
 DTEND;TZID=Europe/Berlin:20270307T120000
-DTSTAMP:20261217T105439
+DTSTAMP:20261218T102854
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nFlorian Heinisch, Klavier & Moderation\nProgramm:
@@ -4394,7 +4261,7 @@ CREATED:20270307T133000
 UID:63070
 DTSTART;TZID=Europe/Berlin:20270307T143000
 DTEND;TZID=Europe/Berlin:20270307T153000
-DTSTAMP:20261217T105441
+DTSTAMP:20261218T102856
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Die Premiere von Shakespeares Der Widerspenstigen Zähmung steh
  t an. Die Hauptrollen scheinen mit Fred Graham und Lilli Vanessi vielversp
@@ -4441,7 +4308,7 @@ CREATED:20270307T160000
 UID:63366
 DTSTART;TZID=Europe/Berlin:20270307T170000
 DTEND;TZID=Europe/Berlin:20270307T180000
-DTSTAMP:20261217T105442
+DTSTAMP:20261218T102857
 LOCATION:
 DESCRIPTION:MITWIRKENDE Kira Kohlmann Violine Felix Wulfert Violine Karolin
  e Markert Viola Stella Sykora-Nawri Viola Hoang Nguyen Violoncello PROGRAM
@@ -4463,7 +4330,7 @@ CREATED:20270307T170000
 UID:63824
 DTSTART;TZID=Europe/Berlin:20270307T180000
 DTEND;TZID=Europe/Berlin:20270307T190000
-DTSTAMP:20261217T105443
+DTSTAMP:20261218T102858
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4482,7 +4349,7 @@ CREATED:20270311T183000
 UID:63051
 DTSTART;TZID=Europe/Berlin:20270311T193000
 DTEND;TZID=Europe/Berlin:20270311T203000
-DTSTAMP:20261217T105446
+DTSTAMP:20261218T102901
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Programm von Parsons Dance ist eng an die Person ihres Name
  nsgebers David Parsons geknüpft, der die Company 1985 gemeinsam mit dem L
@@ -4524,7 +4391,7 @@ CREATED:20270311T190000
 UID:63682
 DTSTART;TZID=Europe/Berlin:20270311T200000
 DTEND;TZID=Europe/Berlin:20270311T210000
-DTSTAMP:20261217T105447
+DTSTAMP:20261218T102903
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
@@ -4552,7 +4419,7 @@ CREATED:20270312T183000
 UID:62977
 DTSTART;TZID=Europe/Berlin:20270312T193000
 DTEND;TZID=Europe/Berlin:20270312T203000
-DTSTAMP:20261217T105449
+DTSTAMP:20261218T102904
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nEr trägt stets den Schalk im Nacken, verliert da
@@ -4583,7 +4450,7 @@ CREATED:20270312T183000
 UID:63052
 DTSTART;TZID=Europe/Berlin:20270312T193000
 DTEND;TZID=Europe/Berlin:20270312T203000
-DTSTAMP:20261217T105450
+DTSTAMP:20261218T102905
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Programm von Parsons Dance ist eng an die Person ihres Name
  nsgebers David Parsons geknüpft, der die Company 1985 gemeinsam mit dem L
@@ -4625,7 +4492,7 @@ CREATED:20270312T190000
 UID:63823
 DTSTART;TZID=Europe/Berlin:20270312T200000
 DTEND;TZID=Europe/Berlin:20270312T210000
-DTSTAMP:20261217T105451
+DTSTAMP:20261218T102907
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4644,7 +4511,7 @@ CREATED:20270313T080000
 UID:63683
 DTSTART;TZID=Europe/Berlin:20270313T090000
 DTEND;TZID=Europe/Berlin:20270313T100000
-DTSTAMP:20261217T105453
+DTSTAMP:20261218T102908
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Auf den Verkaufsflächen in den Räumlichkeiten des Kulturzentr
@@ -4677,7 +4544,7 @@ CREATED:20270313T180000
 UID:63822
 DTSTART;TZID=Europe/Berlin:20270313T190000
 DTEND;TZID=Europe/Berlin:20270313T200000
-DTSTAMP:20261217T105454
+DTSTAMP:20261218T102909
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4696,7 +4563,7 @@ CREATED:20270313T183000
 UID:63089
 DTSTART;TZID=Europe/Berlin:20270313T193000
 DTEND;TZID=Europe/Berlin:20270313T203000
-DTSTAMP:20261217T105455
+DTSTAMP:20261218T102911
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:“Wort & Wein” ist etwas Besonderes. Als sie mit ihrem Mann 
  das Konzept entwickelt habe, sei es ihnen beiden in erster Linie darum geg
@@ -4738,7 +4605,7 @@ CREATED:20270313T213000
 UID:63871
 DTSTART;TZID=Europe/Berlin:20270313T223000
 DTEND;TZID=Europe/Berlin:20270313T233000
-DTSTAMP:20261217T105457
+DTSTAMP:20261218T102912
 LOCATION:
 DESCRIPTION:In der außergewöhnlichen Abendveranstaltung „Märchenstunde
   für Sexwachsene“ werden bekannte Märchen erzählt – allerdings in e
@@ -4761,7 +4628,7 @@ CREATED:20270314T100000
 UID:62978
 DTSTART;TZID=Europe/Berlin:20270314T110000
 DTEND;TZID=Europe/Berlin:20270314T120000
-DTSTAMP:20261217T105458
+DTSTAMP:20261218T102914
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nFranziska Hölscher & Friends\nFranziska Hölsche
@@ -4792,7 +4659,7 @@ CREATED:20270314T170000
 UID:63826
 DTSTART;TZID=Europe/Berlin:20270314T180000
 DTEND;TZID=Europe/Berlin:20270314T190000
-DTSTAMP:20261217T105459
+DTSTAMP:20261218T102915
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4811,7 +4678,7 @@ CREATED:20270314T183000
 UID:63090
 DTSTART;TZID=Europe/Berlin:20270314T193000
 DTEND;TZID=Europe/Berlin:20270314T203000
-DTSTAMP:20261217T105500
+DTSTAMP:20261218T102916
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Glück ist wohl neben der Liebe das Lebenselixier des Mensc
  hen. Die Hoffnung auf Glück und das Streben danach hält uns in Atem. Gl
@@ -4846,7 +4713,7 @@ CREATED:20270316T183000
 UID:63798
 DTSTART;TZID=Europe/Berlin:20270316T193000
 DTEND;TZID=Europe/Berlin:20270316T203000
-DTSTAMP:20261217T105504
+DTSTAMP:20261218T102919
 LOCATION:Freischwimmer\, Pettenkoferstraße 9\, 67063 Ludwigshafen am Rhein
 DESCRIPTION:Einlass: 18:30 Uhr\nJoe Fonda, der aus einer Musikerfamilie sta
  mmt, spielte zunächst Gitarre und studierte von 1973 bis 1975 Bass und Ko
@@ -4901,7 +4768,7 @@ CREATED:20270318T180000
 UID:63825
 DTSTART;TZID=Europe/Berlin:20270318T190000
 DTEND;TZID=Europe/Berlin:20270318T200000
-DTSTAMP:20261217T105505
+DTSTAMP:20261218T102920
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -4920,7 +4787,7 @@ CREATED:20270318T190000
 UID:63684
 DTSTART;TZID=Europe/Berlin:20270318T200000
 DTEND;TZID=Europe/Berlin:20270318T210000
-DTSTAMP:20261217T105507
+DTSTAMP:20261218T102922
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -4948,7 +4815,7 @@ CREATED:20270319T183000
 UID:63036
 DTSTART;TZID=Europe/Berlin:20270319T193000
 DTEND;TZID=Europe/Berlin:20270319T203000
-DTSTAMP:20261217T105509
+DTSTAMP:20261218T102925
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Elisabeth betritt die Bühne. Sie ist Kaiserin von Österreich,
   Königin von Ungarn, Schönheitsideal, Ehefrau, Mutter, Sportlerin – un
@@ -4993,7 +4860,7 @@ CREATED:20270319T190000
 UID:63832
 DTSTART;TZID=Europe/Berlin:20270319T200000
 DTEND;TZID=Europe/Berlin:20270319T210000
-DTSTAMP:20261217T105511
+DTSTAMP:20261218T102926
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -5012,7 +4879,7 @@ CREATED:20270320T140000
 UID:63351
 DTSTART;TZID=Europe/Berlin:20270320T150000
 DTEND;TZID=Europe/Berlin:20270320T160000
-DTSTAMP:20261217T105512
+DTSTAMP:20261218T102927
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Der gutmütige Kater Zorbas gibt einer sterbenden Möwe das Ver
  sprechen, ihr Ei auszubrüten, das Möwenküken großzuziehen und ihm das 
@@ -5044,7 +4911,7 @@ CREATED:20270320T180000
 UID:63685
 DTSTART;TZID=Europe/Berlin:20270320T190000
 DTEND;TZID=Europe/Berlin:20270320T200000
-DTSTAMP:20261217T105513
+DTSTAMP:20261218T102929
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Wenn schwere Riffs auf psychedelische Klangwelten und atmosphä
@@ -5078,7 +4945,7 @@ CREATED:20270320T180000
 UID:63830
 DTSTART;TZID=Europe/Berlin:20270320T190000
 DTEND;TZID=Europe/Berlin:20270320T200000
-DTSTAMP:20261217T105515
+DTSTAMP:20261218T102930
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -5097,7 +4964,7 @@ CREATED:20270320T183000
 UID:63037
 DTSTART;TZID=Europe/Berlin:20270320T193000
 DTEND;TZID=Europe/Berlin:20270320T203000
-DTSTAMP:20261217T105516
+DTSTAMP:20261218T102931
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Elisabeth betritt die Bühne. Sie ist Kaiserin von Österreich,
   Königin von Ungarn, Schönheitsideal, Ehefrau, Mutter, Sportlerin – un
@@ -5142,7 +5009,7 @@ CREATED:20270321T140000
 UID:62979
 DTSTART;TZID=Europe/Berlin:20270321T150000
 DTEND;TZID=Europe/Berlin:20270321T160000
-DTSTAMP:20261217T105518
+DTSTAMP:20261218T102933
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nJunior-Konzert (geeignet für Kinder zwischen 6 u
@@ -5172,7 +5039,7 @@ CREATED:20270321T170000
 UID:63829
 DTSTART;TZID=Europe/Berlin:20270321T180000
 DTEND;TZID=Europe/Berlin:20270321T190000
-DTSTAMP:20261217T105519
+DTSTAMP:20261218T102934
 LOCATION:
 DESCRIPTION:Deutsche Erstaufführung\nVier Freunde, ein Abendessen und eine
   Überraschung mit verhängnisvollen Folgen.\nAgnès glaubt, ihr Mann betr
@@ -5191,7 +5058,7 @@ CREATED:20270323T160000
 UID:63356
 DTSTART;TZID=Europe/Berlin:20270323T170000
 DTEND;TZID=Europe/Berlin:20270323T180000
-DTSTAMP:20261217T105520
+DTSTAMP:20261218T102936
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Tickets & Infos beim Veranstalter
 SUMMARY:Die Magische Musik von Harry Potter
@@ -5205,7 +5072,7 @@ CREATED:20270323T190000
 UID:63357
 DTSTART;TZID=Europe/Berlin:20270323T200000
 DTEND;TZID=Europe/Berlin:20270323T210000
-DTSTAMP:20261217T105522
+DTSTAMP:20261218T102937
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Tickets & Infos beim Veranstalter
 SUMMARY:The Music of Hans Zimmer & Others
@@ -5219,7 +5086,7 @@ CREATED:20270325T180000
 UID:63827
 DTSTART;TZID=Europe/Berlin:20270325T190000
 DTEND;TZID=Europe/Berlin:20270325T200000
-DTSTAMP:20261217T105523
+DTSTAMP:20261218T102939
 LOCATION:
 DESCRIPTION:Wiederaufnahme\nVon Sabine Misiorny und Tom Müller\nWIE ENTSOR
  GE ICH MEINEN ALTEN? … mit dieser Frage wirbt der unbedarfte Jaroslav al
@@ -5246,7 +5113,7 @@ CREATED:20270326T170000
 UID:63834
 DTSTART;TZID=Europe/Berlin:20270326T180000
 DTEND;TZID=Europe/Berlin:20270326T190000
-DTSTAMP:20261217T105524
+DTSTAMP:20261218T102940
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5272,7 +5139,7 @@ CREATED:20270327T150000
 UID:63833
 DTSTART;TZID=Europe/Berlin:20270327T160000
 DTEND;TZID=Europe/Berlin:20270327T170000
-DTSTAMP:20261217T105526
+DTSTAMP:20261218T102942
 LOCATION:
 DESCRIPTION:An diesem Tag gibt es zwei Vorstellungen: um 16 und um 19 Uhr. 
  Tickets: 16 Uhr · 19 Uhr\nVon Sabine Misiorny und Tom Müller\nWIE ENTSOR
@@ -5300,7 +5167,7 @@ CREATED:20270328T160000
 UID:63831
 DTSTART;TZID=Europe/Berlin:20270328T180000
 DTEND;TZID=Europe/Berlin:20270328T190000
-DTSTAMP:20261217T105527
+DTSTAMP:20261218T102944
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5326,7 +5193,7 @@ CREATED:20270329T160000
 UID:63841
 DTSTART;TZID=Europe/Berlin:20270329T180000
 DTEND;TZID=Europe/Berlin:20270329T190000
-DTSTAMP:20261217T105528
+DTSTAMP:20261218T102945
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5352,7 +5219,7 @@ CREATED:20270402T180000
 UID:63840
 DTSTART;TZID=Europe/Berlin:20270402T200000
 DTEND;TZID=Europe/Berlin:20270402T210000
-DTSTAMP:20261217T105530
+DTSTAMP:20261218T102947
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5378,7 +5245,7 @@ CREATED:20270403T070000
 UID:64035
 DTSTART;TZID=Europe/Berlin:20270403T090000
 DTEND;TZID=Europe/Berlin:20270403T100000
-DTSTAMP:20261217T105531
+DTSTAMP:20261218T102949
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Am Samstag, 3. April 2027, lädt der klassische Flohmarkt im Ku
@@ -5406,7 +5273,7 @@ CREATED:20270403T102831
 UID:56978
 DTSTART;TZID=Europe/Berlin:20270403T203000
 DTEND;TZID=Europe/Berlin:20270403T213000
-DTSTAMP:20261217T105532
+DTSTAMP:20261218T102950
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Valentin Findling bringt die Magie von Freddie Mercury auf Euro
  pas Bühnen„The Music of Queen Live“ ist weit mehr als ein Tribute –
@@ -5447,7 +5314,7 @@ CREATED:20270403T105618
 UID:57414
 DTSTART;TZID=Europe/Berlin:20270403T143000
 DTEND;TZID=Europe/Berlin:20270403T153000
-DTSTAMP:20261217T105534
+DTSTAMP:20261218T102952
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Absurd und urkomisch. Seine unvergesslichen Sketche live in üb
  er 80 Städten. Vicco von Bülow alias Loriot zählt zu den größten Humo
@@ -5479,7 +5346,7 @@ CREATED:20270403T170000
 UID:63839
 DTSTART;TZID=Europe/Berlin:20270403T190000
 DTEND;TZID=Europe/Berlin:20270403T200000
-DTSTAMP:20261217T105535
+DTSTAMP:20261218T102953
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5505,7 +5372,7 @@ CREATED:20270403T173000
 UID:63038
 DTSTART;TZID=Europe/Berlin:20270403T193000
 DTEND;TZID=Europe/Berlin:20270403T203000
-DTSTAMP:20261217T105536
+DTSTAMP:20261218T102955
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Im Herzen Ägyptens entfaltet sich an Bord eines majestätische
  n Nil-Dampfers eine Geschichte von verhängnisvoller Leidenschaft. Inmitte
@@ -5555,7 +5422,7 @@ CREATED:20270403T173000
 UID:63367
 DTSTART;TZID=Europe/Berlin:20270403T193000
 DTEND;TZID=Europe/Berlin:20270403T203000
-DTSTAMP:20261217T105538
+DTSTAMP:20261218T102956
 LOCATION:
 DESCRIPTION:  Haben Sie schon einmal zu klassischer Musik getanzt? Bei die
  sem Programm w ä re es sicher m ö glich. Es muss nur einer den Anfang ma
@@ -5573,7 +5440,7 @@ CREATED:20270404T123000
 UID:63039
 DTSTART;TZID=Europe/Berlin:20270404T143000
 DTEND;TZID=Europe/Berlin:20270404T153000
-DTSTAMP:20261217T105539
+DTSTAMP:20261218T102958
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Im Herzen Ägyptens entfaltet sich an Bord eines majestätische
  n Nil-Dampfers eine Geschichte von verhängnisvoller Leidenschaft. Inmitte
@@ -5623,7 +5490,7 @@ CREATED:20270404T150000
 UID:62980
 DTSTART;TZID=Europe/Berlin:20270404T170000
 DTEND;TZID=Europe/Berlin:20270404T180000
-DTSTAMP:20261217T105540
+DTSTAMP:20261218T102959
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nLandesjugendorchester Rheinland-Pfalz\nNicolas Ki
@@ -5643,7 +5510,7 @@ CREATED:20270404T160000
 UID:63838
 DTSTART;TZID=Europe/Berlin:20270404T180000
 DTEND;TZID=Europe/Berlin:20270404T190000
-DTSTAMP:20261217T105542
+DTSTAMP:20261218T103001
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5669,7 +5536,7 @@ CREATED:20270406T173000
 UID:62981
 DTSTART;TZID=Europe/Berlin:20270406T193000
 DTEND;TZID=Europe/Berlin:20270406T203000
-DTSTAMP:20261217T105543
+DTSTAMP:20261218T103005
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nJoseph Moog, Klavier & Moderation\nProgramm:\nLud
@@ -5702,7 +5569,7 @@ CREATED:20270407T173000
 UID:63053
 DTSTART;TZID=Europe/Berlin:20270407T193000
 DTEND;TZID=Europe/Berlin:20270407T203000
-DTSTAMP:20261217T105544
+DTSTAMP:20261218T103006
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Tanzstück Promenade obligatoire zählt zu den wegweisenden
   Produktionen der Compagnie par Terre, die Anne Nguyen 2012 herausbrachte.
@@ -5750,7 +5617,7 @@ CREATED:20270408T170000
 UID:63837
 DTSTART;TZID=Europe/Berlin:20270408T190000
 DTEND;TZID=Europe/Berlin:20270408T200000
-DTSTAMP:20261217T105546
+DTSTAMP:20261218T103008
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5776,7 +5643,7 @@ CREATED:20270408T180000
 UID:63686
 DTSTART;TZID=Europe/Berlin:20270408T200000
 DTEND;TZID=Europe/Berlin:20270408T210000
-DTSTAMP:20261217T105547
+DTSTAMP:20261218T103010
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
@@ -5804,7 +5671,7 @@ CREATED:20270409T173000
 UID:62983
 DTSTART;TZID=Europe/Berlin:20270409T193000
 DTEND;TZID=Europe/Berlin:20270409T203000
-DTSTAMP:20261217T105550
+DTSTAMP:20261218T103013
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nLOL – Das Comedy Blind Date ist eine unterhalts
@@ -5827,7 +5694,7 @@ CREATED:20270409T180000
 UID:63836
 DTSTART;TZID=Europe/Berlin:20270409T200000
 DTEND;TZID=Europe/Berlin:20270409T210000
-DTSTAMP:20261217T105551
+DTSTAMP:20261218T103015
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5853,7 +5720,7 @@ CREATED:20270410T130000
 UID:62984
 DTSTART;TZID=Europe/Berlin:20270410T150000
 DTEND;TZID=Europe/Berlin:20270410T160000
-DTSTAMP:20261217T105552
+DTSTAMP:20261218T103016
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nPiccolino-Konzert (geeignet für Kinder zwischen 
@@ -5880,7 +5747,7 @@ CREATED:20270410T170000
 UID:63835
 DTSTART;TZID=Europe/Berlin:20270410T190000
 DTEND;TZID=Europe/Berlin:20270410T200000
-DTSTAMP:20261217T105554
+DTSTAMP:20261218T103018
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5906,7 +5773,7 @@ CREATED:20270410T173000
 UID:63054
 DTSTART;TZID=Europe/Berlin:20270410T193000
 DTEND;TZID=Europe/Berlin:20270410T203000
-DTSTAMP:20261217T105555
+DTSTAMP:20261218T103019
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Inspiriert von der Vorstellung von Ordnung und Unordnung unters
  uchen Guy Nader und Maria Campos die Komplexität von sich selbst organisi
@@ -5940,7 +5807,7 @@ CREATED:20270411T090000
 UID:62985
 DTSTART;TZID=Europe/Berlin:20270411T110000
 DTEND;TZID=Europe/Berlin:20270411T120000
-DTSTAMP:20261217T105557
+DTSTAMP:20261218T103021
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nJaeden Izik-Dzurko, Klavier\nProgramm:\nFrédéri
@@ -5969,7 +5836,7 @@ CREATED:20270411T160000
 UID:63844
 DTSTART;TZID=Europe/Berlin:20270411T180000
 DTEND;TZID=Europe/Berlin:20270411T190000
-DTSTAMP:20261217T105558
+DTSTAMP:20261218T103022
 LOCATION:
 DESCRIPTION:Von Sabine Misiorny und Tom Müller\nWIE ENTSORGE ICH MEINEN AL
  TEN? … mit dieser Frage wirbt der unbedarfte Jaroslav alias Rocky auf se
@@ -5995,7 +5862,7 @@ CREATED:20270415T170000
 UID:63369
 DTSTART;TZID=Europe/Berlin:20270415T190000
 DTEND;TZID=Europe/Berlin:20270415T200000
-DTSTAMP:20261217T105559
+DTSTAMP:20261218T103023
 LOCATION:
 DESCRIPTION:MITWIRKENDE Kai Adomeit Klavier PROGRAMM Werke von Beethoven  M
  ehr Infos beim Veranstalter
@@ -6009,7 +5876,7 @@ CREATED:20270415T170000
 UID:63842
 DTSTART;TZID=Europe/Berlin:20270415T190000
 DTEND;TZID=Europe/Berlin:20270415T200000
-DTSTAMP:20261217T105601
+DTSTAMP:20261218T103025
 LOCATION:
 DESCRIPTION:Wiederaufnahme\nDer harmlose, etwas weltfremde Bruno möchte nu
  r eine einsame Meeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe z
@@ -6032,7 +5899,7 @@ CREATED:20270415T173000
 UID:63071
 DTSTART;TZID=Europe/Berlin:20270415T193000
 DTEND;TZID=Europe/Berlin:20270415T203000
-DTSTAMP:20261217T105603
+DTSTAMP:20261218T103026
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In der Künstler-Bohème in Paris wird ausgelassen Karneval gef
  eiert. Der reiche Fürst Basil Basilowitsch hat sich in den Kopf gesetzt, 
@@ -6075,7 +5942,7 @@ CREATED:20270416T173000
 UID:63072
 DTSTART;TZID=Europe/Berlin:20270416T193000
 DTEND;TZID=Europe/Berlin:20270416T203000
-DTSTAMP:20261217T105605
+DTSTAMP:20261218T103028
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In der Künstler-Bohème in Paris wird ausgelassen Karneval gef
  eiert. Der reiche Fürst Basil Basilowitsch hat sich in den Kopf gesetzt, 
@@ -6118,7 +5985,7 @@ CREATED:20270416T180000
 UID:63845
 DTSTART;TZID=Europe/Berlin:20270416T200000
 DTEND;TZID=Europe/Berlin:20270416T210000
-DTSTAMP:20261217T105607
+DTSTAMP:20261218T103029
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6141,7 +6008,7 @@ CREATED:20270417T170000
 UID:63855
 DTSTART;TZID=Europe/Berlin:20270417T190000
 DTEND;TZID=Europe/Berlin:20270417T200000
-DTSTAMP:20261217T105609
+DTSTAMP:20261218T103030
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6164,7 +6031,7 @@ CREATED:20270417T173000
 UID:63073
 DTSTART;TZID=Europe/Berlin:20270417T193000
 DTEND;TZID=Europe/Berlin:20270417T203000
-DTSTAMP:20261217T105610
+DTSTAMP:20261218T103032
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In der Künstler-Bohème in Paris wird ausgelassen Karneval gef
  eiert. Der reiche Fürst Basil Basilowitsch hat sich in den Kopf gesetzt, 
@@ -6207,7 +6074,7 @@ CREATED:20270417T180000
 UID:63352
 DTSTART;TZID=Europe/Berlin:20270417T200000
 DTEND;TZID=Europe/Berlin:20270417T210000
-DTSTAMP:20261217T105612
+DTSTAMP:20261218T103033
 LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
  m Rhein
 DESCRIPTION:Tickets & Infos beim Veranstalter
@@ -6222,7 +6089,7 @@ CREATED:20270418T090000
 UID:62986
 DTSTART;TZID=Europe/Berlin:20270418T110000
 DTEND;TZID=Europe/Berlin:20270418T120000
-DTSTAMP:20261217T105613
+DTSTAMP:20261218T103034
 LOCATION:BASF-Gesellschaftshaus\, Wöhlerstraße 15\, 67063 Ludwigshafen am
   Rhein
 DESCRIPTION:Ludwigshafen\nClarinet Trio Anthology\nDaniel Ottensamer, Klari
@@ -6254,7 +6121,7 @@ CREATED:20270418T123000
 UID:63074
 DTSTART;TZID=Europe/Berlin:20270418T143000
 DTEND;TZID=Europe/Berlin:20270418T153000
-DTSTAMP:20261217T105614
+DTSTAMP:20261218T103036
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In der Künstler-Bohème in Paris wird ausgelassen Karneval gef
  eiert. Der reiche Fürst Basil Basilowitsch hat sich in den Kopf gesetzt, 
@@ -6297,7 +6164,7 @@ CREATED:20270420T173000
 UID:63796
 DTSTART;TZID=Europe/Berlin:20270420T193000
 DTEND;TZID=Europe/Berlin:20270420T203000
-DTSTAMP:20261217T105616
+DTSTAMP:20261218T103037
 LOCATION:Freischwimmer\, Pettenkoferstraße 9\, 67063 Ludwigshafen am Rhein
 DESCRIPTION:Einlass: 19:30 Uhr\nDavid Sanborn war einer der meist aufgenomm
  en Saxophonisten. In den 80er Jahren gab es kaum einen Popsong ohne eines 
@@ -6321,7 +6188,7 @@ CREATED:20270422T170000
 UID:63854
 DTSTART;TZID=Europe/Berlin:20270422T190000
 DTEND;TZID=Europe/Berlin:20270422T200000
-DTSTAMP:20261217T105617
+DTSTAMP:20261218T103038
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6344,7 +6211,7 @@ CREATED:20270423T173000
 UID:63040
 DTSTART;TZID=Europe/Berlin:20270423T193000
 DTEND;TZID=Europe/Berlin:20270423T203000
-DTSTAMP:20261217T105618
+DTSTAMP:20261218T103040
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Jette Steckel inszeniert Klaus Manns Mephisto als packendes The
  aterstück über Ehrgeiz, Erfolg und die Verführung der Macht. Im Zentrum
@@ -6396,7 +6263,7 @@ CREATED:20270423T180000
 UID:63853
 DTSTART;TZID=Europe/Berlin:20270423T200000
 DTEND;TZID=Europe/Berlin:20270423T210000
-DTSTAMP:20261217T105620
+DTSTAMP:20261218T103041
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6419,7 +6286,7 @@ CREATED:20270424T170000
 UID:63852
 DTSTART;TZID=Europe/Berlin:20270424T190000
 DTEND;TZID=Europe/Berlin:20270424T200000
-DTSTAMP:20261217T105621
+DTSTAMP:20261218T103042
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6442,7 +6309,7 @@ CREATED:20270424T173000
 UID:63041
 DTSTART;TZID=Europe/Berlin:20270424T193000
 DTEND;TZID=Europe/Berlin:20270424T203000
-DTSTAMP:20261217T105622
+DTSTAMP:20261218T103044
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Jette Steckel inszeniert Klaus Manns Mephisto als packendes The
  aterstück über Ehrgeiz, Erfolg und die Verführung der Macht. Im Zentrum
@@ -6494,7 +6361,7 @@ CREATED:20270425T130000
 UID:62987
 DTSTART;TZID=Europe/Berlin:20270425T150000
 DTEND;TZID=Europe/Berlin:20270425T160000
-DTSTAMP:20261217T105624
+DTSTAMP:20261218T103045
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nJunior-Konzert (geeignet für Kinder und Jugendli
@@ -6522,7 +6389,7 @@ CREATED:20270425T140000
 UID:63085
 DTSTART;TZID=Europe/Berlin:20270425T160000
 DTEND;TZID=Europe/Berlin:20270425T170000
-DTSTAMP:20261217T105625
+DTSTAMP:20261218T103047
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Mit dem Titel La vie en rose umfassen Carolin Grein und die Sac
  hs-Band die ganze Gefühlspalette, die im französischen Chanson zum Ausdr
@@ -6551,7 +6418,7 @@ CREATED:20270425T160000
 UID:63851
 DTSTART;TZID=Europe/Berlin:20270425T180000
 DTEND;TZID=Europe/Berlin:20270425T190000
-DTSTAMP:20261217T105626
+DTSTAMP:20261218T103048
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6574,7 +6441,7 @@ CREATED:20270428T173000
 UID:62989
 DTSTART;TZID=Europe/Berlin:20270428T193000
 DTEND;TZID=Europe/Berlin:20270428T203000
-DTSTAMP:20261217T105629
+DTSTAMP:20261218T103051
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nHet Residentie Orkest Den Haag\nJun Märkl, Leitu
@@ -6603,7 +6470,7 @@ CREATED:20270428T173000
 UID:63055
 DTSTART;TZID=Europe/Berlin:20270428T193000
 DTEND;TZID=Europe/Berlin:20270428T203000
-DTSTAMP:20261217T105630
+DTSTAMP:20261218T103052
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Mohamed El Khatibs künstlerisches Schaffen ist auf dokumentari
  sch inspiriertes Theater, Filme und Installationen gerichtet, Israel Galv
@@ -6638,7 +6505,7 @@ CREATED:20270429T173000
 UID:63056
 DTSTART;TZID=Europe/Berlin:20270429T193000
 DTEND;TZID=Europe/Berlin:20270429T203000
-DTSTAMP:20261217T105632
+DTSTAMP:20261218T103053
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Mohamed El Khatibs künstlerisches Schaffen ist auf dokumentari
  sch inspiriertes Theater, Filme und Installationen gerichtet, Israel Galv
@@ -6673,7 +6540,7 @@ CREATED:20270429T180000
 UID:63687
 DTSTART;TZID=Europe/Berlin:20270429T200000
 DTEND;TZID=Europe/Berlin:20270429T210000
-DTSTAMP:20261217T105633
+DTSTAMP:20261218T103055
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -6701,7 +6568,7 @@ CREATED:20270430T173000
 UID:63370
 DTSTART;TZID=Europe/Berlin:20270430T193000
 DTEND;TZID=Europe/Berlin:20270430T203000
-DTSTAMP:20261217T105634
+DTSTAMP:20261218T103056
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:  Gro ß e Entscheidungen trifft man selten sofort. Man steht 
  davor wie vor einem M ö belst ü ck mit 200 Schrauben und einer Anleitung
@@ -6722,7 +6589,7 @@ CREATED:20270430T180000
 UID:63850
 DTSTART;TZID=Europe/Berlin:20270430T200000
 DTEND;TZID=Europe/Berlin:20270430T210000
-DTSTAMP:20261217T105635
+DTSTAMP:20261218T103057
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6745,7 +6612,7 @@ CREATED:20270430T220000
 UID:63335
 DTSTART;TZID=Europe/Berlin:20270501T000000
 DTEND;TZID=Europe/Berlin:20271031T010000
-DTSTAMP:20261217T105637
+DTSTAMP:20261218T103059
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Der Ludwigshafener Kultursommer fördert, unterstützt und bewi
@@ -6799,7 +6666,7 @@ CREATED:20270501T160000
 UID:63849
 DTSTART;TZID=Europe/Berlin:20270501T180000
 DTEND;TZID=Europe/Berlin:20270501T190000
-DTSTAMP:20261217T105638
+DTSTAMP:20261218T103100
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6822,7 +6689,7 @@ CREATED:20270501T173000
 UID:63042
 DTSTART;TZID=Europe/Berlin:20270501T193000
 DTEND;TZID=Europe/Berlin:20270501T203000
-DTSTAMP:20261217T105639
+DTSTAMP:20261218T103102
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Nach nächtlicher Autopanne pocht ein biederes junges Paar an d
  ie Tür eines düsteren Schlosses. Eigentlich wollen Janet und Brad nur Hi
@@ -6866,7 +6733,7 @@ CREATED:20270502T090000
 UID:63371
 DTSTART;TZID=Europe/Berlin:20270502T110000
 DTEND;TZID=Europe/Berlin:20270502T120000
-DTSTAMP:20261217T105641
+DTSTAMP:20261218T103103
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:  Gro ß e Entscheidungen trifft man selten sofort. Man steht 
  davor wie vor einem M ö belst ü ck mit 200 Schrauben und einer Anleitung
@@ -6888,7 +6755,7 @@ CREATED:20270502T160000
 UID:63043
 DTSTART;TZID=Europe/Berlin:20270502T180000
 DTEND;TZID=Europe/Berlin:20270502T190000
-DTSTAMP:20261217T105642
+DTSTAMP:20261218T103105
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Nach nächtlicher Autopanne pocht ein biederes junges Paar an d
  ie Tür eines düsteren Schlosses. Eigentlich wollen Janet und Brad nur Hi
@@ -6932,7 +6799,7 @@ CREATED:20270502T160000
 UID:63848
 DTSTART;TZID=Europe/Berlin:20270502T180000
 DTEND;TZID=Europe/Berlin:20270502T190000
-DTSTAMP:20261217T105643
+DTSTAMP:20261218T103106
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -6955,7 +6822,7 @@ CREATED:20270504T180000
 UID:63355
 DTSTART;TZID=Europe/Berlin:20270504T200000
 DTEND;TZID=Europe/Berlin:20270504T210000
-DTSTAMP:20261217T105645
+DTSTAMP:20261218T103107
 LOCATION:Friedrich-Ebert-Halle\, Erzbergerstraße 89\, 67063 Ludwigshafen a
  m Rhein
 DESCRIPTION:Tickets & Infos beim Veranstalter
@@ -6969,7 +6836,7 @@ CREATED:20270505T173000
 UID:62990
 DTSTART;TZID=Europe/Berlin:20270505T193000
 DTEND;TZID=Europe/Berlin:20270505T203000
-DTSTAMP:20261217T105646
+DTSTAMP:20261218T103109
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nKammerorchester Basel\nGiovanni Antonini, Leitung
@@ -7004,7 +6871,7 @@ CREATED:20270505T173000
 UID:63057
 DTSTART;TZID=Europe/Berlin:20270505T193000
 DTEND;TZID=Europe/Berlin:20270505T203000
-DTSTAMP:20261217T105647
+DTSTAMP:20261218T103110
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Drei geschmeidige, maskierte Körper erscheinen, als kämen sie
   aus einem urzeitlichen Schlamm, und verwandeln sich im Laufe einer Reihe 
@@ -7043,7 +6910,7 @@ CREATED:20270506T160000
 UID:63847
 DTSTART;TZID=Europe/Berlin:20270506T180000
 DTEND;TZID=Europe/Berlin:20270506T190000
-DTSTAMP:20261217T105648
+DTSTAMP:20261218T103111
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -7066,7 +6933,7 @@ CREATED:20270506T173000
 UID:63058
 DTSTART;TZID=Europe/Berlin:20270506T193000
 DTEND;TZID=Europe/Berlin:20270506T203000
-DTSTAMP:20261217T105650
+DTSTAMP:20261218T103113
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Drei geschmeidige, maskierte Körper erscheinen, als kämen sie
   aus einem urzeitlichen Schlamm, und verwandeln sich im Laufe einer Reihe 
@@ -7105,7 +6972,7 @@ CREATED:20270507T180000
 UID:63846
 DTSTART;TZID=Europe/Berlin:20270507T200000
 DTEND;TZID=Europe/Berlin:20270507T210000
-DTSTAMP:20261217T105651
+DTSTAMP:20261218T103114
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -7128,7 +6995,7 @@ CREATED:20270508T070000
 UID:64036
 DTSTART;TZID=Europe/Berlin:20270508T090000
 DTEND;TZID=Europe/Berlin:20270508T100000
-DTSTAMP:20261217T105652
+DTSTAMP:20261218T103115
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Am Samstag, 8. Mai 2027, lädt der Markt zum Stöbern, Entdecke
@@ -7162,7 +7029,7 @@ CREATED:20270508T170000
 UID:63859
 DTSTART;TZID=Europe/Berlin:20270508T190000
 DTEND;TZID=Europe/Berlin:20270508T200000
-DTSTAMP:20261217T105654
+DTSTAMP:20261218T103117
 LOCATION:
 DESCRIPTION:Der harmlose, etwas weltfremde Bruno möchte nur eine einsame M
  eeresbucht aufsuchen und ahnt nicht, dass er, statt Ruhe zu finden, in ein
@@ -7185,7 +7052,7 @@ CREATED:20270509T150000
 UID:63372
 DTSTART;TZID=Europe/Berlin:20270509T170000
 DTEND;TZID=Europe/Berlin:20270509T180000
-DTSTAMP:20261217T105655
+DTSTAMP:20261218T103118
 LOCATION:
 DESCRIPTION:MITWIRKENDE Kira Kohlmann Violine Felix Wulfert Violine Guillem
   Selfa Oliver Viola Hoang Nguyen Violoncello Anselm Legl Bass Ah Ruem Ahn 
@@ -7212,7 +7079,7 @@ CREATED:20270509T160000
 UID:63858
 DTSTART;TZID=Europe/Berlin:20270509T180000
 DTEND;TZID=Europe/Berlin:20270509T190000
-DTSTAMP:20261217T105656
+DTSTAMP:20261218T103120
 LOCATION:
 DESCRIPTION:Muttertags – Special\nDer harmlose, etwas weltfremde Bruno m
  öchte nur eine einsame Meeresbucht aufsuchen und ahnt nicht, dass er, sta
@@ -7235,7 +7102,7 @@ CREATED:20270511T173000
 UID:63794
 DTSTART;TZID=Europe/Berlin:20270511T193000
 DTEND;TZID=Europe/Berlin:20270511T203000
-DTSTAMP:20261217T105658
+DTSTAMP:20261218T103121
 LOCATION:Freischwimmer\, Pettenkoferstraße 9\, 67063 Ludwigshafen am Rhein
 DESCRIPTION:Einlass: 18:30 Uhr\nDer Mond steht im Mittelpunkt dieses neuen 
  Projekts von Saxophonist Olaf Schönborn. Gemeinsam mit dem Gitarristen He
@@ -7256,7 +7123,7 @@ CREATED:20270512T180000
 UID:62991
 DTSTART;TZID=Europe/Berlin:20270512T200000
 DTEND;TZID=Europe/Berlin:20270512T210000
-DTSTAMP:20261217T105659
+DTSTAMP:20261218T103123
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nFrüher spielte er in Hardcore-Punkbands, heute e
@@ -7285,7 +7152,7 @@ CREATED:20270513T180000
 UID:62992
 DTSTART;TZID=Europe/Berlin:20270513T200000
 DTEND;TZID=Europe/Berlin:20270513T210000
-DTSTAMP:20261217T105700
+DTSTAMP:20261218T103124
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nWie würden wohl elektronische Acts in der Tradit
@@ -7314,7 +7181,7 @@ CREATED:20270513T180000
 UID:63688
 DTSTART;TZID=Europe/Berlin:20270513T200000
 DTEND;TZID=Europe/Berlin:20270513T210000
-DTSTAMP:20261217T105702
+DTSTAMP:20261218T103126
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
@@ -7342,7 +7209,7 @@ CREATED:20270514T173000
 UID:63059
 DTSTART;TZID=Europe/Berlin:20270514T193000
 DTEND;TZID=Europe/Berlin:20270514T203000
-DTSTAMP:20261217T105704
+DTSTAMP:20261218T103127
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Crossover lädt dazu ein, gemeinsame Räume neu zu überdenken 
  und den Dialog zwischen verschiedenen choreographischen Handschriften, Gen
@@ -7389,7 +7256,7 @@ CREATED:20270514T180000
 UID:63882
 DTSTART;TZID=Europe/Berlin:20270514T200000
 DTEND;TZID=Europe/Berlin:20270514T210000
-DTSTAMP:20261217T105705
+DTSTAMP:20261218T103129
 LOCATION:
 DESCRIPTION:Wiederaufnahme\nWas passiert, wenn vier Frauen, so unterschiedl
  ich wie Feuer und Wasser, nachts in einem Parkhaus stranden? Normalerweise
@@ -7430,7 +7297,7 @@ CREATED:20270515T170000
 UID:63883
 DTSTART;TZID=Europe/Berlin:20270515T190000
 DTEND;TZID=Europe/Berlin:20270515T200000
-DTSTAMP:20261217T105707
+DTSTAMP:20261218T103130
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7471,7 +7338,7 @@ CREATED:20270515T173000
 UID:63060
 DTSTART;TZID=Europe/Berlin:20270515T193000
 DTEND;TZID=Europe/Berlin:20270515T203000
-DTSTAMP:20261217T105708
+DTSTAMP:20261218T103132
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Crossover lädt dazu ein, gemeinsame Räume neu zu überdenken 
  und den Dialog zwischen verschiedenen choreographischen Handschriften, Gen
@@ -7518,7 +7385,7 @@ CREATED:20270516T160000
 UID:63878
 DTSTART;TZID=Europe/Berlin:20270516T180000
 DTEND;TZID=Europe/Berlin:20270516T190000
-DTSTAMP:20261217T105709
+DTSTAMP:20261218T103133
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7559,7 +7426,7 @@ CREATED:20270517T160000
 UID:63879
 DTSTART;TZID=Europe/Berlin:20270517T180000
 DTEND;TZID=Europe/Berlin:20270517T190000
-DTSTAMP:20261217T105711
+DTSTAMP:20261218T103135
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7600,7 +7467,7 @@ CREATED:20270521T173000
 UID:63075
 DTSTART;TZID=Europe/Berlin:20270521T193000
 DTEND;TZID=Europe/Berlin:20270521T203000
-DTSTAMP:20261217T105713
+DTSTAMP:20261218T103137
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Krieg ist keine gute Voraussetzung für die Liebe. Der Soldat R
  adamès ist als Bräutigam der Pharaonentochter Amneris vorgesehen. Tatsä
@@ -7640,7 +7507,7 @@ CREATED:20270521T180000
 UID:63880
 DTSTART;TZID=Europe/Berlin:20270521T200000
 DTEND;TZID=Europe/Berlin:20270521T210000
-DTSTAMP:20261217T105714
+DTSTAMP:20261218T103138
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7681,7 +7548,7 @@ CREATED:20270522T170000
 UID:63881
 DTSTART;TZID=Europe/Berlin:20270522T190000
 DTEND;TZID=Europe/Berlin:20270522T200000
-DTSTAMP:20261217T105715
+DTSTAMP:20261218T103139
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7722,7 +7589,7 @@ CREATED:20270523T130000
 UID:62993
 DTSTART;TZID=Europe/Berlin:20270523T150000
 DTEND;TZID=Europe/Berlin:20270523T160000
-DTSTAMP:20261217T105717
+DTSTAMP:20261218T103141
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nKonzerte für Kids (geeignet für Kinder zwischen
@@ -7749,7 +7616,7 @@ CREATED:20270523T160000
 UID:63076
 DTSTART;TZID=Europe/Berlin:20270523T180000
 DTEND;TZID=Europe/Berlin:20270523T190000
-DTSTAMP:20261217T105718
+DTSTAMP:20261218T103142
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Krieg ist keine gute Voraussetzung für die Liebe. Der Soldat R
  adamès ist als Bräutigam der Pharaonentochter Amneris vorgesehen. Tatsä
@@ -7789,7 +7656,7 @@ CREATED:20270523T160000
 UID:63874
 DTSTART;TZID=Europe/Berlin:20270523T180000
 DTEND;TZID=Europe/Berlin:20270523T190000
-DTSTAMP:20261217T105719
+DTSTAMP:20261218T103144
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7830,7 +7697,7 @@ CREATED:20270526T173000
 UID:63061
 DTSTART;TZID=Europe/Berlin:20270526T193000
 DTEND;TZID=Europe/Berlin:20270526T203000
-DTSTAMP:20261217T105722
+DTSTAMP:20261218T103147
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Nos matins intérieurs geht auf die Begegnung mit dem Debussy-Q
  uartett zurück. Die Musik gibt die Impulse vor, stößt die Bewegung an u
@@ -7873,7 +7740,7 @@ CREATED:20270527T180000
 UID:63689
 DTSTART;TZID=Europe/Berlin:20270527T200000
 DTEND;TZID=Europe/Berlin:20270527T210000
-DTSTAMP:20261217T105723
+DTSTAMP:20261218T103148
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -7901,7 +7768,7 @@ CREATED:20270528T180000
 UID:63875
 DTSTART;TZID=Europe/Berlin:20270528T200000
 DTEND;TZID=Europe/Berlin:20270528T210000
-DTSTAMP:20261217T105725
+DTSTAMP:20261218T103149
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7942,7 +7809,7 @@ CREATED:20270529T170000
 UID:63876
 DTSTART;TZID=Europe/Berlin:20270529T190000
 DTEND;TZID=Europe/Berlin:20270529T200000
-DTSTAMP:20261217T105726
+DTSTAMP:20261218T103151
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -7983,7 +7850,7 @@ CREATED:20270529T173000
 UID:63044
 DTSTART;TZID=Europe/Berlin:20270529T193000
 DTEND;TZID=Europe/Berlin:20270529T203000
-DTSTAMP:20261217T105727
+DTSTAMP:20261218T103152
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:"Ein spektakulär unterhaltsames, mitreißendes Vergnügen, ein
   Jubelfest aus Schabernack und Slapstick." Spiegel online\nIllyrien ersche
@@ -8026,7 +7893,7 @@ CREATED:20270530T160000
 UID:63045
 DTSTART;TZID=Europe/Berlin:20270530T180000
 DTEND;TZID=Europe/Berlin:20270530T190000
-DTSTAMP:20261217T105729
+DTSTAMP:20261218T103154
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:"Ein spektakulär unterhaltsames, mitreißendes Vergnügen, ein
   Jubelfest aus Schabernack und Slapstick." Spiegel online\nIllyrien ersche
@@ -8069,7 +7936,7 @@ CREATED:20270530T160000
 UID:63877
 DTSTART;TZID=Europe/Berlin:20270530T180000
 DTEND;TZID=Europe/Berlin:20270530T190000
-DTSTAMP:20261217T105730
+DTSTAMP:20261218T103155
 LOCATION:
 DESCRIPTION:Was passiert, wenn vier Frauen, so unterschiedlich wie Feuer un
  d Wasser, nachts in einem Parkhaus stranden? Normalerweise: warten auf den
@@ -8110,7 +7977,7 @@ CREATED:20270604T173000
 UID:63077
 DTSTART;TZID=Europe/Berlin:20270604T193000
 DTEND;TZID=Europe/Berlin:20270604T203000
-DTSTAMP:20261217T105731
+DTSTAMP:20261218T103157
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Junge Musical der Pfalzbau Bühnen plant seine nächste Pro
  duktion, das Musical Footloose nach dem gleichnamigen Film aus dem Jahr 19
@@ -8158,7 +8025,7 @@ CREATED:20270604T180000
 UID:63856
 DTSTART;TZID=Europe/Berlin:20270604T200000
 DTEND;TZID=Europe/Berlin:20270604T210000
-DTSTAMP:20261217T105733
+DTSTAMP:20261218T103158
 LOCATION:
 DESCRIPTION:Wiederaufnahme\nMänner ticken anders- und Frauen erst recht.\n
  Sie wünscht sich einen gemeinsamen Abend mit Sonnenuntergang und Champagn
@@ -8177,7 +8044,7 @@ CREATED:20270605T070000
 UID:64037
 DTSTART;TZID=Europe/Berlin:20270605T090000
 DTEND;TZID=Europe/Berlin:20270605T100000
-DTSTAMP:20261217T105734
+DTSTAMP:20261218T103200
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Bevor sich der Flohmarkt im Kulturzentrum dasHaus in die Sommer
@@ -8216,7 +8083,7 @@ CREATED:20270605T170000
 UID:63870
 DTSTART;TZID=Europe/Berlin:20270605T190000
 DTEND;TZID=Europe/Berlin:20270605T200000
-DTSTAMP:20261217T105735
+DTSTAMP:20261218T103202
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8235,7 +8102,7 @@ CREATED:20270605T173000
 UID:63078
 DTSTART;TZID=Europe/Berlin:20270605T193000
 DTEND;TZID=Europe/Berlin:20270605T203000
-DTSTAMP:20261217T105736
+DTSTAMP:20261218T103203
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Junge Musical der Pfalzbau Bühnen plant seine nächste Pro
  duktion, das Musical Footloose nach dem gleichnamigen Film aus dem Jahr 19
@@ -8283,7 +8150,7 @@ CREATED:20270605T173000
 UID:63086
 DTSTART;TZID=Europe/Berlin:20270605T193000
 DTEND;TZID=Europe/Berlin:20270605T203000
-DTSTAMP:20261217T105738
+DTSTAMP:20261218T103205
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Am 26. März 2027 jährt sich Beethovens Todestag zum 200. Mal.
   Dies nimmt der Beethovenchor Ludwigshafen zum Anlass, ein Konzert zu Ehre
@@ -8327,7 +8194,7 @@ CREATED:20270606T123000
 UID:63079
 DTSTART;TZID=Europe/Berlin:20270606T143000
 DTEND;TZID=Europe/Berlin:20270606T153000
-DTSTAMP:20261217T105739
+DTSTAMP:20261218T103206
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Das Junge Musical der Pfalzbau Bühnen plant seine nächste Pro
  duktion, das Musical Footloose nach dem gleichnamigen Film aus dem Jahr 19
@@ -8375,7 +8242,7 @@ CREATED:20270606T160000
 UID:63869
 DTSTART;TZID=Europe/Berlin:20270606T180000
 DTEND;TZID=Europe/Berlin:20270606T190000
-DTSTAMP:20261217T105740
+DTSTAMP:20261218T103208
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8394,7 +8261,7 @@ CREATED:20270610T180000
 UID:63690
 DTSTART;TZID=Europe/Berlin:20270610T200000
 DTEND;TZID=Europe/Berlin:20270610T210000
-DTSTAMP:20261217T105742
+DTSTAMP:20261218T103209
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
@@ -8422,7 +8289,7 @@ CREATED:20270611T173000
 UID:63062
 DTSTART;TZID=Europe/Berlin:20270611T193000
 DTEND;TZID=Europe/Berlin:20270611T203000
-DTSTAMP:20261217T105743
+DTSTAMP:20261218T103211
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Bereits im Jahr 1909 haben sich Tanz und Ballett in Monaco vera
  nkert. Nachdem Serge Diaghilev sein Russisches Ballett erstmals in Paris p
@@ -8469,7 +8336,7 @@ CREATED:20270611T180000
 UID:63868
 DTSTART;TZID=Europe/Berlin:20270611T200000
 DTEND;TZID=Europe/Berlin:20270611T210000
-DTSTAMP:20261217T105744
+DTSTAMP:20261218T103212
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8488,7 +8355,7 @@ CREATED:20270612T170000
 UID:63867
 DTSTART;TZID=Europe/Berlin:20270612T190000
 DTEND;TZID=Europe/Berlin:20270612T200000
-DTSTAMP:20261217T105745
+DTSTAMP:20261218T103214
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8507,7 +8374,7 @@ CREATED:20270612T173000
 UID:63063
 DTSTART;TZID=Europe/Berlin:20270612T193000
 DTEND;TZID=Europe/Berlin:20270612T203000
-DTSTAMP:20261217T105747
+DTSTAMP:20261218T103215
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Bereits im Jahr 1909 haben sich Tanz und Ballett in Monaco vera
  nkert. Nachdem Serge Diaghilev sein Russisches Ballett erstmals in Paris p
@@ -8554,7 +8421,7 @@ CREATED:20270613T160000
 UID:63866
 DTSTART;TZID=Europe/Berlin:20270613T180000
 DTEND;TZID=Europe/Berlin:20270613T190000
-DTSTAMP:20261217T105748
+DTSTAMP:20261218T103216
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8573,7 +8440,7 @@ CREATED:20270617T170000
 UID:63373
 DTSTART;TZID=Europe/Berlin:20270617T190000
 DTEND;TZID=Europe/Berlin:20270617T200000
-DTSTAMP:20261217T105749
+DTSTAMP:20261218T103218
 LOCATION:
 DESCRIPTION:MITWIRKENDE Kai Adomeit Klavier PROGRAMM Werke von Schubert und
   Alkan  Mehr Infos beim Veranstalter
@@ -8587,7 +8454,7 @@ CREATED:20270617T173000
 UID:63046
 DTSTART;TZID=Europe/Berlin:20270617T193000
 DTEND;TZID=Europe/Berlin:20270617T203000
-DTSTAMP:20261217T105751
+DTSTAMP:20261218T103219
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In einer psychiatrischen Anstalt in der Schweiz passieren myste
  riöse Morde an Krankenschwestern. Die Täter sind schnell gefunden: Alber
@@ -8636,7 +8503,7 @@ CREATED:20270618T173000
 UID:63047
 DTSTART;TZID=Europe/Berlin:20270618T193000
 DTEND;TZID=Europe/Berlin:20270618T203000
-DTSTAMP:20261217T105752
+DTSTAMP:20261218T103220
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:In einer psychiatrischen Anstalt in der Schweiz passieren myste
  riöse Morde an Krankenschwestern. Die Täter sind schnell gefunden: Alber
@@ -8685,7 +8552,7 @@ CREATED:20270618T180000
 UID:63865
 DTSTART;TZID=Europe/Berlin:20270618T200000
 DTEND;TZID=Europe/Berlin:20270618T210000
-DTSTAMP:20261217T105753
+DTSTAMP:20261218T103222
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8704,7 +8571,7 @@ CREATED:20270619T170000
 UID:63864
 DTSTART;TZID=Europe/Berlin:20270619T190000
 DTEND;TZID=Europe/Berlin:20270619T200000
-DTSTAMP:20261217T105754
+DTSTAMP:20261218T103224
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8723,7 +8590,7 @@ CREATED:20270620T160000
 UID:63863
 DTSTART;TZID=Europe/Berlin:20270620T180000
 DTEND;TZID=Europe/Berlin:20270620T190000
-DTSTAMP:20261217T105756
+DTSTAMP:20261218T103225
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8742,7 +8609,7 @@ CREATED:20270623T160000
 UID:62995
 DTSTART;TZID=Europe/Berlin:20270623T180000
 DTEND;TZID=Europe/Berlin:20270623T190000
-DTSTAMP:20261217T105757
+DTSTAMP:20261218T103226
 LOCATION:BASF-Feierabendhaus\, Leuschnerstraße 47\, 67063 Ludwigshafen am 
  Rhein
 DESCRIPTION:Ludwigshafen\nDie einfachste Art und Weise, die Kraft des gemei
@@ -8767,7 +8634,7 @@ CREATED:20270624T180000
 UID:63691
 DTSTART;TZID=Europe/Berlin:20270624T200000
 DTEND;TZID=Europe/Berlin:20270624T210000
-DTSTAMP:20261217T105758
+DTSTAMP:20261218T103228
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -8795,7 +8662,7 @@ CREATED:20270625T173000
 UID:63080
 DTSTART;TZID=Europe/Berlin:20270625T193000
 DTEND;TZID=Europe/Berlin:20270625T203000
-DTSTAMP:20261217T105800
+DTSTAMP:20261218T103229
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Traumatisiert vom mutwilligen Tod ihrer alten und maßlos sture
  n Katze sucht Kulturmanagerin Klothilde Hilfe bei Dr. Johannes Sturm: Wie 
@@ -8837,7 +8704,7 @@ CREATED:20270625T180000
 UID:63862
 DTSTART;TZID=Europe/Berlin:20270625T200000
 DTEND;TZID=Europe/Berlin:20270625T210000
-DTSTAMP:20261217T105801
+DTSTAMP:20261218T103230
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8856,7 +8723,7 @@ CREATED:20270626T123000
 UID:63374
 DTSTART;TZID=Europe/Berlin:20270626T143000
 DTEND;TZID=Europe/Berlin:20270626T153000
-DTSTAMP:20261217T105802
+DTSTAMP:20261218T103232
 LOCATION:
 DESCRIPTION:Bei unseren demenzsensiblen Konzerten können betroffene Mensch
  en und ihre pflegenden Angehörigen gemeinsam im geschützten Rahmen unser
@@ -8890,7 +8757,7 @@ CREATED:20270626T170000
 UID:63861
 DTSTART;TZID=Europe/Berlin:20270626T190000
 DTEND;TZID=Europe/Berlin:20270626T200000
-DTSTAMP:20261217T105804
+DTSTAMP:20261218T103233
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8909,7 +8776,7 @@ CREATED:20270627T160000
 UID:63081
 DTSTART;TZID=Europe/Berlin:20270627T180000
 DTEND;TZID=Europe/Berlin:20270627T190000
-DTSTAMP:20261217T105805
+DTSTAMP:20261218T103234
 LOCATION:Theater im PfalzbauBerliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Traumatisiert vom mutwilligen Tod ihrer alten und maßlos sture
  n Katze sucht Kulturmanagerin Klothilde Hilfe bei Dr. Johannes Sturm: Wie 
@@ -8950,7 +8817,7 @@ CREATED:20270627T160000
 UID:63860
 DTSTART;TZID=Europe/Berlin:20270627T180000
 DTEND;TZID=Europe/Berlin:20270627T190000
-DTSTAMP:20261217T105806
+DTSTAMP:20261218T103236
 LOCATION:
 DESCRIPTION:Männer ticken anders- und Frauen erst recht.\nSie wünscht sic
  h einen gemeinsamen Abend mit Sonnenuntergang und Champagner, er hat es si
@@ -8969,7 +8836,7 @@ CREATED:20270819T173000
 UID:63353
 DTSTART;TZID=Europe/Berlin:20270819T193000
 DTEND;TZID=Europe/Berlin:20270819T203000
-DTSTAMP:20261217T105809
+DTSTAMP:20261218T103238
 LOCATION:Pfalzbau\, Berliner Str. 30\, 67059 Ludwigshafen am Rhein
 DESCRIPTION:Tickets & Infos beim Veranstalter
 SUMMARY:SEBASTIAN FITZEKS: DIE EINLADUNG
@@ -8982,7 +8849,7 @@ CREATED:20270828T100000
 UID:64031
 DTSTART;TZID=Europe/Berlin:20270828T120000
 DTEND;TZID=Europe/Berlin:20270828T130000
-DTSTAMP:20261217T105810
+DTSTAMP:20261218T103240
 LOCATION:
 DESCRIPTION:Seit 2012 steht Stromverschwendung in Ludwigshafen für elektro
  nische Musik mit Herz. 2027 wird die Reihe 15 Jahre alt und feiert das mit
@@ -9007,7 +8874,7 @@ CREATED:20270904T070000
 UID:64038
 DTSTART;TZID=Europe/Berlin:20270904T090000
 DTEND;TZID=Europe/Berlin:20270904T100000
-DTSTAMP:20261217T105812
+DTSTAMP:20261218T103241
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Sommerpause ist vorbei und der klassische Flohmarkt im Kult
@@ -9044,7 +8911,7 @@ CREATED:20270907T180000
 UID:63692
 DTSTART;TZID=Europe/Berlin:20270907T200000
 DTEND;TZID=Europe/Berlin:20270907T210000
-DTSTAMP:20261217T105813
+DTSTAMP:20261218T103242
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die Veranstaltungsreihe des Fördervereins dasHaus e.V. wird vo
@@ -9072,7 +8939,7 @@ CREATED:20270909T180000
 UID:63737
 DTSTART;TZID=Europe/Berlin:20270909T200000
 DTEND;TZID=Europe/Berlin:20270909T210000
-DTSTAMP:20261217T105815
+DTSTAMP:20261218T103244
 LOCATION:Kulturzentrum dasHausBahnhofstraße 30\, 67059 Ludwigshafen am Rhe
  in
 DESCRIPTION:Die vom Förderverein dasHaus e.V. veranstaltete und von der pr
